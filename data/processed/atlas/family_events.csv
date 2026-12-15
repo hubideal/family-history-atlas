@@ -1,0 +1,869 @@
+event_id,person_id,name,generation,event_type,date,place_original,map_place,latitude,longitude,precision,geocode_status,notes,visibility
+@I1710951173@:birth,@I1710951173@,Hubbard,1,birth,,"Albion, Boone County, Nebraska, United States","Albion, Boone County, Nebraska, United States",41.6908,-98.0037,City,matched,,private
+@I1712406317@:birth,@I1712406317@,Burket,1,birth,,"Minburn, Dallas, Iowa, USA","Minburn, Dallas, Iowa, United States",41.7554458,-94.0294955,village,matched,,private
+@I1710952884@:birth,@I1710952884@,Willis James Hubbard,2,birth,20 Oct 1902,"Springfield, Sarpy, Nebraska, United States","Springfield, Sarpy, Nebraska, United States",41.0818396,-96.1310942,city,matched,,private
+@I1711391674@:birth,@I1711391674@,Clara Alexander,2,birth,"September 28, 1905","Nebraska, USA","Nebraska, United States",41.7370229,-99.5873816,Broad region,matched,,private
+@I1712407964@:birth,@I1712407964@,Floyd M Burket,2,birth,17 Jun 1901,"Minburn, Dallas, Iowa, USA","Minburn, Dallas, Iowa, United States",41.7554458,-94.0294955,village,matched,,private
+@I1712447248@:birth,@I1712447248@,Lucille J Ellerman,2,birth,15 Dec 1902,Iowa,"Iowa, United States",41.9216734,-93.3122705,Broad region,matched,,private
+@I1711116486@:birth,@I1711116486@,Willis Ira Hubbard,3,birth,3 Oct 1881,"Glenwood, Mills, Iowa","Glenwood, Mills, Iowa, United States",41.0469437,-95.7425055,town,matched,,private
+@I1711119031@:birth,@I1711119031@,Henrietta Emma Martin,3,birth,15 Mar 1881,"Richfield, Sarpy, Nebraska, USA","Richfield, Sarpy, Nebraska, United States",41.1083321,-96.0752931,hamlet,matched,,private
+@I1711757421@:birth,@I1711757421@,Albert A. Alexander,3,birth,"October 20, 1868","Norberg, Sweden","Norberg, Sweden",60.0864052,15.9533232,municipality,matched,,private
+@I1711757428@:birth,@I1711757428@,Augusta Lofgren,3,birth,4 Dec 1873,"Råneå, Norrbotten, Sweden","Råneå, Norrbotten, Sweden",65.8560881,22.2899971,village,matched,,private
+@I1712410646@:birth,@I1712410646@,John M Burket,3,birth,Dec 1870,"Pennsylvania, USA","Pennsylvania, United States",40.9699889,-77.7278831,Broad region,matched,,private
+@I1712410672@:birth,@I1712410672@,Mary Jane Flinn,3,birth,1878,"Dallas County, IA","Dallas County, IA",41.6744179,-94.0394437,county,matched,,private
+@I1712449518@:birth,@I1712449518@,William H Ellerman,3,birth,15 Dec 1873,Iowa,"Iowa, United States",41.9216734,-93.3122705,Broad region,matched,,private
+@I1712449520@:birth,@I1712449520@,Maude Worster,3,birth,11 Sep 1881,Iowa,"Iowa, United States",41.9216734,-93.3122705,Broad region,matched,,private
+@I1711237661@:birth,@I1711237661@,Sheldon Revere Hubbard,4,birth,30 SEP 1850,"Stockton, Cedar, Missouri, USA","Stockton, Cedar, Missouri, United States",37.6989279,-93.796044,town,matched,,private
+@I1711237755@:birth,@I1711237755@,Edna Bertha Merritt,4,birth,29 Mar 1855,"Lyons, Mills, Iowa, United States","Lyons, Mills, Iowa, United States",40.9443614,-95.7835887,municipality,matched,,private
+@I1711272620@:birth,@I1711272620@,James Marion Martin,4,birth,15 Dec 1832,"Martinsburg, Washington, Indiana, United States","Martinsburg, Washington, Indiana, United States",38.4439506,-86.0260842,hamlet,matched,,private
+@I1713526860@:birth,@I1713526860@,Mary Emily Ireland,4,birth,22 Feb 1837,"West Virginia, USA","West Virginia, United States",38.4758406,-80.8408415,Broad region,matched,,private
+@I1745393394@:birth,@I1745393394@,Alexander Alexandersson,4,birth,,"Norberg, Västmanland, Sweden","Norberg, Västmanland, Sweden",60.0864052,15.9533232,municipality,matched,,private
+@I1714767314@:birth,@I1714767314@,George M Burket,4,birth,"October 31, 1842","North Woodbury, Blair, Pennsylvania, United States","North Woodbury, Blair, Pennsylvania, United States",40.2834,-78.3112224,city,matched,,private
+@I1714769276@:birth,@I1714769276@,Barbara Ellen Snowberger,4,birth,"April 20, 1844","Martinsburg, Blair, Pennsylvania, USA","Martinsburg, Blair, Pennsylvania, United States",40.3111875,-78.3241796,village,matched,,private
+@I1715158486@:birth,@I1715158486@,Austin Flinn,4,birth,17 Nov 1838,"Lawrence, Indiana, United States","Lawrence, Indiana, United States",38.8400395,-86.4880717,county,matched,,private
+@I1715158488@:birth,@I1715158488@,Mary A. Smith,4,birth,3 Feb 1843,"Lawrence, Indiana, USA","Lawrence, Indiana, United States",38.8400395,-86.4880717,county,matched,,private
+@I1712510257@:birth,@I1712510257@,Charles F Ellerman,4,birth,"November 25, 1843","Hannover, Stadt Hannover, Niedersachsen, Germany","Hannover, Stadt Hannover, Niedersachsen, Germany",52.3903207,9.6263465,canal,matched,,private
+@I1712510259@:birth,@I1712510259@,Jane E. Stroud,4,birth,25 June 1851,New York,"New York, United States",40.7127281,-74.0060152,Broad region,matched,,private
+@I1715988239@:birth,@I1715988239@,Fredrick Worster,4,birth,18 June 1846,"Bavaria, Germany","Bavaria, Germany",48.9467562,11.4038717,state,matched,,private
+@I1715989886@:birth,@I1715989886@,Sadie Drescher,4,birth,"February 3, 1852","Bavaria, Germany","Bavaria, Germany",48.9467562,11.4038717,state,matched,,private
+@I1711925162@:birth,@I1711925162@,James Hubbard,5,birth,20 Sep 1825,"Ashtabula, Ashtabula, Ohio, United States","Ashtabula, Ashtabula, Ohio, United States",41.8647873,-80.7841284,city,matched,,private
+@I1711925203@:birth,@I1711925203@,Nancy Annis Williams,5,birth,22 May 1827,"Christian, Kentucky, United States","Christian, Kentucky, United States",36.8778665,-87.5014545,county,matched,,private
+@I1711306947@:birth,@I1711306947@,Rufus L Merritt,5,birth,15 Feb 1835,"North Carolina, United States","North Carolina, United States",35.6729639,-79.0392919,Broad region,matched,,private
+@I1711307040@:birth,@I1711307040@,Nancy Jane Grizzle,5,birth,Mar 1836,"Missouri, United States","Missouri, United States",38.7604815,-92.5617875,Broad region,matched,,private
+@I1727845796@:birth,@I1727845796@,Moses Samuel Martin,5,birth,18 Jan 1801,"Shelby, Kentucky, United States","Shelby, Kentucky, United States",38.2215625,-85.2111267,county,matched,,private
+@I1727851690@:birth,@I1727851690@,Frances Reed,5,birth,1806,"Kentucky, United States","Kentucky, United States",37.5726028,-85.1551411,Broad region,matched,,private
+@I1737752086@:birth,@I1737752086@,Jesse Ireland,5,birth,27 Aug 1804,"Tyler, Charles, Virginia, United States","Tyler, Charles, Virginia, United States",37.341868,-77.0749269,trunk,matched,,private
+@I1737763304@:birth,@I1737763304@,Sarah Wells,5,birth,27 Dec 1809,"Tyler, West Virginia, United States","Tyler, West Virginia, United States",39.4552913,-80.8682493,county,matched,,private
+@I1716917404@:birth,@I1716917404@,Adam Burket Jr.,5,birth,"28 Apr, 1803","Pennsylvania, United States","Pennsylvania, United States",40.9699889,-77.7278831,Broad region,matched,,private
+@I1716918522@:birth,@I1716918522@,Katherine Catharine Metzger,5,birth,abt 1812,"Pennsylvania, United States","Pennsylvania, United States",40.9699889,-77.7278831,Broad region,matched,,private
+@I1779816801@:birth,@I1779816801@,Frederick Hartle Snowberger,5,birth,21 July 1809,"Quincy, Franklin, Pennsylvania, United States","Quincy, Franklin, Pennsylvania, United States",39.8034264,-77.5744351,village,matched,,private
+@I1719103523@:birth,@I1719103523@,? Snowberger,5,birth,abt 1808,"Pennsylvania, United States","Pennsylvania, United States",40.9699889,-77.7278831,Broad region,matched,,private
+@I1715173231@:birth,@I1715173231@,Aaron Flinn,5,birth,1814,"Lawrence, Indiana, USA","Lawrence, Indiana, United States",38.8400395,-86.4880717,county,matched,,private
+@I1715173270@:birth,@I1715173270@,Jane Edwards,5,birth,22 Mar 1815,"Lincoln County, NC","Lincoln County, NC",35.4866424,-81.2062724,county,matched,,private
+@I12468419244@:birth,@I12468419244@,Smith,5,birth,,"Kentucky, United States","Kentucky, United States",37.5726028,-85.1551411,Broad region,matched,,private
+@I1747322001@:birth,@I1747322001@,John Henry Ellerman,5,birth,,"Hannover, Stadt Hannover, Niedersachsen, Germany","Hannover, Stadt Hannover, Niedersachsen, Germany",52.3903207,9.6263465,canal,matched,,private
+@I1747327349@:birth,@I1747327349@,Elizabeth M. A. Ellerman,5,birth,25 Sep 1809,"Hannover, Stadt Hannover, Niedersachsen, Germany","Hannover, Stadt Hannover, Niedersachsen, Germany",52.3903207,9.6263465,canal,matched,,private
+@I1716112328@:birth,@I1716112328@,William Stroud,5,birth,"October, 1810"," Newington, Oxfordshire, England","Newington, Oxfordshire, England",51.6649565,-1.1209114,village,matched,,private
+@I1716113303@:birth,@I1716113303@,Mary Gunn,5,birth,Aug 1810,England,England,52.5310214,-1.2649062,Broad country,matched,,private
+@I1751410416@:birth,@I1751410416@,Fredrick Worster Sr.,5,birth,abt 1806,"Bavaria, Germany","Bavaria, Germany",48.9467562,11.4038717,state,matched,,private
+@I1751431947@:birth,@I1751431947@,Margaret Barnhart,5,birth,,"Bavaria, Germany","Bavaria, Germany",48.9467562,11.4038717,state,matched,,private
+@I412269756157@:birth,@I412269756157@,Frederick Dresher  Sr,5,birth,1815,"Darmstadt, Hessen, Germany","Darmstadt, Hessen, Germany",49.872775,8.651177,city,matched,,private
+@I412314608034@:birth,@I412314608034@,Margaret Klein,5,birth,1820,Hessen-Homburg,"Hesse-Homburg, Germany",50.2191524,8.6232998,Broad region,matched,,private
+@I1711937887@:birth,@I1711937887@,Oliver Hubbard,6,birth,3 MAR 1795,"Middleton, Middlesex, Connecticut, USA","Middletown, Connecticut, United States",41.5623178,-72.6509061,city,approximate,City-level fallback for spelling variant or cemetery; does not establish exact cemetery or death site.,private
+@I1711937976@:birth,@I1711937976@,Lotia Tyler,6,birth,11 OCT 1798,"Prospect, New Haven, Connecticut, United States","Prospect, New Haven, Connecticut, United States",41.3260516,-72.9219523,neighbourhood,matched,,private
+@I1720284842@:birth,@I1720284842@,Amos Williams,6,birth,25 Oct 1801,"Christian, Kentucky, United States","Christian, Kentucky, United States",36.8778665,-87.5014545,county,matched,,private
+@I1720280933@:birth,@I1720280933@,Candis Brewer,6,birth,28 Dec 1809,"Chatham, North Carolina, United States","Chatham, North Carolina, United States",35.7151316,-79.2533035,county,matched,,private
+@I1711331475@:birth,@I1711331475@,Benjamin Franklin Merritt,6,birth,17 Sep 1804,"Caswell, North Carolina, United States","Caswell, North Carolina, United States",36.4035101,-79.3357315,county,matched,,private
+@I1711331728@:birth,@I1711331728@,Edna Combs,6,birth,13 May 1807,"North Carolina, United States","North Carolina, United States",35.6729639,-79.0392919,Broad region,matched,,private
+@I1840697399@:birth,@I1840697399@,William Grizzle,6,birth,,"Tennessee, USA","Tennessee, United States",35.7730076,-86.2820081,Broad region,matched,,private
+@I12763449506@:birth,@I12763449506@,Rachel Berger,6,birth,,"Tennessee, USA","Tennessee, United States",35.7730076,-86.2820081,Broad region,matched,,private
+@I1727887808@:birth,@I1727887808@,Joseph T Martin,6,birth,9 May 1771,"Shelby, Jefferson, KY, USA","Shelby, Jefferson, KY, United States",38.2327415,-85.7457038,park,matched,,private
+@I1727887817@:birth,@I1727887817@,Rachel Schauss,6,birth,1771 or 1777,"Woodford, Kentucky, United States","Woodford, Kentucky, United States",38.0686424,-84.7404532,county,matched,,private
+@I1741211371@:birth,@I1741211371@,Alexander Ireland Jr.,6,birth,Apr 1772,"Frederick, Virginia, United States","Frederick, Virginia, United States",39.2127031,-78.279166,county,matched,,private
+@I1741211405@:birth,@I1741211405@,Elizabeth Peggy Ragan,6,birth,1771,"Harrison, Charles, Virginia, United States","Harrison, Charles, Virginia, United States",37.3168228,-77.223649,man_made,matched,,private
+@I1741271175@:birth,@I1741271175@,William Wells,6,birth,15 Jul 1776,"Frederick, Maryland, United States","Frederick, Maryland, United States",39.415779,-77.4127562,city,matched,,private
+@I1741271192@:birth,@I1741271192@,Rachel Ankrom,6,birth,15 Jul 1776,"Wingate, Dorchester, Maryland, United States","Wingate, Dorchester, Maryland, United States",38.2820672,-76.0818827,hamlet,matched,,private
+@I1719559142@:birth,@I1719559142@,Adam Burget,6,birth,1760,"Washington, Franklin, Pennsylvania, United States","Washington, Franklin, Pennsylvania, United States",,,,not_found,,private
+@I1719559217@:birth,@I1719559217@,Maria Adams Puterbaugh,6,birth,1765,"Frederick, Frederick, Maryland, United States","Frederick, Frederick, Maryland, United States",39.415779,-77.4127562,city,matched,,private
+@I5086220077@:birth,@I5086220077@,John Metzgger Jr,6,birth,18 Jan 1771,"Woodbury, Bedford, Pennsylvania, United States","Woodbury, Bedford, Pennsylvania, United States",40.2264672,-78.3666805,village,matched,,private
+@I5086221090@:birth,@I5086221090@,Christina Hoover,6,birth,10 May 1778,"Woodbury, Blair, Pennsylvania, United States","Woodbury, Blair, Pennsylvania, United States",40.4495,-78.2096187,city,matched,,private
+@I12777706285@:birth,@I12777706285@,John Miley Snowberger,6,birth,05 AUG 1778,"Quincy, Franklin, Pennsylvania, United States","Quincy, Franklin, Pennsylvania, United States",39.8034264,-77.5744351,village,matched,,private
+@I12777706294@:birth,@I12777706294@,Susan Hartle,6,birth,03 JAN 1777,"Leiterburg, Maryland, USA","Leiterburg, Maryland, United States",,,,not_found,,private
+@I1724524441@:birth,@I1724524441@,Thomas Flinn,6,birth,6 Nov 1784,"Surry, North Carolina, United States","Surry, North Carolina, United States",36.4135582,-80.7013751,county,matched,,private
+@I1729875815@:birth,@I1729875815@,Mary Nancy Jones,6,birth,1794,"North Carolina, United States","North Carolina, United States",35.6729639,-79.0392919,Broad region,matched,,private
+@I12488397434@:birth,@I12488397434@,Charles N Edwards,6,birth,5 Jan 1789,"Lincoln County, North Carolina, USA","Lincoln County, North Carolina, United States",35.4866424,-81.2062724,county,matched,,private
+@I12488397747@:birth,@I12488397747@,Ruth Litten,6,birth,about 1790,"Lincoln County, NC","Lincoln County, NC",35.4866424,-81.2062724,county,matched,,private
+@I1711948532@:birth,@I1711948532@,Manoah Hubbard Jr.,7,birth,22 NOV 1762,"Middleton, Middlesex, Connecticut, USA","Middletown, Connecticut, United States",41.5623178,-72.6509061,city,approximate,City-level fallback for spelling variant or cemetery; does not establish exact cemetery or death site.,private
+@I1711948600@:birth,@I1711948600@,Thankful Miller,7,birth,abt 1769,"Middletown, Middlesex, Connecticut, United States","Middletown, Middlesex, Connecticut, United States",41.5623178,-72.6509061,city,matched,,private
+@I1723183491@:birth,@I1723183491@,Amos Tyler,7,birth,6 Mar 1769,"Wallingford, New Haven, Connecticut, USA","Wallingford, New Haven, Connecticut, United States",41.4564233,-72.8239356,town,matched,,private
+@I1723183499@:birth,@I1723183499@,Chloe Hine,7,birth,8 Dec 1769,"Woodbridge, New Haven, Connecticut, USA","Woodbridge, New Haven, Connecticut, United States",41.3531983,-73.0114935,town,matched,,private
+@I1720290943@:birth,@I1720290943@,James Mastin Williams,7,birth,24 Nov 1774,"Wythe now, Smyth, Virginia, United States","Wythe now, Smyth, Virginia, United States",,,,not_found,,private
+@I1720302033@:birth,@I1720302033@,Nancy West,7,birth,21 Nov 1776,"Montgomery, Virginia, United States","Montgomery, Virginia, United States",37.1577332,-80.3196022,locality,matched,,private
+@I12511064096@:birth,@I12511064096@,William Brewer,7,birth,1770,North Carolina,"North Carolina, United States",35.6729639,-79.0392919,Broad region,matched,,private
+@I12511065098@:birth,@I12511065098@,Millie West,7,birth,1776,"Chatham County, North Carolina, USA","Chatham County, North Carolina, United States",35.7151316,-79.2533035,county,matched,,private
+@I1711879143@:birth,@I1711879143@,Daniel Merritt,7,birth,12 Oct 1761,"Westchester, New York, United States","Westchester, New York, United States",41.1763139,-73.7907554,county,matched,,private
+@I1711879206@:birth,@I1711879206@,Nancy Duncan,7,birth,28 Oct 1761,"Caswell, North Carolina, United States","Caswell, North Carolina, United States",36.4035101,-79.3357315,county,matched,,private
+@I1727920502@:birth,@I1727920502@,Peter Martin,7,birth,8 Feb 1741,"Germantown, Orange, Virginia, United States","Germantown, Orange, Virginia, United States",,,,not_found,,private
+@I1727920523@:birth,@I1727920523@,Sarah Redding,7,birth,1743,"Germantown, Orange, Virginia, United States","Germantown, Orange, Virginia, United States",,,,not_found,,private
+@I1741233344@:birth,@I1741233344@,Alexander Ireland Sr.,7,birth,1745,"Frederick, Frederick, Maryland, United States","Frederick, Frederick, Maryland, United States",39.415779,-77.4127562,city,matched,,private
+@I1741245386@:birth,@I1741245386@,John Ragan,7,birth,1740,"Washington, Virginia, United States","Washington, Virginia, United States",36.740236,-81.9421666,county,matched,,private
+@I1741245489@:birth,@I1741245489@,Mary Younger,7,birth,1752,"Maryland, United States","Maryland, United States",39.5162401,-76.9382069,Broad region,matched,,private
+@I1741283028@:birth,@I1741283028@,Richard Duckett Wells,7,birth,22 Mar 1752,"Frederick, Frederick, Maryland, United States","Frederick, Frederick, Maryland, United States",39.415779,-77.4127562,city,matched,,private
+@I1741283114@:birth,@I1741283114@,Sarah Ann Lakin,7,birth,28 Apr 1755,"Jefferson, Frederick, Maryland, United States","Jefferson, Frederick, Maryland, United States",39.3659725,-77.5415398,statistical,matched,,private
+@I1741290443@:birth,@I1741290443@,Jacob Duckett Ankrom,7,birth,1752,"Frederick, Frederick, Maryland, United States","Frederick, Frederick, Maryland, United States",39.415779,-77.4127562,city,matched,,private
+@I1741290534@:birth,@I1741290534@,Nancy Ivers,7,birth,1760,"Alma, Tyler, West Virginia, United States","Alma, Tyler, West Virginia, United States",,,,not_found,,private
+@I1719573711@:birth,@I1719573711@,Peter Burget,7,birth,1728,"Franklin, Pennsylvania, United States","Franklin, Pennsylvania, United States",39.9259345,-77.7485516,county,matched,,private
+@I1775494970@:birth,@I1775494970@,George Puterbaugh,7,birth,1737,"Lorraine, Germany, Rheinland-Pfalz, Germany","Lorraine, Germany, Rheinland-Pfalz, Germany",,,,not_found,,private
+@I1775495051@:birth,@I1775495051@,Chritena Christiana Schweickhardt Adams,7,birth,17 Aug 1739,"Lancaster, Lancaster, Pennsylvania, United States","Lancaster, Lancaster, Pennsylvania, United States",40.0379958,-76.3056707,city,matched,,private
+@I5086340919@:birth,@I5086340919@,Johann Valentin Metzger,7,birth,13 Apr 1741,"Niederlinxweiler, Sankt Wendel, Saarland, Germany","Niederlinxweiler, Sankt Wendel, Saarland, Germany",49.4307645,7.1619049,city_district,matched,,private
+@I5086340958@:birth,@I5086340958@,Cathrina,7,birth,1742,Germany,Germany,,,,needs_review,,private
+@I5086363575@:birth,@I5086363575@,Martin Hoover,7,birth,10 Aug 1776,"Woodbury, Blair, Pennsylvania, United States","Woodbury, Blair, Pennsylvania, United States",40.4495,-78.2096187,city,matched,,private
+@I5086363598@:birth,@I5086363598@,Gertrude,7,birth,1758,"Bedford, Bedford, Pennsylvania, United States","Bedford, Bedford, Pennsylvania, United States",40.0186921,-78.5039069,town,matched,,private
+@I12777713010@:birth,@I12777713010@,Jacob Schneeberger,7,birth,1746,"Ochlenberg, Bern, Switzerland","Ochlenberg, Bern, Switzerland",47.1501818,7.7357217,village,matched,,private
+@I12777713012@:birth,@I12777713012@,CATHERINE MILEY,7,birth,1753,"Glenn Forney, Franklin, Pennsylvania, United States","Glenn Forney, Franklin, Pennsylvania, United States",,,,not_found,,private
+@I1729886754@:birth,@I1729886754@,George Flinn,7,birth,11 Feb 1748,"Lunenberg County, Virgina, usa","Lunenberg County, Virgina, United States",,,,not_found,,private
+@I1729886815@:birth,@I1729886815@,Eleanor Prather,7,birth,20 Jul 1761,"Maryland, United States","Maryland, United States",39.5162401,-76.9382069,Broad region,matched,,private
+@I1729906402@:birth,@I1729906402@,Eliner Aldrige Prather,7,birth,20 Jul 1761,"Frederick, Maryland, United States","Frederick, Maryland, United States",39.415779,-77.4127562,city,matched,,private
+@I12776556107@:birth,@I12776556107@,John Edwards,7,birth,8 Feb 1727,"Stafford, Staffordshire, England","Stafford, Staffordshire, England",52.8063157,-2.1163818,town,matched,,private
+@I12782900570@:birth,@I12782900570@,Ruth Turbyfill,7,birth,1730,"Virginia, United States","Virginia, United States",37.1232245,-78.4927721,Broad region,matched,,private
+@I412315009713@:birth,@I412315009713@,Richard Alfred Gunn,7,birth,abt 1731,"Neithrop, Oxfordshire, England","Neithrop, Oxfordshire, England",52.0623627,-1.3536887,suburb,matched,,private
+@I412315009718@:birth,@I412315009718@,Sarah Wyatt,7,birth,1756,"Banbury, Oxfordshire, England","Banbury, Oxfordshire, England",52.0601807,-1.3402795,town,matched,,private
+@I1711962940@:birth,@I1711962940@,Manoah Hubbard,8,birth,14 Aug 1739,"Middleton, Middlesex, Connecticut, United States","Middletown, Connecticut, United States",41.5623178,-72.6509061,city,approximate,City-level fallback for spelling variant or cemetery; does not establish exact cemetery or death site.,private
+@I1711963053@:birth,@I1711963053@,Hannah Woodward,8,birth,29 NOV 1739,"Middletown, Middlesex, Connecticut, USA","Middletown, Middlesex, Connecticut, United States",41.5623178,-72.6509061,city,matched,,private
+@I5016115124@:birth,@I5016115124@,Stephen Jr. Miller,8,birth,1739,"Middletown, Middlesex, Connecticut, United States","Middletown, Middlesex, Connecticut, United States",41.5623178,-72.6509061,city,matched,,private
+@I5016117004@:birth,@I5016117004@,Thankful Whitmore,8,birth,12 September 1739,"Middletown, Middlesex, Connecticut, United States","Middletown, Middlesex, Connecticut, United States",41.5623178,-72.6509061,city,matched,,private
+@I1723194727@:birth,@I1723194727@,Isaac Tyler,8,birth,17 Jan 1713,"Wallingford, New Haven, Connecticut, United States","Wallingford, New Haven, Connecticut, United States",41.4564233,-72.8239356,town,matched,,private
+@I1723194742@:birth,@I1723194742@,Abigail Chauncey,8,birth,6 Aug 1725,"Fairfield, Fairfield, Connecticut, United States","Fairfield, Fairfield, Connecticut, United States",41.1428951,-73.2584121,railway,matched,,private
+@I1723212960@:birth,@I1723212960@,Isaac Hine,8,birth,1743,"New Haven, New Haven, Connecticut, United States","New Haven, New Haven, Connecticut, United States",41.3082138,-72.9250518,city,matched,,private
+@I1723212963@:birth,@I1723212963@,Eunice Wilmot,8,birth,29 Mar 1750,"Woodbridge, New Haven, Connecticut, United States","Woodbridge, New Haven, Connecticut, United States",41.3531983,-73.0114935,town,matched,,private
+@I1720301942@:birth,@I1720301942@,Jenkins Williams,8,birth,5 Apr 1745,"Gwynedd, Montgomery, Pennsylvania, United States","Gwynedd, Montgomery, Pennsylvania, United States",40.2017745,-75.2551759,hamlet,matched,,private
+@I1720301996@:birth,@I1720301996@,Uriah Marks,8,birth,9 Apr 1749,"Moreland, Montgomery, Pennsylvania, USA","Moreland, Montgomery, Pennsylvania, United States",40.1602544,-75.1045218,city,matched,,private
+@I12772057883@:birth,@I12772057883@,Jared James,8,birth,1750,"Caroline, Virginia, United States","Caroline, Virginia, United States",38.0320305,-77.362363,county,matched,,private
+@I12772057884@:birth,@I12772057884@,Nancy Walker,8,birth,1751,"Montgomery, Virginia, United States","Montgomery, Virginia, United States",37.1577332,-80.3196022,locality,matched,,private
+@I12511065906@:birth,@I12511065906@,James Brewer,8,birth,1736,"Virginia, USA","Virginia, United States",37.1232245,-78.4927721,Broad region,matched,,private
+@I12511067503@:birth,@I12511067503@,Thomas West III,8,birth,1735,"Chatham Co./Granville Co., North Carolina","Chatham Co./Granville Co., North Carolina, United States",36.0613817,-78.5612137,residential,matched,,private
+@I12511069247@:birth,@I12511069247@,Lucy Hall,8,birth,1739,"North Carolina, United States","North Carolina, United States",35.6729639,-79.0392919,Broad region,matched,,private
+@I1711896537@:birth,@I1711896537@,Benjamin Merritt,8,birth,1725,"Westchester, New York, United States","Westchester, New York, United States",41.1763139,-73.7907554,county,matched,,private
+@I1711896617@:birth,@I1711896617@,Sarah Blanchard,8,birth,1725,,,,,,no_location,,private
+@I12763987155@:birth,@I12763987155@,Daniel Duncan,8,birth,1728,"Surry, Surry, Virginia, United States","Surry, Surry, Virginia, United States",37.1381363,-76.834945,village,matched,,private
+@I12763987160@:birth,@I12763987160@,Mary Capehart Anderson,8,birth,1735,"Virginia, United States","Virginia, United States",37.1232245,-78.4927721,Broad region,matched,,private
+@I1727927060@:birth,@I1727927060@,Johann Jost John Joseph Martin?? Merten,8,birth,24 May 1691,"Siegen, Siegen-Wittgenstein, Nordrhein-Westfalen, Germany","Siegen, Siegen-Wittgenstein, Nordrhein-Westfalen, Germany",50.8759626,8.0164616,railway,matched,,private
+@I1727927079@:birth,@I1727927079@,Eve Martin,8,birth,1712,"Germantown, Orange, Virginia, United States","Germantown, Orange, Virginia, United States",,,,not_found,,private
+@I1727924309@:birth,@I1727924309@,Timothy Redding,8,birth,1695,"Prince William, Virginia, United States","Prince William, Virginia, United States",38.7389846,-77.5536743,county,matched,,private
+@I1727924323@:birth,@I1727924323@,Mary Spilman,8,birth,1715,"Siegen, Siegen-Wittgenstein, Nordrhein-Westfalen, Germany","Siegen, Siegen-Wittgenstein, Nordrhein-Westfalen, Germany",50.8759626,8.0164616,railway,matched,,private
+@I1775605380@:birth,@I1775605380@,William Ireland,8,birth,1711,England,England,52.5310214,-1.2649062,Broad country,matched,,private
+@I1775605463@:birth,@I1775605463@,Elizabeth Wilson,8,birth,10 Feb 1704,"Calvert, Maryland, United States","Calvert, Maryland, United States",38.5288529,-76.537764,county,matched,,private
+@I1741253951@:birth,@I1741253951@,John I Ragan,8,birth,1725,"Clare, Ireland","Clare, Ireland",53.4546591,-8.8619412,river,matched,,private
+@I1741254165@:birth,@I1741254165@,Eliza Jane Hood,8,birth,1725,"North Carolina, United States","North Carolina, United States",35.6729639,-79.0392919,Broad region,matched,,private
+@I1741303015@:birth,@I1741303015@,John Duckett Wells,8,birth,2 Jan 1733,"Saint Barnabas Church, Queen Anne Parish, Prince Georges, Maryland","Saint Barnabas Church, Queen Anne Parish, Prince Georges, Maryland, United States",,,,not_found,,private
+@I1741303125@:birth,@I1741303125@,Mary Duckett,8,birth,1733,"Frederick, Frederick, Maryland, United States","Frederick, Frederick, Maryland, United States",39.415779,-77.4127562,city,matched,,private
+@I1741313754@:birth,@I1741313754@,Abraham Lakin,8,birth,16 Oct 1722,"Prince George's, Maryland, United States","Prince George's, Maryland, United States",38.803929,-76.8518695,county,matched,,private
+@I1741313905@:birth,@I1741313905@,Sarah Hook,8,birth,18 May 1724,"Jefferson, Frederick, Maryland, United States","Jefferson, Frederick, Maryland, United States",39.3659725,-77.5415398,statistical,matched,,private
+@I1741342596@:birth,@I1741342596@,RICHARD ANKROM,8,birth,1675,"Westmoreland, Virginia, United States","Westmoreland, Virginia, United States",38.1153203,-76.7567355,county,matched,,private
+@I1741342768@:birth,@I1741342768@,MARY ASHMAN,8,birth,3 Aug 1685,"Head Wicomico River, Charles, Maryland, United States","Head Wicomico River, Charles, Maryland, United States",,,,not_found,,private
+@I1775525692@:birth,@I1775525692@,Johann Thiel Putterbaugh,8,birth,1697,"Eschwege, Werra-Meissner-Kreis, Hessen, Germany","Eschwege, Werra-Meissner-Kreis, Hessen, Germany",51.1733518,10.0680632,municipality,matched,,private
+@I1775525856@:birth,@I1775525856@,Mary Catherine,8,birth,1700,"Eschwege, Werra-Meissner-Kreis, Hessen, Germany","Eschwege, Werra-Meissner-Kreis, Hessen, Germany",51.1733518,10.0680632,municipality,matched,,private
+@I1775510899@:birth,@I1775510899@,Johannes Nicholas Adam,8,birth,1695,"Cannstatt, Stuttgart, Baden-Wuerttemberg, Germany","Cannstatt, Stuttgart, Baden-Wuerttemberg, Germany",48.8048828,9.2146797,suburb,matched,,private
+@I1775510973@:birth,@I1775510973@,Juliana Bernardina Schweickhardt,8,birth,5 Oct 1701,"Cannstatt, Stuttgart, Baden-Wuerttemberg, Germany","Cannstatt, Stuttgart, Baden-Wuerttemberg, Germany",48.8048828,9.2146797,suburb,matched,,private
+@I5086352980@:birth,@I5086352980@,Johann Adam Metzger,8,birth,26 May 1701,"Mainzweiler, Neunkirchen, Saarland, Germany","Mainzweiler, Neunkirchen, Saarland, Germany",49.4157754,7.1184202,village,matched,,private
+@I5086353001@:birth,@I5086353001@,Maria Catherine Scherer,8,birth,1715,"Niederlinxweiler, Sankt Wendel, Saarland, Germany","Niederlinxweiler, Sankt Wendel, Saarland, Germany",49.4307645,7.1619049,city_district,matched,,private
+@I5086372026@:birth,@I5086372026@,Jacob Huber HOOVER,8,birth,1735,"Manheim, Lancaster, Pennsylvania, United States","Manheim, Lancaster, Pennsylvania, United States",40.1637359,-76.3952429,town,matched,,private
+@I5086372038@:birth,@I5086372038@,Anna Christina Guth Good,8,birth,1735,"Manheim, Lancaster, Pennsylvania, United States","Manheim, Lancaster, Pennsylvania, United States",40.1637359,-76.3952429,town,matched,,private
+@I1729906300@:birth,@I1729906300@,Thomas Flinn,8,birth,1730,"Prince George, Amelia, Virginia, United States","Prince George, Amelia, Virginia, United States",,,,not_found,,private
+@I1729906336@:birth,@I1729906336@,Elizabeth Capps,8,birth,1730,"Lunenburg, Lunenburg, Virginia, United States","Lunenburg, Lunenburg, Virginia, United States",36.958328,-78.2670462,census,matched,,private
+@I1729913482@:birth,@I1729913482@,Samuel Prather,8,birth,1727,"Prince George, Maryland, United States","Prince George, Maryland, United States",38.803929,-76.8518695,county,matched,,private
+@I1729913583@:birth,@I1729913583@,Susannah Aldridge,8,birth,1730,"Prince George's, Maryland, United States","Prince George's, Maryland, United States",38.803929,-76.8518695,county,matched,,private
+@I412315009761@:birth,@I412315009761@,Mr Richard Gunn,8,birth,30 Jun 1694,"Neithrop, Oxfordshire, England","Neithrop, Oxfordshire, England",52.0623627,-1.3536887,suburb,matched,,private
+@I412315009990@:birth,@I412315009990@,Susanna Spencer,8,birth,October 1705,"Neithrop, Oxfordshire, England","Neithrop, Oxfordshire, England",52.0623627,-1.3536887,suburb,matched,,private
+@I412315010160@:birth,@I412315010160@,William Wyatt,8,birth,10 OCT 1718,Cropredy,"Cropredy, Oxfordshire, England",52.122826,-1.3280951,suburb,matched,,private
+@I412315010248@:birth,@I412315010248@,Frances Dawes,8,birth,Nov 1720,,,,,,no_location,,private
+@I1712003611@:birth,@I1712003611@,Joseph Hubbard,9,birth,21 MAR 1702,"Middletown, Middlesex, Connecticut, USA","Middletown, Middlesex, Connecticut, United States",41.5623178,-72.6509061,city,matched,,private
+@I1712003663@:birth,@I1712003663@,Elizabeth Hollister,9,birth,23 FEB 1710,"Eastbury, Hartford, Connecticut, USA","Eastbury, Hartford, Connecticut, United States",,,,not_found,,private
+@I5085315111@:birth,@I5085315111@,Isaac Woodward,9,birth,11 February 1710,"Canterbury, Windham, Connecticut, USA","Canterbury, Windham, Connecticut, United States",41.6982056,-71.9709821,village,matched,,private
+@I5085315823@:birth,@I5085315823@,Elizabeth Armstrong,9,birth,1711,"Norwich, New London, Connecticut, United States","Norwich, New London, Connecticut, United States",41.5243631,-72.0759134,city,matched,,private
+@I5016127303@:birth,@I5016127303@,Stephen Miller,9,birth,5 Mar 1699,"Middletown, Middlesex, Connecticut, United States","Middletown, Middlesex, Connecticut, United States",41.5623178,-72.6509061,city,matched,,private
+@I5016127318@:birth,@I5016127318@,Anna Goodrich,9,birth,6 Mar 1710,"Middletown, Middlesex, Connecticut, United States","Middletown, Middlesex, Connecticut, United States",41.5623178,-72.6509061,city,matched,,private
+@I1723385982@:birth,@I1723385982@,John Tyler,9,birth,26 Oct 1691,"Milford, New Haven, Connecticut, United States","Milford, New Haven, Connecticut, United States",41.3711857,-73.0318092,nature_reserve,matched,,private
+@I1723385996@:birth,@I1723385996@,Abigail Hall,9,birth,7 Jan 1674,"Wallingford, New Haven, Connecticut, United States","Wallingford, New Haven, Connecticut, United States",41.4564233,-72.8239356,town,matched,,private
+@I1723332707@:birth,@I1723332707@,Israel Chauncey,9,birth,29 Jun 1693,"Fairfield, Fairfield, Connecticut, United States","Fairfield, Fairfield, Connecticut, United States",41.1428951,-73.2584121,railway,matched,,private
+@I1723332722@:birth,@I1723332722@,Martha Wakeman,9,birth,24 Sep 1700,"Fairfield, Fairfield, Connecticut, United States","Fairfield, Fairfield, Connecticut, United States",41.1428951,-73.2584121,railway,matched,,private
+@I1737316155@:birth,@I1737316155@,Stephen Hine,9,birth,22 May 1695,"Milford, New Haven, Connecticut, United States","Milford, New Haven, Connecticut, United States",41.3711857,-73.0318092,nature_reserve,matched,,private
+@I1737316197@:birth,@I1737316197@,Thankful Lines,9,birth,8 May 1706,"New Haven, New Haven, Connecticut, United States","New Haven, New Haven, Connecticut, United States",41.3082138,-72.9250518,city,matched,,private
+@I1737460602@:birth,@I1737460602@,Valentine Wilmot,9,birth,14 Dec 1713,"New Haven, New Haven, Connecticut, United States","New Haven, New Haven, Connecticut, United States",41.3082138,-72.9250518,city,matched,,private
+@I1737460618@:birth,@I1737460618@,Rachel Johnson,9,birth,13 Apr 1716,"New Haven, New Haven, Connecticut, United States","New Haven, New Haven, Connecticut, United States",41.3082138,-72.9250518,city,matched,,private
+@I1720406274@:birth,@I1720406274@,Richard Williams,9,birth,24 Sep 1692,"MARION, Chester, Pennsylvania, United States","MARION, Chester, Pennsylvania, United States",40.0390733,-75.5129116,park,matched,,private
+@I1720406304@:birth,@I1720406304@,MARGARET JONES EATON,9,birth,1697,"Philadelphia, Delaware, Pennsylvania, United States","Philadelphia, Delaware, Pennsylvania, United States",39.875018,-75.2352128,aeroway,matched,,private
+@I1723468041@:birth,@I1723468041@,John MARKS,9,birth,21 Sep 1715,Germany,Germany,,,,needs_review,,private
+@I1723468071@:birth,@I1723468071@,Uriah Ury Anne LEDYARD,9,birth,28 MAY 1720,"Ambler, Montgomery, Pennsylvania, United States","Ambler, Montgomery, Pennsylvania, United States",40.1544727,-75.2221643,town,matched,,private
+@I12769486259@:birth,@I12769486259@,Thomas Oliphant West,9,birth,1718,"Chatham, North Carolina, United States","Chatham, North Carolina, United States",35.7151316,-79.2533035,county,matched,,private
+@I12769486262@:birth,@I12769486262@,Catherine Katy Easting,9,birth,1722,"Virginia, United States","Virginia, United States",37.1232245,-78.4927721,Broad region,matched,,private
+@I1718120211@:birth,@I1718120211@,Benonni Merritt,9,birth,1702 ?,Wales ?,"Wales, United Kingdom",,,,needs_review,,private
+@I1718120223@:birth,@I1718120223@,Rosa Weeks,9,birth,1695 or 1697,"Oyster Bay, Queens, New York, United States","Oyster Bay, Queens, New York, United States",,,,not_found,,private
+@I12763988959@:birth,@I12763988959@,David Duncan,9,birth,1700,"Albemarle Parrish, Surry, Virginia, United States","Albemarle Parrish, Surry, Virginia, United States",,,,not_found,,private
+@I12763988960@:birth,@I12763988960@,Elizabeth,9,birth,1690,,,,,,no_location,,private
+@I12788744655@:birth,@I12788744655@,James Anderson,9,birth,1698,"Charles City, Charles, Virginia, United States","Charles City, Charles, Virginia, United States",37.342801,-77.0664642,census,matched,,private
+@I12788744656@:birth,@I12788744656@,Elizabeth Ligon,9,birth,1701,"Henrico, Virginia, United States","Henrico, Virginia, United States",37.5131191,-77.3465081,county,matched,,private
+@I12768652081@:birth,@I12768652081@,Hans Jacob Merten,9,birth,23 Sep 1660,"Muessen, Hassensieger, Nordrhein-Westfalen, Germany","Muessen, Hassensieger, Nordrhein-Westfalen, Germany",,,,not_found,,private
+@I12768652082@:birth,@I12768652082@,Anna Barbara Wurmbach,9,birth,21 May 1667,"Siegen, Siegen-Wittgenstein, Nordrhein-Westfalen, Germany","Siegen, Siegen-Wittgenstein, Nordrhein-Westfalen, Germany",50.8759626,8.0164616,railway,matched,,private
+@I12042429545@:birth,@I12042429545@,Timothy Redding,9,birth,,Wales,"Wales, United Kingdom",52.2928116,-3.73893,Broad country,matched,,private
+@I12048623660@:birth,@I12048623660@,John Spilman,9,birth,9 Nov 1679,"Oberschelden, Siegen-Wittgenstein, Nordrhein-Westfalen, Germany","Oberschelden, Siegen-Wittgenstein, Nordrhein-Westfalen, Germany",50.8673535,7.9499594,village,matched,,private
+@I12048623671@:birth,@I12048623671@,Mary Elizabeth Fischbach,9,birth,1687,"Siegen, Siegen-Wittgenstein, Nordrhein-Westfalen, Germany","Siegen, Siegen-Wittgenstein, Nordrhein-Westfalen, Germany",50.8759626,8.0164616,railway,matched,,private
+@I5028564959@:birth,@I5028564959@,Nathan Wells,9,birth,1695,"Queen Anne Parish, Prince George, Maryland, United States","Queen Anne Parish, Prince George, Maryland, United States",,,,not_found,,private
+@I5028564979@:birth,@I5028564979@,Mary Duckett,9,birth,27 Oct 1699,"All Hallows Parish, Anne Arundel, Maryland, United States","All Hallows Parish, Anne Arundel, Maryland, United States",,,,not_found,,private
+@I5028571217@:birth,@I5028571217@,Mary Duckett,9,birth,27 Oct 1699,"All Hallows Parish, Anne Arundel, Maryland, United States","All Hallows Parish, Anne Arundel, Maryland, United States",,,,not_found,,private
+@I12768628166@:birth,@I12768628166@,Abraham Lakin,9,birth,1696,"Maryland, United States","Maryland, United States",39.5162401,-76.9382069,Broad region,matched,,private
+@I12768628167@:birth,@I12768628167@,Martha Lee,9,birth,10 Jun 1699,"Prince George's, Maryland, United States","Prince George's, Maryland, United States",38.803929,-76.8518695,county,matched,,private
+@I12768634659@:birth,@I12768634659@,James Hook,9,birth,1680,"Marlboro, Prince George's, Maryland, United States","Marlboro, Prince George's, Maryland, United States",38.8162451,-76.751708,town,matched,,private
+@I12768634661@:birth,@I12768634661@,margaret thrasher,9,birth,1680,"Jefferson, Frederick, Maryland, United States","Jefferson, Frederick, Maryland, United States",39.3659725,-77.5415398,statistical,matched,,private
+@I12784604939@:birth,@I12784604939@,John Ankrom,9,birth,1647,"Kelso, Roxburghshire, Scotland","Kelso, Roxburghshire, Scotland",,,,not_found,,private
+@I12784604940@:birth,@I12784604940@,Ann Spencer Chapman,9,birth,1651,,,,,,no_location,,private
+@I12768639178@:birth,@I12768639178@,Richard Ashman,9,birth,1651,,,,,,no_location,,private
+@I12768639180@:birth,@I12768639180@,Ann,9,birth,1650,,,,,,no_location,,private
+@I12763345354@:birth,@I12763345354@,Hans Wilm Puderbach,9,birth,1662,"Niederbieber, Fulda, Hessen, Germany","Niederbieber, Fulda, Hessen, Germany",50.5806008,9.8027669,village,matched,,private
+@I12763345357@:birth,@I12763345357@,Catharina Ditz,9,birth,1664,"Niederaden, Unna, Nordrhein-Westfalen, Germany","Niederaden, Unna, Nordrhein-Westfalen, Germany",51.5928017,7.5661392,suburb,matched,,private
+@I12781803618@:birth,@I12781803618@,William Adams,9,birth,1680,"Eichtersheim, Rhein-Neckar-Kreis, Baden-Wuerttemberg, Germany","Eichtersheim, Rhein-Neckar-Kreis, Baden-Wuerttemberg, Germany",49.2353448,8.7747889,quarter,matched,,private
+@I12781803623@:birth,@I12781803623@,Sarah ADAMS,9,birth,1660,"Baden-Wuerttemberg, Germany","Baden-Wuerttemberg, Germany",48.53775,9.041169,state,matched,,private
+@I12777321828@:birth,@I12777321828@,Johannes Philip Schweickhardt,9,birth,1670,"Cannstatt, Stuttgart, Baden-Wuerttemberg, Germany","Cannstatt, Stuttgart, Baden-Wuerttemberg, Germany",48.8048828,9.2146797,suburb,matched,,private
+@I12777321829@:birth,@I12777321829@,Anna Maria Stambach,9,birth,1672,Germany,Germany,,,,needs_review,,private
+@I12055621859@:birth,@I12055621859@,Johann Phillip Metzger,9,birth,1669,"Mainzweiler, Neunkirchen, Saarland, Germany","Mainzweiler, Neunkirchen, Saarland, Germany",49.4157754,7.1184202,village,matched,,private
+@I12055621866@:birth,@I12055621866@,Anna Katharina Dhom,9,birth,1679,"Welshbach, Saarland, Germany","Welshbach, Saarland, Germany",,,,not_found,,private
+@I12781789482@:birth,@I12781789482@,Johann Kasper Scherer,9,birth,1680,"Dörrenbach, Oberbergischer Kreis, Nordrhein-Westfalen, Germany","Dörrenbach, Oberbergischer Kreis, Nordrhein-Westfalen, Germany",51.0705414,7.4164858,isolated_dwelling,matched,,private
+@I12781789483@:birth,@I12781789483@,Anna Catharina Mueller,9,birth,1685,"Dörrenbach, Oberbergischer Kreis, Nordrhein-Westfalen, Germany","Dörrenbach, Oberbergischer Kreis, Nordrhein-Westfalen, Germany",51.0705414,7.4164858,isolated_dwelling,matched,,private
+@I5086375813@:birth,@I5086375813@,Johannes Huber,9,birth,17 May 1704,"Ellerstadt, Bad Durkheim, Baden-Wuerttemberg, Germany","Ellerstadt, Bad Durkheim, Baden-Wuerttemberg, Germany",,,,not_found,,private
+@I5086375840@:birth,@I5086375840@,Maria Magdalena,9,birth,1708,"Ellerstadt, Durkheim, Bayern, Germany","Ellerstadt, Durkheim, Bayern, Germany",,,,not_found,,private
+@I12781787019@:birth,@I12781787019@,Jacob Good,9,birth,1722,"Lancaster, Lancaster, Pennsylvania, United States","Lancaster, Lancaster, Pennsylvania, United States",40.0379958,-76.3056707,city,matched,,private
+@I12781787020@:birth,@I12781787020@,Elizabeth Garber,9,birth,1722,Switzerland,Switzerland,,,,needs_review,,private
+@I5066875189@:birth,@I5066875189@,Laughlin Flinn,9,birth,1690,"Amelia, Lunenburg, Virginia, United States","Amelia, Lunenburg, Virginia, United States",,,,not_found,,private
+@I5066879758@:birth,@I5066879758@,Elizabeth Stokes,9,birth,1709,"Prince George Amelia, Georgia, United States","Prince George Amelia, Georgia, United States",,,,not_found,,private
+@I12111802381@:birth,@I12111802381@,Dennis Capps,9,birth,1680,"Lower, Norfolk, Virginia, United States","Lower, Norfolk, Virginia, United States",36.8891632,-76.2598771,recreation_ground,matched,,private
+@I12111802392@:birth,@I12111802392@,Millborough LEWIS,9,birth,1684,"Virginia, United States","Virginia, United States",37.1232245,-78.4927721,Broad region,matched,,private
+@I12768664469@:birth,@I12768664469@,William Nathan Prather,9,birth,8 March 1699,"Piscataway, Prince George's, Maryland, United States","Piscataway, Prince George's, Maryland, United States",38.7006716,-76.9721965,hamlet,matched,,private
+@I12768664470@:birth,@I12768664470@,Martha Prather,9,birth,1707,"Prince George's, Maryland, United States","Prince George's, Maryland, United States",38.803929,-76.8518695,county,matched,,private
+@I12768666652@:birth,@I12768666652@,John Aldridge,9,birth,28 Mar 1712,"South River, Anne Arundel, Maryland, United States","South River, Anne Arundel, Maryland, United States",38.9245733,-76.5081207,river,matched,,private
+@I12768666653@:birth,@I12768666653@,Eleanor,9,birth,1714,"South River, Anne Arundel, Maryland, United States","South River, Anne Arundel, Maryland, United States",38.9245733,-76.5081207,river,matched,,private
+@I412315010542@:birth,@I412315010542@,Thomas Wyatt,9,birth,02 Jul 1681,"Cropredy, Oxfordshire, England","Cropredy, Oxfordshire, England",52.122826,-1.3280951,suburb,matched,,private
+@I412315010304@:birth,@I412315010304@,Lancelot Dawes,9,birth,1 Mar 1686,"Kibworth Harcourt, Leicestershire, England","Kibworth Harcourt, Leicestershire, England",52.5442128,-0.9931032,village,matched,,private
+@I412315010317@:birth,@I412315010317@,Elizabeth Barker,9,birth,1688,England,England,52.5310214,-1.2649062,Broad country,matched,,private
+@I1712023863@:birth,@I1712023863@,John J Hubbard,10,birth,30 Jul 1678,"Middletown, Middlesex, Connecticut, United States","Middletown, Middlesex, Connecticut, United States",41.5623178,-72.6509061,city,matched,,private
+@I1712023943@:birth,@I1712023943@,Mary Phillips,10,birth,15 Nov 1685,"Middletown, Middlesex, Connecticut, United States","Middletown, Middlesex, Connecticut, United States",41.5623178,-72.6509061,city,matched,,private
+@I1713250222@:birth,@I1713250222@,Ephraim Hollister,10,birth,15 MAR 1684,"Wethersfield, Hartford, Connecticut, USA","Wethersfield, Hartford, Connecticut, United States",41.7142665,-72.6525922,town,matched,,private
+@I1713250233@:birth,@I1713250233@,Elizabeth Green,10,birth,1696,"Stamford, Fairfield, Connecticut, USA","Stamford, Fairfield, Connecticut, United States",,,,not_found,,private
+@I5085438812@:birth,@I5085438812@,Richard Woodward,10,birth,26 Sep 1677,"Newton, Middlesex, Massachusetts, United States","Newton, Middlesex, Massachusetts, United States",42.3300435,-71.194862,city,matched,,private
+@I5085438836@:birth,@I5085438836@,Mary Nayle,10,birth,24 Sep 1684,"Newton, Middlesex, Massachusetts, United States","Newton, Middlesex, Massachusetts, United States",42.3300435,-71.194862,city,matched,,private
+@I12772618471@:birth,@I12772618471@,John Armstrong,10,birth,15 Dec 1678,"Norwich, New London, Connecticut, United States","Norwich, New London, Connecticut, United States",41.5243631,-72.0759134,city,matched,,private
+@I12772618475@:birth,@I12772618475@,Ann Worth,10,birth,16 Oct 1691,"Norwich, New London, Connecticut, United States","Norwich, New London, Connecticut, United States",41.5243631,-72.0759134,city,matched,,private
+@I12763315517@:birth,@I12763315517@,Thomas Miller,10,birth,6 May 1666,"Middletown, Middlesex, Connecticut, United States","Middletown, Middlesex, Connecticut, United States",41.5623178,-72.6509061,city,matched,,private
+@I12763315519@:birth,@I12763315519@,Mary Rowell,10,birth,5 Feb 1671,"Amesbury, Essex, Massachusetts, United States","Amesbury, Essex, Massachusetts, United States",42.8579536,-70.9300921,town,matched,,private
+@I1723431784@:birth,@I1723431784@,William Tyler,10,birth,Aug 1644,"Milford, New Haven, Connecticut, United States","Milford, New Haven, Connecticut, United States",41.3711857,-73.0318092,nature_reserve,matched,,private
+@I1723431791@:birth,@I1723431791@,Abigail Terrell,10,birth,3 Nov 1644,"Milford, New Haven, Connecticut, United States","Milford, New Haven, Connecticut, United States",41.3711857,-73.0318092,nature_reserve,matched,,private
+@I1723451309@:birth,@I1723451309@,Thomas Hall,10,birth,25 Mar 1649,"Wallingford, New Haven, Connecticut, United States","Wallingford, New Haven, Connecticut, United States",41.4564233,-72.8239356,town,matched,,private
+@I1723451324@:birth,@I1723451324@,Grace Watson,10,birth,31 Mar 1653,"Wallingford, New Haven, Connecticut, United States","Wallingford, New Haven, Connecticut, United States",41.4564233,-72.8239356,town,matched,,private
+@I1723336216@:birth,@I1723336216@,Charles Chauncey,10,birth,3 Sep 1668,"Stratford, Fairfield, Connecticut, United States","Stratford, Fairfield, Connecticut, United States",,,,not_found,,private
+@I1723336230@:birth,@I1723336230@,Sarah Burr,10,birth,25 Jul 1675,"Fairfield, Fairfield, Connecticut, United States","Fairfield, Fairfield, Connecticut, United States",41.1428951,-73.2584121,railway,matched,,private
+@I1723357084@:birth,@I1723357084@,John Wakeman,10,birth,1659,"Fairfield, Fairfield, Connecticut, United States","Fairfield, Fairfield, Connecticut, United States",41.1428951,-73.2584121,railway,matched,,private
+@I1723357105@:birth,@I1723357105@,Martha Hubbell,10,birth,24 Apr 1661,"Guilford, New Haven, Connecticut, United States","Guilford, New Haven, Connecticut, United States",41.2818335,-72.8759748,residential,matched,,private
+@I1737321978@:birth,@I1737321978@,Stephen Hine,10,birth,25 Oct 1663,"Milford, New Haven, Connecticut, United States","Milford, New Haven, Connecticut, United States",41.3711857,-73.0318092,nature_reserve,matched,,private
+@I1737321997@:birth,@I1737321997@,Sarah Bristol,10,birth,1 Feb 1668,"New Haven, New Haven, Connecticut, United States","New Haven, New Haven, Connecticut, United States",41.3082138,-72.9250518,city,matched,,private
+@I1737442726@:birth,@I1737442726@,Joseph Lines,10,birth,1665,"New Haven, New Haven, Connecticut, United States","New Haven, New Haven, Connecticut, United States",41.3082138,-72.9250518,city,matched,,private
+@I1737442798@:birth,@I1737442798@,Abigail Johnson,10,birth,6 Dec 1670,"New Haven, New Haven, Connecticut, United States","New Haven, New Haven, Connecticut, United States",41.3082138,-72.9250518,city,matched,,private
+@I1737472892@:birth,@I1737472892@,John Wilmot,10,birth,20 Jan 1667,"New Haven, New Haven, Connecticut, United States","New Haven, New Haven, Connecticut, United States",41.3082138,-72.9250518,city,matched,,private
+@I1737472931@:birth,@I1737472931@,Sarah Clark,10,birth,24 Oct 1671,"New Haven, New Haven, Connecticut, United States","New Haven, New Haven, Connecticut, United States",41.3082138,-72.9250518,city,matched,,private
+@I1720411339@:birth,@I1720411339@,Robert Williams,10,birth,1647,"Marion, Pembrokeshire, Wales","Marion, Pembrokeshire, Wales",,,,not_found,,private
+@I1720411379@:birth,@I1720411379@,Gwen Cadwallader,10,birth,1670,"Goshen, Chester, Pennsylvania, United States","Goshen, Chester, Pennsylvania, United States",39.9735711,-75.5812707,city,matched,,private
+@I13850718399@:birth,@I13850718399@,Humphrey Eaton,10,birth,1675,Wales,"Wales, United Kingdom",52.2928116,-3.73893,Broad country,matched,,private
+@I13850718406@:birth,@I13850718406@,Martha Batte,10,birth,2 Jul 1672,"Bristol, Henrico, Virginia, United States","Bristol, Henrico, Virginia, United States",37.692215,-77.6128091,residential,matched,,private
+@I1723471804@:birth,@I1723471804@,Joseph Marks,10,birth,1 Jul 1671,"Andover, Essex, Massachusetts, United States","Andover, Essex, Massachusetts, United States",42.65717,-71.1408776,town,matched,,private
+@I1723471819@:birth,@I1723471819@,Mary Marks,10,birth,3 Jul 1673,"Springfield, Worcester, Massachusetts, United States","Springfield, Worcester, Massachusetts, United States",42.1533419,-72.5184437,amenity,matched,,private
+@I1723478000@:birth,@I1723478000@,John Ledyard,10,birth,26 Jul 1700,"Moreland, Montgomery, Pennsylvania, United States","Moreland, Montgomery, Pennsylvania, United States",40.1602544,-75.1045218,city,matched,,private
+@I1723478022@:birth,@I1723478022@,Charity Wheatley,10,birth,22 Aug 1687,"Pennsylvania, United States","Pennsylvania, United States",40.9699889,-77.7278831,Broad region,matched,,private
+@I12769487809@:birth,@I12769487809@,Thomas Oliphant West,10,birth,1669,"West Point, King William, Virginia, United States","West Point, King William, Virginia, United States",37.5315303,-76.7963566,town,matched,,private
+@I12769487810@:birth,@I12769487810@,Agnes Ester Burton,10,birth,1670,"King William, King William, Virginia, United States","King William, King William, Virginia, United States",37.6877935,-77.0207463,census,matched,,private
+@I1718134791@:birth,@I1718134791@,Daniel Weeks,10,birth,1655,"Hempstead, Nassau, New York, United States","Hempstead, Nassau, New York, United States",40.6736812,-73.6190736,municipality,matched,,private
+@I1718134818@:birth,@I1718134818@,Mary Alling,10,birth,1672,"Long Island City, Queens, New York, United States","Long Island City, Queens, New York, United States",40.7455316,-73.9484995,quarter,matched,,private
+@I12790492826@:birth,@I12790492826@,Nathaniel Duncan,10,birth,1675,,,,,,no_location,,private
+@I12790492829@:birth,@I12790492829@,Grace,10,birth,1678,"Albemarle Parrish, Surry, Virginia, United States","Albemarle Parrish, Surry, Virginia, United States",,,,not_found,,private
+@I12788746354@:birth,@I12788746354@,James Anderson,10,birth,1663,"Charles City, Charles, Virginia, United States","Charles City, Charles, Virginia, United States",37.342801,-77.0664642,census,matched,,private
+@I12788746355@:birth,@I12788746355@,Elizabeth Thweatt,10,birth,1670,"Charles City, Charles, Virginia, United States","Charles City, Charles, Virginia, United States",37.342801,-77.0664642,census,matched,,private
+@I12768653558@:birth,@I12768653558@,Jacob Merten,10,birth,1634,"Notzingen, Esslingen, Baden-Wuerttemberg, Germany","Notzingen, Esslingen, Baden-Wuerttemberg, Germany",48.6704113,9.4576869,village,matched,,private
+@I12768653559@:birth,@I12768653559@,Margrethe Eichen,10,birth,1638,"Siegen, Siegen-Wittgenstein, Nordrhein-Westfalen, Germany","Siegen, Siegen-Wittgenstein, Nordrhein-Westfalen, Germany",50.8759626,8.0164616,railway,matched,,private
+@I12048637857@:birth,@I12048637857@,Henrich Spielmann,10,birth,1646,"Siegen, Siegen-Wittgenstein, Nordrhein-Westfalen, Germany","Siegen, Siegen-Wittgenstein, Nordrhein-Westfalen, Germany",50.8759626,8.0164616,railway,matched,,private
+@I12048637872@:birth,@I12048637872@,Agnes Risserodt,10,birth,1646,"Seelbach, Limburg-Weilburg, Hessen, Germany","Seelbach, Limburg-Weilburg, Hessen, Germany",50.4172938,8.2311912,village,matched,,private
+@I5028571188@:birth,@I5028571188@,Thomas Wells,10,birth,5 Sep 1653,"Queen Anne Parish, Prince George, Maryland, United States","Queen Anne Parish, Prince George, Maryland, United States",,,,not_found,,private
+@I5028571198@:birth,@I5028571198@,Frances Smith,10,birth,1657,"Queen Anne Parish, Prince George, Maryland, United States","Queen Anne Parish, Prince George, Maryland, United States",,,,not_found,,private
+@I12768575927@:birth,@I12768575927@,Richard Duckett,10,birth,1675,"London, London, England","London, London, England",51.5156177,-0.0919983,city,matched,,private
+@I12768575931@:birth,@I12768575931@,Charity Jacob,10,birth,5 Jan 1681,"South River, Anne Arundel, Maryland, United States","South River, Anne Arundel, Maryland, United States",38.9245733,-76.5081207,river,matched,,private
+@I12768633167@:birth,@I12768633167@,Joseph Lakin,10,birth,1669,"Massachusetts, United States","Massachusetts, United States",42.3788774,-72.032366,Broad region,matched,,private
+@I12768633169@:birth,@I12768633169@,Hannah Lakin,10,birth,29 Jan 1657,"Alderwaisaire, Staffordshire, England","England, United Kingdom",52.5310214,-1.2649062,country/constituent country,approximate,England-level fallback for unresolved or potentially misleading geocode; original location retained.,private
+@I12784606382@:birth,@I12784606382@,William Lee,10,birth,1651,"Northcumberland, Northcumberland, Virginia, United States","Northcumberland, Northcumberland, Virginia, United States",,,,not_found,,private
+@I12784606384@:birth,@I12784606384@,Ann Didsbury,10,birth,1654,"Europe, Fayette, Georgia, United States","Europe, Fayette, Georgia, United States",,,,not_found,,private
+@I12055498542@:birth,@I12055498542@,Gregor Jonas Huber,10,birth,6 Jul 1668,"Oberkulm, Aargau, Switzerland","Oberkulm, Aargau, Switzerland",47.2989191,8.1216116,village,matched,,private
+@I12055498567@:birth,@I12055498567@,Anna Maria Kruetzer,10,birth,16 Jun 1675,"Ellerstadt, Bad Durkheim, Rheinland-Pfalz, Germany","Ellerstadt, Bad Durkheim, Rheinland-Pfalz, Germany",49.4631041,8.2617078,village,matched,,private
+@I5066879708@:birth,@I5066879708@,Laughlin Flinn,10,birth,1669,"Down, Down, Ireland","Down, Down, Ireland",54.6050093,-5.8314695,office,matched,,private
+@I5066879725@:birth,@I5066879725@,Margaret Laughlin Flinn,10,birth,1673,"Ulster, Down, Ireland","Ulster, Down, Ireland",54.6468416,-5.7936064,tourism,matched,,private
+@I12782875626@:birth,@I12782875626@,William Capps,10,birth,1617,"Kecoughtan, Elizabeth, Virginia, United States","Kecoughtan, Elizabeth, Virginia, United States",37.0550954,-76.3176734,amenity,matched,,private
+@I12782875628@:birth,@I12782875628@,Margaret Woodhouse,10,birth,1615,"Lynnhaven, Princess Anne, Virginia, United States","Lynnhaven, Princess Anne, Virginia, United States",36.8345918,-76.084595,amenity,matched,,private
+@I12782877607@:birth,@I12782877607@,John Lewis,10,birth,1660,"Spotsylvania, Spotsylvania, Virginia, United States","Spotsylvania, Spotsylvania, Virginia, United States",38.2202509,-77.4406119,railway,matched,,private
+@I12782877610@:birth,@I12782877610@,Mary Garner,10,birth,1660,"Spotsylvania, Spotsylvania, Virginia, United States","Spotsylvania, Spotsylvania, Virginia, United States",38.2202509,-77.4406119,railway,matched,,private
+@I12775349600@:birth,@I12775349600@,William Nathan Prather,10,birth,1670,"Calvert, Maryland, United States","Calvert, Maryland, United States",38.5288529,-76.537764,county,matched,,private
+@I12775349602@:birth,@I12775349602@,Ann Yates,10,birth,1672,"Calvert, Maryland, United States","Calvert, Maryland, United States",38.5288529,-76.537764,county,matched,,private
+@I12782891531@:birth,@I12782891531@,John Prather,10,birth,12 Sep 1666,"Calvert, Maryland, United States","Calvert, Maryland, United States",38.5288529,-76.537764,county,matched,,private
+@I12782891533@:birth,@I12782891533@,Elizabeth Biggers,10,birth,1670,"Prince George, Maryland, United States","Prince George, Maryland, United States",38.803929,-76.8518695,county,matched,,private
+@I12768668022@:birth,@I12768668022@,Thomas Aldridge,10,birth,5 Nov 1680,"All Hallows Parish, Anne Arundel, Maryland, United States","All Hallows Parish, Anne Arundel, Maryland, United States",,,,not_found,,private
+@I12768668025@:birth,@I12768668025@,Elizabeth Purdy,10,birth,5 Nov 1680,"South River, Anne Arundel, Maryland, United States","South River, Anne Arundel, Maryland, United States",38.9245733,-76.5081207,river,matched,,private
+@I412315010576@:birth,@I412315010576@,THOMAS WYATT (9th mmggf),10,birth,22 Aug 1654,"Cropredy, Oxfordshire, England","Cropredy, Oxfordshire, England",52.122826,-1.3280951,suburb,matched,,private
+@I412315010581@:birth,@I412315010581@,Mary  9x,10,birth,Abt. 1660,"Oxfordshire, England","Oxfordshire, England",51.833333,-1.25,county,matched,,private
+@I412315010338@:birth,@I412315010338@,Thomas Dawes,10,birth,before 1661,"Westmorelan, England","England, United Kingdom",52.5310214,-1.2649062,country/constituent country,approximate,England-level fallback for unresolved or potentially misleading geocode; original location retained.,private
+@I412315010354@:birth,@I412315010354@,Frances  Palliser,10,birth,1664,"York, England","York, England",53.9656579,-1.0743052,county,matched,,private
+@I412315010379@:birth,@I412315010379@,Thomasin Trist,10,birth,1667,"Medford, Northamptonshire, , England","England, United Kingdom",52.5310214,-1.2649062,country/constituent country,approximate,England-level fallback for unresolved or potentially misleading geocode; original location retained.,private
+@I1712042053@:birth,@I1712042053@,"Joseph Sr, Hubbard",11,birth,10 DEC 1643,"Hartford, Hartford, Connecticut, USA","Hartford, Hartford, Connecticut, United States",41.7661621,-72.6732726,city,matched,,private
+@I1712042107@:birth,@I1712042107@,Mary Porter,11,birth,24 FEB 1646,"Farmington, Hartford, Connecticut, USA","Farmington, Hartford, Connecticut, United States",41.7198216,-72.8320435,town,matched,,private
+@I12763301404@:birth,@I12763301404@,George Phillips,11,birth,3 Jun 1664,"Rowley, Essex, Massachusetts, United States","Rowley, Essex, Massachusetts, United States",42.7136977,-70.8818364,village,matched,,private
+@I12763301409@:birth,@I12763301409@,Sarah Hallett,11,birth,19 Mar 1673,"Queens, Queens, New York, United States","Queens, Queens, New York, United States",40.7135078,-73.8283132,suburb,matched,,private
+@I1713252811@:birth,@I1713252811@,John Hollister,11,birth,1642,"Wethersfield, Hartford, Connecticut, United States","Wethersfield, Hartford, Connecticut, United States",41.7142665,-72.6525922,town,matched,,private
+@I1713252825@:birth,@I1713252825@,Sarah Goodrich,11,birth,8 Aug 1649,"Wethersfield, Hartford, Connecticut, United States","Wethersfield, Hartford, Connecticut, United States",41.7142665,-72.6525922,town,matched,,private
+@I12763323225@:birth,@I12763323225@,John Green,11,birth,1681,"Clinton, Dutchess, New York, United States","Clinton, Dutchess, New York, United States",41.85,-73.816667,municipality,matched,,private
+@I12763323228@:birth,@I12763323228@,Elizabeth Tobias,11,birth,1670,,,,,,no_location,,private
+@I5085446592@:birth,@I5085446592@,John WOODWARD,11,birth,28 Mar 1649,"Watertown, Middlesex, Massachusetts, United States","Watertown, Middlesex, Massachusetts, United States",42.3652576,-71.1843234,city,matched,,private
+@I5085446609@:birth,@I5085446609@,Rebecca ROBBINS,11,birth,1651,"Newton, Middlesex, Massachusetts, United States","Newton, Middlesex, Massachusetts, United States",42.3300435,-71.194862,city,matched,,private
+@I12813500909@:birth,@I12813500909@,Henry Nayle,11,birth,1648,"Thornbury, Chester, Pennsylvania, United States","Thornbury, Chester, Pennsylvania, United States",39.9229642,-75.5571749,city,matched,,private
+@I12813500912@:birth,@I12813500912@,Deborah Maddox,11,birth,30 Apr 1666,"Chester, Cheshire, England","Chester, Cheshire, England",53.1908873,-2.8908955,city,matched,,private
+@I12772619715@:birth,@I12772619715@,Benjamin ARMSTRONG,11,birth,1648,"Norwich, New London, Connecticut, United States","Norwich, New London, Connecticut, United States",41.5243631,-72.0759134,city,matched,,private
+@I12772619716@:birth,@I12772619716@,Rachel BLANCHE,11,birth,1652,"Norwich, New London, Connecticut, United States","Norwich, New London, Connecticut, United States",41.5243631,-72.0759134,city,matched,,private
+@I12772626325@:birth,@I12772626325@,James Worth,11,birth,1660,"Boston, Suffolk, Massachusetts, United States","Boston, Suffolk, Massachusetts, United States",42.3588336,-71.0578303,city,matched,,private
+@I12772626326@:birth,@I12772626326@,Elizabeth Worth,11,birth,1664,"Boston, Suffolk, Massachusetts, United States","Boston, Suffolk, Massachusetts, United States",42.3588336,-71.0578303,city,matched,,private
+@I1723437383@:birth,@I1723437383@,Laurence Tyler,11,birth,1593,"Cranbrook, Kent, England","Cranbrook, Kent, England",51.0965459,0.5321089,town,matched,,private
+@I1723437391@:birth,@I1723437391@,Dorothy,11,birth,1595,"Cranbrook, Kent, England","Cranbrook, Kent, England",51.0965459,0.5321089,town,matched,,private
+@I1775724041@:birth,@I1775724041@,Roger Terrill,11,birth,1612,"Stepheney, Middlesex, England","England, United Kingdom",52.5310214,-1.2649062,country/constituent country,approximate,England-level fallback for unresolved or potentially misleading geocode; original location retained.,private
+@I1775724338@:birth,@I1775724338@,Abigail Ufford,11,birth,1618,England,England,52.5310214,-1.2649062,Broad country,matched,,private
+@I1723455099@:birth,@I1723455099@,John Hall,11,birth,Jun 1605,England,England,52.5310214,-1.2649062,Broad country,matched,,private
+@I1723455126@:birth,@I1723455126@,Jane Woolen,11,birth,1620,"Wallingford, New Haven, Connecticut, United States","Wallingford, New Haven, Connecticut, United States",41.4564233,-72.8239356,town,matched,,private
+@I1723459754@:birth,@I1723459754@,Edward Watson,11,birth,10 Mar 1610,"Plymouth, Litchfield, Connecticut, United States","Plymouth, Litchfield, Connecticut, United States",,,,not_found,,private
+@I1723460258@:birth,@I1723460258@,Grace Walker,11,birth,1620,"New Haven, New Haven, Connecticut, United States","New Haven, New Haven, Connecticut, United States",41.3082138,-72.9250518,city,matched,,private
+@I1723401882@:birth,@I1723401882@,Israel Chauncey,11,birth,1644,"Scituate, Plymouth, Massachusetts, United States","Scituate, Plymouth, Massachusetts, United States",42.1924492,-70.7261966,town,matched,,private
+@I1723401904@:birth,@I1723401904@,Mary Nichols,11,birth,2 Feb 1648,"Stratford, Fairfield, Connecticut, United States","Stratford, Fairfield, Connecticut, United States",,,,not_found,,private
+@I1723343634@:birth,@I1723343634@,John Burr,11,birth,1633,"Roxbury, Norfolk, Massachusetts, United States","Roxbury, Norfolk, Massachusetts, United States",42.3085511,-71.1593554,park,matched,,private
+@I1723343650@:birth,@I1723343650@,Sarah Fitch,11,birth,24 Jul 1631,"Bocking, Essex, England","Bocking, Essex, England",51.8838073,0.5499129,village,matched,,private
+@I12049257080@:birth,@I12049257080@,Samuel Wakeman,11,birth,7 Jun 1635,"Hartford, Hartford, Connecticut, United States","Hartford, Hartford, Connecticut, United States",41.7661621,-72.6732726,city,matched,,private
+@I12049257109@:birth,@I12049257109@,Hannah Goodyear,11,birth,1637,"St Mary Woolnoth, London, England","England, United Kingdom",52.5310214,-1.2649062,country/constituent country,approximate,England-level fallback for unresolved or potentially misleading geocode; original location retained.,private
+@I12049263686@:birth,@I12049263686@,Richard Hubbell,11,birth,1627,"Great Britain, Plymouth, Wales","Great Britain, Plymouth, Wales",,,,not_found,,private
+@I12049263692@:birth,@I12049263692@,Elizabeth Meigs,11,birth,1631,"Weymouth, Dorset, England","Weymouth, Dorset, England",50.6096257,-2.4543424,town,matched,,private
+@I1737329869@:birth,@I1737329869@,Thomas Hine,11,birth,1627,"Milford, New Haven, Connecticut, United States","Milford, New Haven, Connecticut, United States",41.3711857,-73.0318092,nature_reserve,matched,,private
+@I1737329905@:birth,@I1737329905@,Elizabeth Lane,11,birth,1625,"Milford, New Haven, Connecticut, United States","Milford, New Haven, Connecticut, United States",41.3711857,-73.0318092,nature_reserve,matched,,private
+@I1737365269@:birth,@I1737365269@,Henry Bristol,11,birth,25 Dec 1625,"Bristol, Somerset, England","Bristol, Somerset, England",51.1872576,-3.0870714,hamlet,matched,,private
+@I1737365321@:birth,@I1737365321@,Lydia Brown,11,birth,1637,"New Haven, New Haven, Connecticut, United States","New Haven, New Haven, Connecticut, United States",41.3082138,-72.9250518,city,matched,,private
+@I1737451536@:birth,@I1737451536@,Ralph Lines,11,birth,1623,"Badby, Northamptonshire, England","Badby, Northamptonshire, England",52.2261761,-1.1814946,village,matched,,private
+@I1737451566@:birth,@I1737451566@,Alice Budd,11,birth,1627,"Badby, Northamptonshire, England","Badby, Northamptonshire, England",52.2261761,-1.1814946,village,matched,,private
+@I1737493717@:birth,@I1737493717@,William Wilmot,11,birth,1624,"New Haven, New Haven, Connecticut, United States","New Haven, New Haven, Connecticut, United States",41.3082138,-72.9250518,city,matched,,private
+@I1737493755@:birth,@I1737493755@,Sarah Thomas,11,birth,1639,"New Haven, New Haven, Connecticut, United States","New Haven, New Haven, Connecticut, United States",41.3082138,-72.9250518,city,matched,,private
+@I1720425255@:birth,@I1720425255@,Ellis Williams,11,birth,1621,"Marion, Pembrokeshire, Wales","Marion, Pembrokeshire, Wales",,,,not_found,,private
+@I1720425273@:birth,@I1720425273@,Ellin Williams,11,birth,1625,"Pembrokeshire, Wales","Pembrokeshire, Wales",51.8339209,-4.916667,county,matched,,private
+@I5014998176@:birth,@I5014998176@,Marks,11,birth,1651,"Essex, Essex, Massachusetts, United States","Essex, Essex, Massachusetts, United States",42.6326501,-70.7803543,village,matched,,private
+@I1737542989@:birth,@I1737542989@,Wheatley,11,birth,1660,,,,,,no_location,,private
+@I12769491137@:birth,@I12769491137@,John West,11,birth,6 Jun 1632,"York River, New Kent, Virginia, United States","York River, New Kent, Virginia, United States",37.3154374,-76.5920459,river,matched,,private
+@I12769491140@:birth,@I12769491140@,Ursula Unity Croshaw,11,birth,8 Feb 1636,"West Point, King William, Virginia, United States","West Point, King William, Virginia, United States",37.5315303,-76.7963566,town,matched,,private
+@I1718142231@:birth,@I1718142231@,FRANCIS Weekes,11,birth,1616,"Broadword, Devon, England","England, United Kingdom",52.5310214,-1.2649062,country/constituent country,approximate,England-level fallback for unresolved or potentially misleading geocode; original location retained.,private
+@I1718142244@:birth,@I1718142244@,Elizabeth LUTHER,11,birth,1626,"Devon, England","Devon, England",50.7241405,-3.6607788,ceremonial,matched,,private
+@I1775675219@:birth,@I1775675219@,ABRAHAM Alling,11,birth,1630,"Massachusetts, United States","Massachusetts, United States",42.3788774,-72.032366,Broad region,matched,,private
+@I1775675454@:birth,@I1775675454@,Mary Gatchell,11,birth,1648,"Massachusetts, United States","Massachusetts, United States",42.3788774,-72.032366,Broad region,matched,,private
+@I12788748142@:birth,@I12788748142@,Reynard Anderson,11,birth,1640,"Charles City, Charles, Virginia, United States","Charles City, Charles, Virginia, United States",37.342801,-77.0664642,census,matched,,private
+@I12788748143@:birth,@I12788748143@,Elizabeth Skiffen,11,birth,1640,"Virginia, United States","Virginia, United States",37.1232245,-78.4927721,Broad region,matched,,private
+@I5028593120@:birth,@I5028593120@,Thomas Wells,11,birth,1619,England,England,52.5310214,-1.2649062,Broad country,matched,,private
+@I5028593129@:birth,@I5028593129@,Elizabeth Mellows,11,birth,1620,England,England,52.5310214,-1.2649062,Broad country,matched,,private
+@I12768580035@:birth,@I12768580035@,William Duckett,11,birth,23 May 1624,"Corsham, Wiltshire, England","Corsham, Wiltshire, England",51.4268594,-2.1846229,suburb,matched,,private
+@I12768580036@:birth,@I12768580036@,Elizabeth Henshaw,11,birth,1655,"Kensington, Middlesex, England","England, United Kingdom",52.5310214,-1.2649062,country/constituent country,approximate,England-level fallback for unresolved or potentially misleading geocode; original location retained.,private
+@I12768582354@:birth,@I12768582354@,John JACOB,11,birth,28 Dec 1628,"Dover, Kent, England","Dover, Kent, England",51.1251275,1.3134228,town,matched,,private
+@I12768582357@:birth,@I12768582357@,Anne Cheney,11,birth,1661,"Anne Arundel, Maryland, United States","Anne Arundel, Maryland, United States",38.9722583,-76.573454,county,matched,,private
+@I12781780819@:birth,@I12781780819@,Johann Heinrich Huber,11,birth,1644,"Oberkulm, Aargau, Switzerland","Oberkulm, Aargau, Switzerland",47.2989191,8.1216116,village,matched,,private
+@I12781780821@:birth,@I12781780821@,Maria Margaretta Hoffman,11,birth,1646,"Lenzburg, Aargau, Switzerland","Lenzburg, Aargau, Switzerland",47.3873136,8.1821873,town,matched,,private
+@I12782880308@:birth,@I12782880308@,William Capps,11,birth,1575,"Norwich, Norfolk, England","Norwich, Norfolk, England",52.6285576,1.2923954,city,matched,,private
+@I12782880310@:birth,@I12782880310@,Catherine Jernegan,11,birth,1595,"Norwich, Norfolk, England","Norwich, Norfolk, England",52.6285576,1.2923954,city,matched,,private
+@I12775351545@:birth,@I12775351545@,Jonathan Prather,11,birth,1630,"Norfolk, Independent Cities, Virginia, United States","Norfolk, Independent Cities, Virginia, United States",,,,not_found,,private
+@I12775351549@:birth,@I12775351549@,Lyle Jane Mckay,11,birth,1635,"Norfolk, Independent Cities, Virginia, United States","Norfolk, Independent Cities, Virginia, United States",,,,not_found,,private
+@I12782894778@:birth,@I12782894778@,George Yate,11,birth,1640,"Buckland, Berkshire, England","England, United Kingdom",52.5310214,-1.2649062,country/constituent country,approximate,England-level fallback for unresolved or potentially misleading geocode; original location retained.,private
+@I12782894779@:birth,@I12782894779@,Mary Wells,11,birth,1631,"Norfolk, Independent Cities, Virginia, United States","Norfolk, Independent Cities, Virginia, United States",,,,not_found,,private
+@I12782904266@:birth,@I12782904266@,Nicholas Aldridge,11,birth,28 Dec 1653,"Wiltshire, Hampshire, England","England, United Kingdom",52.5310214,-1.2649062,country/constituent country,approximate,England-level fallback for unresolved or potentially misleading geocode; original location retained.,private
+@I12782904267@:birth,@I12782904267@,Martha Besson,11,birth,1662,"All Hallows, Anne Arundel, Maryland, United States","All Hallows, Anne Arundel, Maryland, United States",38.9203947,-76.633109,amenity,matched,,private
+@I12782905934@:birth,@I12782905934@,John Purdy,11,birth,1654,"South River, Anne Arundel, Maryland, United States","South River, Anne Arundel, Maryland, United States",38.9245733,-76.5081207,river,matched,,private
+@I12782905937@:birth,@I12782905937@,Purdy,11,birth,1658,"South River, Anne Arundel, Maryland, United States","South River, Anne Arundel, Maryland, United States",38.9245733,-76.5081207,river,matched,,private
+@I412315010389@:birth,@I412315010389@,William Dawes,11,birth,abt 1641,"Reaqill, Grange, England","England, United Kingdom",52.5310214,-1.2649062,country/constituent country,approximate,England-level fallback for unresolved or potentially misleading geocode; original location retained.,private
+@I412315010420@:birth,@I412315010420@,Margaret Lancaster,11,birth,,"Barton End, Gloucestershire, England","England, United Kingdom",52.5310214,-1.2649062,country/constituent country,approximate,England-level fallback for unresolved or potentially misleading geocode; original location retained.,private
+@I1712052236@:birth,@I1712052236@,George Hubbard Sr.,12,birth,14 MAR 1601,"Glastonbury, Somerset, England","Glastonbury, Somerset, England",51.14804,-2.716577,town,matched,,private
+@I1712052289@:birth,@I1712052289@,Elizabeth Watts,12,birth,1618,"Hartford, Hartford, Connecticut, United States","Hartford, Hartford, Connecticut, United States",41.7661621,-72.6732726,city,matched,,private
+@I12096280043@:birth,@I12096280043@,Robert Porter,12,birth,1624,"Essex, England","Essex, England",51.7704679,0.4646698,county,matched,,private
+@I12763303796@:birth,@I12763303796@,Samuel Phillips,12,birth,22 Dec 1624,"Boxford, Essex, Massachusetts, United States","Boxford, Essex, Massachusetts, United States",42.6605844,-70.9971204,village,matched,,private
+@I12763303798@:birth,@I12763303798@,Sarah Appleton,12,birth,1629,"Reydon, Suffolk, England","Reydon, Suffolk, England",52.3383192,1.6687647,village,matched,,private
+@I12763335463@:birth,@I12763335463@,William Hallett,12,birth,Oct 1648,"Long Island City, Queens, New York, United States","Long Island City, Queens, New York, United States",40.7455316,-73.9484995,quarter,matched,,private
+@I12763335464@:birth,@I12763335464@,Sarah Woolsey,12,birth,3 Aug 1650,"Flushing, Queens, New York, United States","Flushing, Queens, New York, United States",40.7654301,-73.8174291,quarter,matched,,private
+@I1713259421@:birth,@I1713259421@,John Hollister,12,birth,1612,"Bristol, Somerset, England","Bristol, Somerset, England",51.1872576,-3.0870714,hamlet,matched,,private
+@I1713259434@:birth,@I1713259434@,Joanna Joan Treat,12,birth,24 May 1618,"South Trundle, Somerset, England","England, United Kingdom",52.5310214,-1.2649062,country/constituent country,approximate,England-level fallback for unresolved or potentially misleading geocode; original location retained.,private
+@I1723150846@:birth,@I1723150846@,William Goodrich,12,birth,May 1616,"Probably near Bury St Edmonds, Suffolk, England","England, United Kingdom",52.5310214,-1.2649062,country/constituent country,approximate,England-level fallback for unresolved or potentially misleading geocode; original location retained.,private
+@I1723150874@:birth,@I1723150874@,Sarah Marvin,12,birth,27 Dec 1631,England,England,52.5310214,-1.2649062,Broad country,matched,,private
+@I5085452622@:birth,@I5085452622@,George Woodward,12,birth,1619,"Ipswich, Suffolk, England","Ipswich, Suffolk, England",52.0579324,1.1528095,town,matched,,private
+@I5085452741@:birth,@I5085452741@,Mary Gibbson,12,birth,1625,"Watertown, Middlesex, Massachusetts, United States","Watertown, Middlesex, Massachusetts, United States",42.3652576,-71.1843234,city,matched,,private
+@I12813501870@:birth,@I12813501870@,Nayle,12,birth,1622,"Thornbury, Chester, Pennsylvania, United States","Thornbury, Chester, Pennsylvania, United States",39.9229642,-75.5571749,city,matched,,private
+@I12772621076@:birth,@I12772621076@,Jonathan ARMSTRONG,12,birth,1622,"Westerly, Washington, Rhode Island, United States","Westerly, Washington, Rhode Island, United States",41.3775996,-71.8272911,town,matched,,private
+@I12772621078@:birth,@I12772621078@,Martha Armstrong,12,birth,1626,"Westerly, Washington, Rhode Island, United States","Westerly, Washington, Rhode Island, United States",41.3775996,-71.8272911,town,matched,,private
+@I12772627497@:birth,@I12772627497@,Lionel Worth,12,birth,1627,"Washfield, Devon, England","Washfield, Devon, England",50.927639,-3.5146784,village,matched,,private
+@I12772627501@:birth,@I12772627501@,Susannah Whipple,12,birth,1 Sep 1622,"Bocking, Essex, England","Bocking, Essex, England",51.8838073,0.5499129,village,matched,,private
+@I1723440843@:birth,@I1723440843@,Laurence Tyler,12,birth,9 Nov 1567,"Shrewsbury, Shropshire, England","Shrewsbury, Shropshire, England",52.707755,-2.7540658,town,matched,,private
+@I1723440858@:birth,@I1723440858@,Ellen Sale,12,birth,7 Nov 1568,"Chesham, Buckinghamshire, England","England, United Kingdom",52.5310214,-1.2649062,country/constituent country,approximate,England-level fallback for unresolved or potentially misleading geocode; original location retained.,private
+@I12023722979@:birth,@I12023722979@,Robert Terrell,12,birth,1586,"Reading, Berkshire, England","England, United Kingdom",52.5310214,-1.2649062,country/constituent country,approximate,England-level fallback for unresolved or potentially misleading geocode; original location retained.,private
+@I12023722985@:birth,@I12023722985@,Jane Baldwin M,12,birth,1598,"Reading, Berkshire, England","England, United Kingdom",52.5310214,-1.2649062,country/constituent country,approximate,England-level fallback for unresolved or potentially misleading geocode; original location retained.,private
+@I12023713273@:birth,@I12023713273@,Thomas Ufford,12,birth,1590,"Newbourn, Suffolk, England","England, United Kingdom",52.5310214,-1.2649062,country/constituent country,approximate,England-level fallback for unresolved or potentially misleading geocode; original location retained.,private
+@I12023713283@:birth,@I12023713283@,Isabel Camp Bryan,12,birth,1594,"Aylesbury, Buckinghamshire, England","Aylesbury, Buckinghamshire, England",51.8161412,-0.8130383,town,matched,,private
+@I1723462610@:birth,@I1723462610@,Robert Watson,12,birth,1570,"Wath Upon Dearne, Yorkshire, England","Wath Upon Dearne, Yorkshire, England",53.5025235,-1.3450651,town,matched,,private
+@I1723462618@:birth,@I1723462618@,Elizabeth Watson,12,birth,1579,"Plymouth, Litchfield, Connecticut, United States","Plymouth, Litchfield, Connecticut, United States",,,,not_found,,private
+@I1723405665@:birth,@I1723405665@,Charles Chauncey,12,birth,5 Nov 1592,"Yardley Bury, Hertfordshire, England","England, United Kingdom",52.5310214,-1.2649062,country/constituent country,approximate,England-level fallback for unresolved or potentially misleading geocode; original location retained.,private
+@I1723405687@:birth,@I1723405687@,Catherine Eyre,12,birth,2 Nov 1604,"New Sarum, Wiltshire, England","New Sarum, Wiltshire, England",51.0690613,-1.7954134,city,matched,,private
+@I12772611511@:birth,@I12772611511@,Isaac Nichols,12,birth,1620,"Fairfield, Fairfield, Connecticut, United States","Fairfield, Fairfield, Connecticut, United States",41.1428951,-73.2584121,railway,matched,,private
+@I12772611517@:birth,@I12772611517@,Marjorie Margaret Washburn,12,birth,1646,"Stratford, Fairfield, Connecticut, United States","Stratford, Fairfield, Connecticut, United States",,,,not_found,,private
+@I1723348330@:birth,@I1723348330@,Jehue Burr,12,birth,1596,"Roxbury, Suffolk, England","England, United Kingdom",52.5310214,-1.2649062,country/constituent country,approximate,England-level fallback for unresolved or potentially misleading geocode; original location retained.,private
+@I1723348340@:birth,@I1723348340@,Elizabeth Cable,12,birth,1598,England,England,52.5310214,-1.2649062,Broad country,matched,,private
+@I1723353507@:birth,@I1723353507@,Thomas Fitch,12,birth,1590,"Bocking, Essex, England","Bocking, Essex, England",51.8838073,0.5499129,village,matched,,private
+@I1723353525@:birth,@I1723353525@,Anna Reeve,12,birth,29 Nov 1590,"Bocking, Essex, England","Bocking, Essex, England",51.8838073,0.5499129,village,matched,,private
+@I12049282680@:birth,@I12049282680@,John Wakeman,12,birth,29 Mar 1601,"Ribbesford, Worcestershire, England","Ribbesford, Worcestershire, England",52.364074,-2.3142509,hamlet,matched,,private
+@I12049282689@:birth,@I12049282689@,Elizabeth Hopkins,12,birth,7 Oct 1610,England,England,52.5310214,-1.2649062,Broad country,matched,,private
+@I12049297472@:birth,@I12049297472@,Stephen GOODYEAR,12,birth,1598,"London, St Gregory, By St Paul, England","England, United Kingdom",52.5310214,-1.2649062,country/constituent country,approximate,England-level fallback for unresolved or potentially misleading geocode; original location retained.,private
+@I12049297492@:birth,@I12049297492@,Mary Lewen,12,birth,1603,"London, Middlesex, England","England, United Kingdom",52.5310214,-1.2649062,country/constituent country,approximate,England-level fallback for unresolved or potentially misleading geocode; original location retained.,private
+@I12049303811@:birth,@I12049303811@,Richard Hubbell,12,birth,Jun 1598,"Bewdley, Worcestershire, England","Bewdley, Worcestershire, England",52.3754763,-2.3162408,town,matched,,private
+@I12049303848@:birth,@I12049303848@,Sarah Wakeman,12,birth,23 Apr 1593,"Bewdley, Worcestershire, England","Bewdley, Worcestershire, England",52.3754763,-2.3162408,town,matched,,private
+@I12772082011@:birth,@I12772082011@,John Meigs,12,birth,29 Feb 1612,"Bradford, Dorset, England","Bradford, Dorset, England",50.9342937,-2.5918593,suburb,matched,,private
+@I12772082015@:birth,@I12772082015@,Tomasine Fry,12,birth,29 Feb 1612,"Weymouth, Dorset, England","Weymouth, Dorset, England",50.6096257,-2.4543424,town,matched,,private
+@I1737334345@:birth,@I1737334345@,Thomas Hine,12,birth,1580,England,England,52.5310214,-1.2649062,Broad country,matched,,private
+@I1737343906@:birth,@I1737343906@,Abigail Ward,12,birth,1608,"Nazing, Essex, England","England, United Kingdom",52.5310214,-1.2649062,country/constituent country,approximate,England-level fallback for unresolved or potentially misleading geocode; original location retained.,private
+@I1775758685@:birth,@I1775758685@,John Lane,12,birth,1603,"New Haven, New Haven, Connecticut, United States","New Haven, New Haven, Connecticut, United States",41.3082138,-72.9250518,city,matched,,private
+@I1775758758@:birth,@I1775758758@,Kattareen Katherine,12,birth,1600,,,,,,no_location,,private
+@I12788739332@:birth,@I12788739332@,Daniel Bristol,12,birth,1597,"1652399, Somerset, England","Somerset, England",51.1617509,-3.0753867,Broad county,matched,,private
+@I12788739335@:birth,@I12788739335@,Hester Sperry,12,birth,1599,"1652399, Somerset, England","Somerset, England",51.1617509,-3.0753867,Broad county,matched,,private
+@I1775772792@:birth,@I1775772792@,Francis Brown,12,birth,1610,"Yorkshire, England","Yorkshire, England",53.9825271,-1.38525,traditional,matched,,private
+@I1775773023@:birth,@I1775773023@,Mary Edwards,12,birth,1619,"Sussex, England","Sussex, England",50.9345648,-0.0461899,traditional,matched,,private
+@I1737500716@:birth,@I1737500716@,Benjamin Wilmot,12,birth,1589,"New Haven, New Haven, Connecticut, United States","New Haven, New Haven, Connecticut, United States",41.3082138,-72.9250518,city,matched,,private
+@I1737500841@:birth,@I1737500841@,Ann Ladd,12,birth,1592,"New Haven, New Haven, Connecticut, United States","New Haven, New Haven, Connecticut, United States",41.3082138,-72.9250518,city,matched,,private
+@I1993362088@:birth,@I1993362088@,Ellis Ap WILLIAMS,12,birth,1590,"Pembrokeshire, Wales","Pembrokeshire, Wales",51.8339209,-4.916667,county,matched,,private
+@I1993362115@:birth,@I1993362115@,Margaret John,12,birth,1596,"Marion, Pembrokeshire, Wales","Marion, Pembrokeshire, Wales",,,,not_found,,private
+@I12769493043@:birth,@I12769493043@,John West,12,birth,14 Dec 1590,"Testwood, Wiltshire, England","England, United Kingdom",52.5310214,-1.2649062,country/constituent country,approximate,England-level fallback for unresolved or potentially misleading geocode; original location retained.,private
+@I12769493045@:birth,@I12769493045@,Anne Claiborne,12,birth,1600,"Westover, Pittsylvania, Virginia, United States","Westover, Pittsylvania, Virginia, United States",36.6031692,-79.4871167,secondary,matched,,private
+@I12777082250@:birth,@I12777082250@,Joseph Croshaw,12,birth,1610,"Brurton Parish, York, Virginia, United States","Brurton Parish, York, Virginia, United States",,,,not_found,,private
+@I12777082251@:birth,@I12777082251@,Elizabeth Yeardley,12,birth,1619,"Jamestown, James, Virginia, United States","Jamestown, James, Virginia, United States",37.2089184,-76.7783003,locality,matched,,private
+@I1718167365@:birth,@I1718167365@,FRANCIS Weekes,12,birth,1590,"Brodwell Kelley, Devon, England","England, United Kingdom",52.5310214,-1.2649062,country/constituent country,approximate,England-level fallback for unresolved or potentially misleading geocode; original location retained.,private
+@I1718167377@:birth,@I1718167377@,WILMOT Coffin,12,birth,1595,"Awlington, Devon, England","England, United Kingdom",52.5310214,-1.2649062,country/constituent country,approximate,England-level fallback for unresolved or potentially misleading geocode; original location retained.,private
+@I1718172318@:birth,@I1718172318@,Samuel Luther,12,birth,Abt. 1595,"Swansea, Bristol Co., MA","Swansea, Bristol Co., MA",41.7481575,-71.1897684,town,matched,,private
+@I1775683287@:birth,@I1775683287@,John Alling,12,birth,1610,England,England,52.5310214,-1.2649062,Broad country,matched,,private
+@I12775371065@:birth,@I12775371065@,John Gatchell,12,birth,1611,"Monkton, Devon, England","Monkton, Devon, England",50.8215799,-3.1547332,village,matched,,private
+@I12775371066@:birth,@I12775371066@,Wilbra Wilborough,12,birth,1618,"1675676, Somerset, England","Somerset, England",51.1617509,-3.0753867,Broad county,matched,,private
+@I12813647828@:birth,@I12813647828@,Thomas Anderson,12,birth,1616,"London, London, England","London, London, England",51.5156177,-0.0919983,city,matched,,private
+@I12813647829@:birth,@I12813647829@,Frances Jones,12,birth,1617,"Durham, Durham, England","Durham, Durham, England",54.7770139,-1.5756205,city,matched,,private
+@I12768597653@:birth,@I12768597653@,John DUCKETT,12,birth,1580,"Calstone Wellington, Wiltshire, England","Calstone Wellington, Wiltshire, England",51.4154044,-1.9630771,hamlet,matched,,private
+@I12768597654@:birth,@I12768597654@,Jane WINTER,12,birth,1587,"Colford, Glouchester Co, England","England, United Kingdom",52.5310214,-1.2649062,country/constituent country,approximate,England-level fallback for unresolved or potentially misleading geocode; original location retained.,private
+@I12768587987@:birth,@I12768587987@,Richard Jacob,12,birth,1603,"Dover, Kent, England","Dover, Kent, England",51.1251275,1.3134228,town,matched,,private
+@I12768587990@:birth,@I12768587990@,Catherine Jarret,12,birth,1604,"Dover, Kent, England","Dover, Kent, England",51.1251275,1.3134228,town,matched,,private
+@I12768585314@:birth,@I12768585314@,Richard Cheney,12,birth,14 Jun 1616,"St Johns, London, England","England, United Kingdom",52.5310214,-1.2649062,country/constituent country,approximate,England-level fallback for unresolved or potentially misleading geocode; original location retained.,private
+@I12768585317@:birth,@I12768585317@,Mary Charity WOOD,12,birth,1630,"Exeter, Devon, England","Exeter, Devon, England",50.7256138,-3.5269209,city,matched,,private
+@I12775353049@:birth,@I12775353049@,Thomas Prather,12,birth,26 Dec 1604,"Eaton, Wiltshire, England","Eaton, Wiltshire, England",51.6544939,-1.8015225,hamlet,matched,,private
+@I12775358070@:birth,@I12775358070@,Mary Powell McKay,12,birth,1606,"Marlbourgh, Wiltshire, England","England, United Kingdom",52.5310214,-1.2649062,country/constituent country,approximate,England-level fallback for unresolved or potentially misleading geocode; original location retained.,private
+@I12775353051@:birth,@I12775353051@,Mary Mckay,12,birth,1608,England,England,52.5310214,-1.2649062,Broad country,matched,,private
+@I1710952884@:death,@I1710952884@,Willis James Hubbard,2,death,22 Dec 1956,"Omaha, Douglas, Nebraska, United States","Omaha, Douglas, Nebraska, United States",41.2587459,-95.9383758,city,matched,,private
+@I1711391674@:death,@I1711391674@,Clara Alexander,2,death,"December 08, 1982","Papillion, Sarpy, Nebraska, USA","Papillion, Sarpy, Nebraska, United States",41.1544433,-96.0422378,city,matched,,private
+@I1712407964@:death,@I1712407964@,Floyd M Burket,2,death,Feb 1981,"Minburn, Dallas, Iowa, United States of America","Minburn, Dallas, Iowa, United States of America",41.7554458,-94.0294955,village,matched,,private
+@I1712447248@:death,@I1712447248@,Lucille J Ellerman,2,death,Mar 1970,"Minburn, Dallas, Iowa, United States of America","Minburn, Dallas, Iowa, United States of America",41.7554458,-94.0294955,village,matched,,private
+@I1711116486@:death,@I1711116486@,Willis Ira Hubbard,3,death,23 Jun 1951,1951,"Papillion, Sarpy County, Nebraska, United States",,,,needs_review,,private
+@I1711119031@:death,@I1711119031@,Henrietta Emma Martin,3,death,24 Oct 1941,"Omaha, Douglas, Nebraska, USA","Omaha, Douglas, Nebraska, United States",41.2587459,-95.9383758,city,matched,,private
+@I1711757421@:death,@I1711757421@,Albert A. Alexander,3,death,"January 20, 1937","Douglas County, Nebraska, United States","Douglas County, Nebraska, United States",41.2954112,-96.1415672,county,matched,,private
+@I1711757428@:death,@I1711757428@,Augusta Lofgren,3,death,17 Sept 1933,"Douglas County, Nebraska, United States","Douglas County, Nebraska, United States",41.2954112,-96.1415672,county,matched,,private
+@I1712410646@:death,@I1712410646@,John M Burket,3,death,1961,"Minburn, Dallas, Iowa, United States of America","Minburn, Dallas, Iowa, United States of America",41.7554458,-94.0294955,village,matched,,private
+@I1712410672@:death,@I1712410672@,Mary Jane Flinn,3,death,1948,"Minburn, Dallas, Iowa, United States of America","Minburn, Dallas, Iowa, United States of America",41.7554458,-94.0294955,village,matched,,private
+@I1712449518@:death,@I1712449518@,William H Ellerman,3,death,1959,"Dallas County, Iowa, USA","Dallas County, Iowa, United States",41.6744179,-94.0394437,county,matched,,private
+@I1712449520@:death,@I1712449520@,Maude Worster,3,death,Nov 1974,"Dallas Center, Dallas, Iowa, United States of America","Dallas Center, Dallas, Iowa, United States of America",41.6844045,-93.9622388,village,matched,,private
+@I1711237661@:death,@I1711237661@,Sheldon Revere Hubbard,4,death,19 Jan 1926,"Springfield Memorial Cemetery, Springfield, Sarpy County Nebraska, USA","Springfield Memorial Cemetery, Springfield, Sarpy County Nebraska, United States",41.0973017,-96.1374483,cemetery,matched,,private
+@I1711237755@:death,@I1711237755@,Edna Bertha Merritt,4,death,"May 09, 1933","Mills, Iowa, United States","Mills, Iowa, United States",41.0171392,-95.6087477,county,matched,,private
+@I1711272620@:death,@I1711272620@,James Marion Martin,4,death,3 May 1911,"Springfield, Sarpy, Nebraska, United States","Springfield, Sarpy, Nebraska, United States",41.0818396,-96.1310942,city,matched,,private
+@I1713526860@:death,@I1713526860@,Mary Emily Ireland,4,death,20 Nov 1911,"Sarpy, Nebraska, United States","Sarpy, Nebraska, United States",41.0923005,-96.1007561,county,matched,,private
+@I1714767314@:death,@I1714767314@,George M Burket,4,death,"January 6, 1924","Dallas Center, Dallas, Iowa, United States","Dallas Center, Dallas, Iowa, United States",41.6844045,-93.9622388,village,matched,,private
+@I1714769276@:death,@I1714769276@,Barbara Ellen Snowberger,4,death,15 Feb 1920,"Dallas Center, Dallas, Iowa, United States","Dallas Center, Dallas, Iowa, United States",41.6844045,-93.9622388,village,matched,,private
+@I1715158486@:death,@I1715158486@,Austin Flinn,4,death,10 Oct 1920,"Dallas, Dallas, Iowa, United States","Dallas, Dallas, Iowa, United States",41.6844045,-93.9622388,village,matched,,private
+@I1715158488@:death,@I1715158488@,Mary A. Smith,4,death,17 Mar 1904,"Waukee, Dallas County, Iowa, USA","Waukee, Dallas County, Iowa, United States",41.6118485,-93.8845129,town,matched,,private
+@I1712510257@:death,@I1712510257@,Charles F Ellerman,4,death,6 Mar 1923,,,,,,no_location,,private
+@I1712510259@:death,@I1712510259@,Jane E. Stroud,4,death,"Jan. 8, 1941","Dallas Center, Dallas, Iowa, USA","Dallas Center, Dallas, Iowa, United States",41.6844045,-93.9622388,village,matched,,private
+@I1715988239@:death,@I1715988239@,Fredrick Worster,4,death,"September 25, 1925","Dallas Center, Dallas, Iowa, United States","Dallas Center, Dallas, Iowa, United States",41.6844045,-93.9622388,village,matched,,private
+@I1715989886@:death,@I1715989886@,Sadie Drescher,4,death,"April 3, 1920","Dallas Center Town, Dallas, Iowa","Dallas Center Town, Dallas, Iowa, United States",,,,not_found,,private
+@I1711925162@:death,@I1711925162@,James Hubbard,5,death,16 May 1914,"Waubonsie Cemetery, Lyons Township, Mills County, Iowa, United S","Waubonsie Cemetery, Lyons Township, Mills County, Iowa, United S",,,,not_found,,private
+@I1711925203@:death,@I1711925203@,Nancy Annis Williams,5,death,21 Jul 1911,"Council Bluffs, Pottawattamie, Iowa, United States","Council Bluffs, Pottawattamie, Iowa, United States",41.258841,-95.8519484,city,matched,,private
+@I1711306947@:death,@I1711306947@,Rufus L Merritt,5,death,26 Jan 1913,"Iowa, United States","Iowa, United States",41.9216734,-93.3122705,Broad region,matched,,private
+@I1727845796@:death,@I1727845796@,Moses Samuel Martin,5,death,2 Sep 1881,"Bellevue, Sarpy, Nebraska, United States","Bellevue, Sarpy, Nebraska, United States",41.1365122,-95.8937398,city,matched,,private
+@I1727851690@:death,@I1727851690@,Frances Reed,5,death,Feb 1885,"Bellevue, Sarpy, Nebraska, United States","Bellevue, Sarpy, Nebraska, United States",41.1365122,-95.8937398,city,matched,,private
+@I1737752086@:death,@I1737752086@,Jesse Ireland,5,death,7 Mar 1877,"Papillion, Sarpy, Nebraska, United States","Papillion, Sarpy, Nebraska, United States",41.1544433,-96.0422378,city,matched,,private
+@I1737763304@:death,@I1737763304@,Sarah Wells,5,death,4 Jan 1879,"Papillion, Sarpy, Nebraska, United States","Papillion, Sarpy, Nebraska, United States",41.1544433,-96.0422378,city,matched,,private
+@I1716917404@:death,@I1716917404@,Adam Burket Jr.,5,death,"4 Nov, 1864","Henrietta, Blair County, Pennsylvania, USA","Henrietta, Blair County, Pennsylvania, United States",40.2648001,-78.2972349,hamlet,matched,,private
+@I1716918522@:death,@I1716918522@,Katherine Catharine Metzger,5,death,6 Aug 1886,,,,,,no_location,,private
+@I1779816801@:death,@I1779816801@,Frederick Hartle Snowberger,5,death,15 April 1877,"Dry Gap, Taylor Township, Blair County, Pennsylvania","Dry Gap, Taylor Township, Blair County, Pennsylvania, United States",,,,not_found,,private
+@I1715173231@:death,@I1715173231@,Aaron Flinn,5,death,28 Jun 1895,"Pinhook, Lawrence County, Indiana, USA","Pinhook, Lawrence County, Indiana, United States",38.8153301,-86.356377,hamlet,matched,,private
+@I1715173270@:death,@I1715173270@,Jane Edwards,5,death,2 Mar 1865,"Pinhook, Lawrence County, Indiana, USA","Pinhook, Lawrence County, Indiana, United States",38.8153301,-86.356377,hamlet,matched,,private
+@I1747322001@:death,@I1747322001@,John Henry Ellerman,5,death,1855,Germany,Germany,,,,needs_review,,private
+@I1747327349@:death,@I1747327349@,Elizabeth M. A. Ellerman,5,death,28 Feb 1895,"Grimes, Polk, Iowa, United States","Grimes, Polk, Iowa, United States",41.6883214,-93.7910575,town,matched,,private
+@I1716112328@:death,@I1716112328@,William Stroud,5,death,"Aug. 1, 1898","Dallas Center, Dallas, Iowa, United States","Dallas Center, Dallas, Iowa, United States",41.6844045,-93.9622388,village,matched,,private
+@I1716113303@:death,@I1716113303@,Mary Gunn,5,death,"May 10, 1901","Dallas County, Iowa, USA","Dallas County, Iowa, United States",41.6744179,-94.0394437,county,matched,,private
+@I1751410416@:death,@I1751410416@,Fredrick Worster Sr.,5,death,1863,"Coshocton county, Ohio","Coshocton county, Ohio, United States",40.2905684,-81.9271441,county,matched,,private
+@I1751431947@:death,@I1751431947@,Margaret Barnhart,5,death,1860,"Coshocton county, Ohio","Coshocton county, Ohio, United States",40.2905684,-81.9271441,county,matched,,private
+@I412269756157@:death,@I412269756157@,Frederick Dresher  Sr,5,death,28 Jun 1896,,,,,,no_location,,private
+@I412314608034@:death,@I412314608034@,Margaret Klein,5,death,9 Apr 1877,", Coshocton County, Ohio, United States","Coshocton County, Ohio, United States",40.2905684,-81.9271441,county,matched,,private
+@I1711937887@:death,@I1711937887@,Oliver Hubbard,6,death,18 JAN 1852,"Stockton, Cedar, Missouri, USA","Stockton, Cedar, Missouri, United States",37.6989279,-93.796044,town,matched,,private
+@I1711937976@:death,@I1711937976@,Lotia Tyler,6,death,14 APR 1863,"Mills, Iowa, USA","Mills, Iowa, United States",41.0171392,-95.6087477,county,matched,,private
+@I1720284842@:death,@I1720284842@,Amos Williams,6,death,6 Mar 1876,"Rawles, Mills, Iowa, United States","Rawles, Mills, Iowa, United States",40.9415137,-95.6710778,municipality,matched,,private
+@I1720280933@:death,@I1720280933@,Candis Brewer,6,death,7 Sep 1873,"Rawles, Mills, Iowa, United States","Rawles, Mills, Iowa, United States",40.9415137,-95.6710778,municipality,matched,,private
+@I1711331475@:death,@I1711331475@,Benjamin Franklin Merritt,6,death,14 Nov 1853,"Fremont, Iowa, United States","Fremont, Iowa, United States",40.7345943,-95.5924782,county,matched,,private
+@I1711331728@:death,@I1711331728@,Edna Combs,6,death,6 Nov 1905,"Glenwood, Mills, Iowa, United States","Glenwood, Mills, Iowa, United States",41.0469437,-95.7425055,town,matched,,private
+@I1727887808@:death,@I1727887808@,Joseph T Martin,6,death,6 Oct 1851,"Jackson, Washington, Indiana, United States","Jackson, Washington, Indiana, United States",38.5974888,-86.0959835,secondary,matched,,private
+@I1727887817@:death,@I1727887817@,Rachel Schauss,6,death,11 Apr 1832,"Palmyra, Washington, Indiana, United States","Palmyra, Washington, Indiana, United States",38.4358446,-86.1069713,lake,matched,,private
+@I1741211371@:death,@I1741211371@,Alexander Ireland Jr.,6,death,18 Jul 1848,"Deep Valley, Tyler, West Virginia, United States","Deep Valley, Tyler, West Virginia, United States",39.3386925,-80.8437171,hamlet,matched,,private
+@I1741211405@:death,@I1741211405@,Elizabeth Peggy Ragan,6,death,7 Sep 1851,"West Virginia, United States","West Virginia, United States",38.4758406,-80.8408415,Broad region,matched,,private
+@I1741271175@:death,@I1741271175@,William Wells,6,death,1865,"Tyler, West Virginia, United States","Tyler, West Virginia, United States",39.4552913,-80.8682493,county,matched,,private
+@I1741271192@:death,@I1741271192@,Rachel Ankrom,6,death,17 Nov 1861,"Pleasants, West Virginia, United States","Pleasants, West Virginia, United States",39.370369,-81.1545062,county,matched,,private
+@I1719559142@:death,@I1719559142@,Adam Burget,6,death,1825,"Millerstown, Blair, Pennsylvania, United States","Millerstown, Blair, Pennsylvania, United States",40.2789663,-78.298346,hamlet,matched,,private
+@I1719559217@:death,@I1719559217@,Maria Adams Puterbaugh,6,death,1848,"Morrisons Cove, Bedford, Pennsylvania, United States","Morrisons Cove, Bedford, Pennsylvania, United States",,,,not_found,,private
+@I5086220077@:death,@I5086220077@,John Metzgger Jr,6,death,18 Jan 1837,"Woodbury, Bedford, Pennsylvania, United States","Woodbury, Bedford, Pennsylvania, United States",40.2264672,-78.3666805,village,matched,,private
+@I5086221090@:death,@I5086221090@,Christina Hoover,6,death,18 Oct 1856,"Blair, Blair, Pennsylvania, United States","Blair, Blair, Pennsylvania, United States",40.397868,-78.4098838,city,matched,,private
+@I12777706285@:death,@I12777706285@,John Miley Snowberger,6,death,24 MAR 1836,"Taylor Twp., Bedford Co., Pennsylvania","Taylor Twp., Bedford Co., Pennsylvania, United States",40.104854,-78.6409734,residential,matched,,private
+@I12777706294@:death,@I12777706294@,Susan Hartle,6,death,09 NOV 1843,"Taylor Twp., Bedford Co., Pennsylvania","Taylor Twp., Bedford Co., Pennsylvania, United States",40.104854,-78.6409734,residential,matched,,private
+@I1724524441@:death,@I1724524441@,Thomas Flinn,6,death,31 Jan 1869,"Lawrence, Indiana, United States","Lawrence, Indiana, United States",38.8400395,-86.4880717,county,matched,,private
+@I1729875815@:death,@I1729875815@,Mary Nancy Jones,6,death,Nov 1878,"Lawrence, Indiana, United States","Lawrence, Indiana, United States",38.8400395,-86.4880717,county,matched,,private
+@I12488397434@:death,@I12488397434@,Charles N Edwards,6,death,31 May 1865,"Shawswick, Lawrence County, Indiana USA","Shawswick, Lawrence County, Indiana United States",38.8682045,-86.3938936,residential,matched,,private
+@I12488397747@:death,@I12488397747@,Ruth Litten,6,death,June 1829,"Sherrills Ford, Catawba, North Carolina, USA","Sherrills Ford, Catawba, North Carolina, United States",35.6204121,-80.9864655,village,matched,,private
+@I1711948532@:death,@I1711948532@,Manoah Hubbard Jr.,7,death,15 NOV 1815,"Ashtabula, Ashtabula, Ohio, USA","Ashtabula, Ashtabula, Ohio, United States",41.8647873,-80.7841284,city,matched,,private
+@I1711948600@:death,@I1711948600@,Thankful Miller,7,death,June 1813,,,,,,no_location,,private
+@I1723183491@:death,@I1723183491@,Amos Tyler,7,death,1868,"Eaton, Lorain, Ohio, USA","Eaton, Lorain, Ohio, United States",41.3139391,-82.0206982,village,matched,,private
+@I1723183499@:death,@I1723183499@,Chloe Hine,7,death,1801,"Ridgeville, Cuyahoga, Ohio, USA","Ridgeville, Cuyahoga, Ohio, United States",41.383796,-81.9747809,amenity,matched,,private
+@I1720290943@:death,@I1720290943@,James Mastin Williams,7,death,3 Aug 1836,"Barren, Kentucky, United States","Barren, Kentucky, United States",36.9584649,-85.925817,county,matched,,private
+@I1720302033@:death,@I1720302033@,Nancy West,7,death,10 Jul 1854,"Barren, Kentucky, United States","Barren, Kentucky, United States",36.9584649,-85.925817,county,matched,,private
+@I12511064096@:death,@I12511064096@,William Brewer,7,death,1827,"Christian County, Kentucky, USA","Christian County, Kentucky, United States",36.8778665,-87.5014545,county,matched,,private
+@I12511065098@:death,@I12511065098@,Millie West,7,death,1827,"Christian County, Kentucky, USA","Christian County, Kentucky, United States",36.8778665,-87.5014545,county,matched,,private
+@I1711879143@:death,@I1711879143@,Daniel Merritt,7,death,22 Dec 1833,"Gravia Race Trk, Caswell, North Carolina, United States","Gravia Race Trk, Caswell, North Carolina, United States",,,,not_found,,private
+@I1711879206@:death,@I1711879206@,Nancy Duncan,7,death,17 Nov 1843,"Caswell, North Carolina, United States","Caswell, North Carolina, United States",36.4035101,-79.3357315,county,matched,,private
+@I1727920502@:death,@I1727920502@,Peter Martin,7,death,13 Apr 1807,"Clay City, Shelby, Kentucky, United States","Clay City, Shelby, Kentucky, United States",,,,not_found,,private
+@I1727920523@:death,@I1727920523@,Sarah Redding,7,death,13 Jul 1830,"Clayvillage, Shelby Co, KY","Clayvillage, Shelby Co, KY",,,,not_found,,private
+@I1741233344@:death,@I1741233344@,Alexander Ireland Sr.,7,death,1816,"Clarksburg, Harrison, West Virginia, United States","Clarksburg, Harrison, West Virginia, United States",39.2806451,-80.3445341,city,matched,,private
+@I12777284678@:death,@I12777284678@,Nancy,7,death,1787,,,,,,no_location,,private
+@I1741245386@:death,@I1741245386@,John Ragan,7,death,1820,"Bath, Kentucky, United States","Bath, Kentucky, United States",38.1245248,-83.7249243,county,matched,,private
+@I1741245489@:death,@I1741245489@,Mary Younger,7,death,5 Feb 1844,"Jackson, Missouri, United States","Jackson, Missouri, United States",39.0355211,-94.3583509,county,matched,,private
+@I1741283028@:death,@I1741283028@,Richard Duckett Wells,7,death,13 Apr 1833,"Ohio Co now Tyler Co, Virginia now, West Virginia, United States","Ohio Co now Tyler Co, Virginia now, West Virginia, United States",,,,not_found,,private
+@I1741283114@:death,@I1741283114@,Sarah Ann Lakin,7,death,17 Feb 1843,"Ohio County, VA now, West Virginia, United States","Ohio County, VA now, West Virginia, United States",,,,not_found,,private
+@I1741290443@:death,@I1741290443@,Jacob Duckett Ankrom,7,death,11 Oct 1823,"Tyler, Virginia now, West Virginia, United States","Tyler, Virginia now, West Virginia, United States",,,,not_found,,private
+@I1741290534@:death,@I1741290534@,Nancy Ivers,7,death,1841,,,,,,no_location,,private
+@I1719573711@:death,@I1719573711@,Peter Burget,7,death,,"Millerstown, Perry, Pennsylvania, United States","Millerstown, Perry, Pennsylvania, United States",40.5495484,-77.1548695,village,matched,,private
+@I1775494970@:death,@I1775494970@,George Puterbaugh,7,death,21 Sep 1800,"Montgomery, Franklin, Pennsylvania, United States","Montgomery, Franklin, Pennsylvania, United States",39.7818945,-77.8939256,city,matched,,private
+@I1775495051@:death,@I1775495051@,Chritena Christiana Schweickhardt Adams,7,death,Oct 1814,"Montgomery, Franklin, Pennsylvania, United States","Montgomery, Franklin, Pennsylvania, United States",39.7818945,-77.8939256,city,matched,,private
+@I5086340919@:death,@I5086340919@,Johann Valentin Metzger,7,death,23 May 1806,"Woodbury, Bedford, Pennsylvania, United States","Woodbury, Bedford, Pennsylvania, United States",40.2264672,-78.3666805,village,matched,,private
+@I5086340958@:death,@I5086340958@,Cathrina,7,death,1806,"Pennsylvania, United States","Pennsylvania, United States",40.9699889,-77.7278831,Broad region,matched,,private
+@I5086363575@:death,@I5086363575@,Martin Hoover,7,death,16 Feb 1816,"Jefferson, Montgomery, Pennsylvania, United States","Jefferson, Montgomery, Pennsylvania, United States",40.1196538,-75.120194,amenity,matched,,private
+@I5086363598@:death,@I5086363598@,Gertrude,7,death,1798,"Bedford, Bedford, Pennsylvania, United States","Bedford, Bedford, Pennsylvania, United States",40.0186921,-78.5039069,town,matched,,private
+@I12777713010@:death,@I12777713010@,Jacob Schneeberger,7,death,11 Jul 1819,"Snow Hill, Franklin, Pennsylvania, United States","Snow Hill, Franklin, Pennsylvania, United States",,,,not_found,,private
+@I12777713012@:death,@I12777713012@,CATHERINE MILEY,7,death,6 Dec 1825,"Bakers Summit, Bedford, Pennsylvania, United States","Bakers Summit, Bedford, Pennsylvania, United States",40.2625772,-78.4214034,hamlet,matched,,private
+@I1729886754@:death,@I1729886754@,George Flinn,7,death,6 Jan 1828,"Lawrence, Indiana, United States","Lawrence, Indiana, United States",38.8400395,-86.4880717,county,matched,,private
+@I1729906402@:death,@I1729906402@,Eliner Aldrige Prather,7,death,,"Lawrence, Indiana, United States","Lawrence, Indiana, United States",38.8400395,-86.4880717,county,matched,,private
+@I12776556107@:death,@I12776556107@,John Edwards,7,death,16 Mar 1830,"Bladen, North Carolina, United States","Bladen, North Carolina, United States",34.627971,-78.5627714,county,matched,,private
+@I12782900570@:death,@I12782900570@,Ruth Turbyfill,7,death,,"Lincoln, North Carolina, United States","Lincoln, North Carolina, United States",35.4866424,-81.2062724,county,matched,,private
+@I412315009713@:death,@I412315009713@,Richard Alfred Gunn,7,death,1789,"Neithrop, Banbury, Oxfordshire, Eng","Neithrop, Banbury, Oxfordshire, Eng",52.0623627,-1.3536887,suburb,matched,,private
+@I412315009718@:death,@I412315009718@,Sarah Wyatt,7,death,1794,,,,,,no_location,,private
+@I1711962940@:death,@I1711962940@,Manoah Hubbard,8,death,7 Sep 1801,"Midddleton, Connecticut, United States","Middletown, Connecticut, United States",41.5623178,-72.6509061,city,approximate,City-level fallback for spelling variant or cemetery; does not establish exact cemetery or death site.,private
+@I1711963053@:death,@I1711963053@,Hannah Woodward,8,death,UNKNOWN,,,,,,no_location,,private
+@I5016115124@:death,@I5016115124@,Stephen Jr. Miller,8,death,1822,"Middletown, Middlesex, Connecticut, United States","Middletown, Middlesex, Connecticut, United States",41.5623178,-72.6509061,city,matched,,private
+@I5016117004@:death,@I5016117004@,Thankful Whitmore,8,death,12 April 1777,"Middletown, Middlesex, Connecticut, United States","Middletown, Middlesex, Connecticut, United States",41.5623178,-72.6509061,city,matched,,private
+@I1723194727@:death,@I1723194727@,Isaac Tyler,8,death,12 Apr 1801,"New Haven, New Haven, Connecticut, United States","New Haven, New Haven, Connecticut, United States",41.3082138,-72.9250518,city,matched,,private
+@I1723194742@:death,@I1723194742@,Abigail Chauncey,8,death,1770,"Fairfield, Fairfield, Connecticut, United States","Fairfield, Fairfield, Connecticut, United States",41.1428951,-73.2584121,railway,matched,,private
+@I1723212960@:death,@I1723212960@,Isaac Hine,8,death,3 Dec 1807,"Prospect, New Haven, Connecticut, United States","Prospect, New Haven, Connecticut, United States",41.3260516,-72.9219523,neighbourhood,matched,,private
+@I1723212963@:death,@I1723212963@,Eunice Wilmot,8,death,29 Dec 1806,"Prospect, New Haven, Connecticut, United States","Prospect, New Haven, Connecticut, United States",41.3260516,-72.9219523,neighbourhood,matched,,private
+@I1720301942@:death,@I1720301942@,Jenkins Williams,8,death,9 Nov 1829,"Sugar Grove, Wythe, Virginia, United States","Sugar Grove, Wythe, Virginia, United States",,,,not_found,,private
+@I1720301996@:death,@I1720301996@,Uriah Marks,8,death,28 Jun 1830,"Sugar Grove, Wythe, Virginia, United States","Sugar Grove, Wythe, Virginia, United States",,,,not_found,,private
+@I12772057883@:death,@I12772057883@,Jared James,8,death,1815,"Rye Valley, Smyth, Virginia, United States","Rye Valley, Smyth, Virginia, United States",36.7721307,-81.4722103,residential,matched,,private
+@I12772057884@:death,@I12772057884@,Nancy Walker,8,death,1850,"Smyth, Virginia, United States","Smyth, Virginia, United States",36.8440149,-81.5418453,county,matched,,private
+@I12511065906@:death,@I12511065906@,James Brewer,8,death,1816,,,,,,no_location,,private
+@I12511067503@:death,@I12511067503@,Thomas West III,8,death,26 Nov 1821,"Christian County, Kentucky","Christian County, Kentucky, United States",36.8778665,-87.5014545,county,matched,,private
+@I12511069247@:death,@I12511069247@,Lucy Hall,8,death,1821,"Kentucky, United States","Kentucky, United States",37.5726028,-85.1551411,Broad region,matched,,private
+@I1711896537@:death,@I1711896537@,Benjamin Merritt,8,death,1809,"Caswell, North Carolina, United States","Caswell, North Carolina, United States",36.4035101,-79.3357315,county,matched,,private
+@I1711896617@:death,@I1711896617@,Sarah Blanchard,8,death,1796,"Caswell, North Carolina, United States","Caswell, North Carolina, United States",36.4035101,-79.3357315,county,matched,,private
+@I12763987155@:death,@I12763987155@,Daniel Duncan,8,death,Mar or Dec 1781,"Caswell, North Carolina, United States","Caswell, North Carolina, United States",36.4035101,-79.3357315,county,matched,,private
+@I12763987160@:death,@I12763987160@,Mary Capehart Anderson,8,death,Sep 1796,"Person, North Carolina, United States","Person, North Carolina, United States",36.3967816,-78.9882995,county,matched,,private
+@I1727927060@:death,@I1727927060@,Johann Jost John Joseph Martin?? Merten,8,death,1758,"Germantown, Fauquier, Virginia, United States","Germantown, Fauquier, Virginia, United States",38.6137328,-77.7416588,locality,matched,,private
+@I1727927079@:death,@I1727927079@,Eve Martin,8,death,1779,"Germantown, Fauquier, Virginia, United States","Germantown, Fauquier, Virginia, United States",38.6137328,-77.7416588,locality,matched,,private
+@I1727924309@:death,@I1727924309@,Timothy Redding,8,death,1760,"Germantown, Fauquier, Virginia, United States","Germantown, Fauquier, Virginia, United States",38.6137328,-77.7416588,locality,matched,,private
+@I1727924323@:death,@I1727924323@,Mary Spilman,8,death,1760,"Germanna, Fauquier, Virginia, United States","Germanna, Fauquier, Virginia, United States",,,,not_found,,private
+@I1775605380@:death,@I1775605380@,William Ireland,8,death,1747,"Maryland, United States","Maryland, United States",39.5162401,-76.9382069,Broad region,matched,,private
+@I1775605463@:death,@I1775605463@,Elizabeth Wilson,8,death,1721,,,,,,no_location,,private
+@I1741253951@:death,@I1741253951@,John I Ragan,8,death,1780,,,,,,no_location,,private
+@I1741254165@:death,@I1741254165@,Eliza Jane Hood,8,death,25 Aug 1796,"Green County, Tennessee, United States","Green County, Tennessee, United States",35.1303321,-85.2367372,amenity,matched,,private
+@I1741303015@:death,@I1741303015@,John Duckett Wells,8,death,1808,"Tyler, West Virginia, United States","Tyler, West Virginia, United States",39.4552913,-80.8682493,county,matched,,private
+@I1741303125@:death,@I1741303125@,Mary Duckett,8,death,8 May 1838,,,,,,no_location,,private
+@I1741313754@:death,@I1741313754@,Abraham Lakin,8,death,Jan 1796,"Frederick (near Catoctin Creek), Maryland, United States","Frederick (near Catoctin Creek), Maryland, United States",,,,not_found,,private
+@I1741313905@:death,@I1741313905@,Sarah Hook,8,death,1795,"Frederick, Frederick, Maryland, United States","Frederick, Frederick, Maryland, United States",39.415779,-77.4127562,city,matched,,private
+@I1741342596@:death,@I1741342596@,RICHARD ANKROM,8,death,1729,"Charles, Maryland, United States","Charles, Maryland, United States",38.4991611,-77.027847,county,matched,,private
+@I1741342768@:death,@I1741342768@,MARY ASHMAN,8,death,1746,"Monoquesy, Maryland, United States","Monoquesy, Maryland, United States",,,,not_found,,private
+@I1775525692@:death,@I1775525692@,Johann Thiel Putterbaugh,8,death,1755,"Eschwege, Werra-Meissner-Kreis, Hessen, Germany","Eschwege, Werra-Meissner-Kreis, Hessen, Germany",51.1733518,10.0680632,municipality,matched,,private
+@I1775525856@:death,@I1775525856@,Mary Catherine,8,death,3 May 1758,"Oberrhaden, Germany","Oberrhaden, Germany",,,,not_found,,private
+@I1775510899@:death,@I1775510899@,Johannes Nicholas Adam,8,death,1754,"Lancaster, Lancaster, Pennsylvania, United States","Lancaster, Lancaster, Pennsylvania, United States",40.0379958,-76.3056707,city,matched,,private
+@I1775510973@:death,@I1775510973@,Juliana Bernardina Schweickhardt,8,death,1743,"Montgomery, Franklin, Pennsylvania, United States","Montgomery, Franklin, Pennsylvania, United States",39.7818945,-77.8939256,city,matched,,private
+@I5086352980@:death,@I5086352980@,Johann Adam Metzger,8,death,May 1745,"Somerset, Somerset, Pennsylvania, United States","Somerset, Somerset, Pennsylvania, United States",40.008411,-79.0780831,town,matched,,private
+@I5086353001@:death,@I5086353001@,Maria Catherine Scherer,8,death,1748,"Woodbury, Bedford, Pennsylvania, United States","Woodbury, Bedford, Pennsylvania, United States",40.2264672,-78.3666805,village,matched,,private
+@I5086372026@:death,@I5086372026@,Jacob Huber HOOVER,8,death,2 Mar 1801,"Woodbury, Bedford, Pennsylvania, United States","Woodbury, Bedford, Pennsylvania, United States",40.2264672,-78.3666805,village,matched,,private
+@I5086372038@:death,@I5086372038@,Anna Christina Guth Good,8,death,3 Jul 1801,"Woodbury, Bedford, Pennsylvania, United States","Woodbury, Bedford, Pennsylvania, United States",40.2264672,-78.3666805,village,matched,,private
+@I1729906300@:death,@I1729906300@,Thomas Flinn,8,death,1783,"Surry, North Carolina, United States","Surry, North Carolina, United States",36.4135582,-80.7013751,county,matched,,private
+@I1729906336@:death,@I1729906336@,Elizabeth Capps,8,death,1785,"Surry, North Carolina, United States","Surry, North Carolina, United States",36.4135582,-80.7013751,county,matched,,private
+@I1729913482@:death,@I1729913482@,Samuel Prather,8,death,Mar 1785,"Frederick, Frederick, Maryland, United States","Frederick, Frederick, Maryland, United States",39.415779,-77.4127562,city,matched,,private
+@I1729913583@:death,@I1729913583@,Susannah Aldridge,8,death,1790,"Surry, North Carolina, United States","Surry, North Carolina, United States",36.4135582,-80.7013751,county,matched,,private
+@I412315009761@:death,@I412315009761@,Mr Richard Gunn,8,death,abt 1805,,,,,,no_location,,private
+@I412315010160@:death,@I412315010160@,William Wyatt,8,death,5 NOV 1776,Banbury,"Banbury, Oxfordshire, England",52.0601807,-1.3402795,town,matched,,private
+@I412315010248@:death,@I412315010248@,Frances Dawes,8,death,13 SEP 1794,Banbury,"Banbury, Oxfordshire, England",52.0601807,-1.3402795,town,matched,,private
+@I1712003611@:death,@I1712003611@,Joseph Hubbard,9,death,02 JAN 1789,"Middletown, Middlesex, Connecticut, USA","Middletown, Middlesex, Connecticut, United States",41.5623178,-72.6509061,city,matched,,private
+@I1712003663@:death,@I1712003663@,Elizabeth Hollister,9,death,01 FEB 1785,"Middletown, Middlesex, Connecticut, USA","Middletown, Middlesex, Connecticut, United States",41.5623178,-72.6509061,city,matched,,private
+@I5085315111@:death,@I5085315111@,Isaac Woodward,9,death,4 Feb 1800,"Canterbury, Windham, Connecticut, United States","Canterbury, Windham, Connecticut, United States",41.6982056,-71.9709821,village,matched,,private
+@I5085315823@:death,@I5085315823@,Elizabeth Armstrong,9,death,1753,"Canterbury, Windham, Connecticut, United States","Canterbury, Windham, Connecticut, United States",41.6982056,-71.9709821,village,matched,,private
+@I5016127303@:death,@I5016127303@,Stephen Miller,9,death,20 Aug 1783,"Middletown, Middlesex, Connecticut, United States","Middletown, Middlesex, Connecticut, United States",41.5623178,-72.6509061,city,matched,,private
+@I5016127318@:death,@I5016127318@,Anna Goodrich,9,death,10 Jun 1777,"Middletown, Middlesex, Connecticut, United States","Middletown, Middlesex, Connecticut, United States",41.5623178,-72.6509061,city,matched,,private
+@I1723385982@:death,@I1723385982@,John Tyler,9,death,22 Nov 1741,"Wallingford, New Haven, Connecticut, United States","Wallingford, New Haven, Connecticut, United States",41.4564233,-72.8239356,town,matched,,private
+@I1723385996@:death,@I1723385996@,Abigail Hall,9,death,20 Nov 1741,"Wallingford, New Haven, Connecticut, United States","Wallingford, New Haven, Connecticut, United States",41.4564233,-72.8239356,town,matched,,private
+@I1723332707@:death,@I1723332707@,Israel Chauncey,9,death,Jan 1737,"Stratfield, Fairfield, Connecticut, United States","Stratfield, Fairfield, Connecticut, United States",41.2067631,-73.2359477,village,matched,,private
+@I1723332722@:death,@I1723332722@,Martha Wakeman,9,death,1737,"Connecticut, United States","Connecticut, United States",41.6500201,-72.7342163,Broad region,matched,,private
+@I1737316155@:death,@I1737316155@,Stephen Hine,9,death,May 1773,"Woodbridge, New Haven, Connecticut, United States","Woodbridge, New Haven, Connecticut, United States",41.3531983,-73.0114935,town,matched,,private
+@I1737316197@:death,@I1737316197@,Thankful Lines,9,death,30 Sep 1776,"Woodbridge, New Haven, Connecticut, United States","Woodbridge, New Haven, Connecticut, United States",41.3531983,-73.0114935,town,matched,,private
+@I1737460602@:death,@I1737460602@,Valentine Wilmot,9,death,1790,"Woodbridge, New Haven, Connecticut, United States","Woodbridge, New Haven, Connecticut, United States",41.3531983,-73.0114935,town,matched,,private
+@I1737460618@:death,@I1737460618@,Rachel Johnson,9,death,1765,"New Haven, New Haven, Connecticut, United States","New Haven, New Haven, Connecticut, United States",41.3082138,-72.9250518,city,matched,,private
+@I1720406274@:death,@I1720406274@,Richard Williams,9,death,8 May 1797,"Cameron Parish, Loudon, Virginia, United States","Cameron Parish, Loudon, Virginia, United States",,,,not_found,,private
+@I1720406304@:death,@I1720406304@,MARGARET JONES EATON,9,death,5 Sep 1795,"Cameron Parish, Loudon, Virginia, United States","Cameron Parish, Loudon, Virginia, United States",,,,not_found,,private
+@I1723468041@:death,@I1723468041@,John MARKS,9,death,3 Mar 1788,"Round Hill, Loudoun, Virginia, United States","Round Hill, Loudoun, Virginia, United States",39.132723,-77.7686273,village,matched,,private
+@I1723468071@:death,@I1723468071@,Uriah Ury Anne LEDYARD,9,death,13 JUN 1788,"Round Hill, Loudoun, Virginia, United States","Round Hill, Loudoun, Virginia, United States",39.132723,-77.7686273,village,matched,,private
+@I12769486259@:death,@I12769486259@,Thomas Oliphant West,9,death,11 Feb 1808,"Chatham, North Carolina, United States","Chatham, North Carolina, United States",35.7151316,-79.2533035,county,matched,,private
+@I12769486262@:death,@I12769486262@,Catherine Katy Easting,9,death,,"Chatham, North Carolina, United States","Chatham, North Carolina, United States",35.7151316,-79.2533035,county,matched,,private
+@I1718120211@:death,@I1718120211@,Benonni Merritt,9,death,20 Aug 1753,"Rye, Westchester, New York, United States","Rye, Westchester, New York, United States",40.9821371,-73.6840902,town,matched,,private
+@I12763988959@:death,@I12763988959@,David Duncan,9,death,9 Apr 1745,"Albemarle Parrish, Surry, Virginia, United States","Albemarle Parrish, Surry, Virginia, United States",,,,not_found,,private
+@I12763988960@:death,@I12763988960@,Elizabeth,9,death,1744,,,,,,no_location,,private
+@I12788744655@:death,@I12788744655@,James Anderson,9,death,14 Jun 1773,"Nottoway, Amelia, Virginia, United States","Nottoway, Amelia, Virginia, United States",37.2476558,-78.015559,road,matched,,private
+@I12788744656@:death,@I12788744656@,Elizabeth Ligon,9,death,1781,"Amelia, Virginia, United States","Amelia, Virginia, United States",37.3319664,-78.008448,county,matched,,private
+@I12768652081@:death,@I12768652081@,Hans Jacob Merten,9,death,26 Aug 1693,"Muessen, Hassensieger, Nordrhein-Westfalen, Germany","Muessen, Hassensieger, Nordrhein-Westfalen, Germany",,,,not_found,,private
+@I12768652082@:death,@I12768652082@,Anna Barbara Wurmbach,9,death,10 Mar 1741,"Siegen, Siegen-Wittgenstein, Nordrhein-Westfalen, Germany","Siegen, Siegen-Wittgenstein, Nordrhein-Westfalen, Germany",50.8759626,8.0164616,railway,matched,,private
+@I12042429545@:death,@I12042429545@,Timothy Redding,9,death,1700,"Virginia, United States","Virginia, United States",37.1232245,-78.4927721,Broad region,matched,,private
+@I12048623660@:death,@I12048623660@,John Spilman,9,death,1727,"Germantown, Fauquier, Virginia, United States","Germantown, Fauquier, Virginia, United States",38.6137328,-77.7416588,locality,matched,,private
+@I12048623671@:death,@I12048623671@,Mary Elizabeth Fischbach,9,death,1731,"Prince William, Virginia, United States","Prince William, Virginia, United States",38.7389846,-77.5536743,county,matched,,private
+@I5028564959@:death,@I5028564959@,Nathan Wells,9,death,1770,"Queen Anne Parish, Prince George, Maryland, United States","Queen Anne Parish, Prince George, Maryland, United States",,,,not_found,,private
+@I5028564979@:death,@I5028564979@,Mary Duckett,9,death,Oct 1699,"Prince George's, Maryland, United States","Prince George's, Maryland, United States",38.803929,-76.8518695,county,matched,,private
+@I5028571217@:death,@I5028571217@,Mary Duckett,9,death,1742,"Prince George, Maryland, United States","Prince George, Maryland, United States",38.803929,-76.8518695,county,matched,,private
+@I12768628166@:death,@I12768628166@,Abraham Lakin,9,death,28 Aug 1745,"Prince George, Maryland, United States","Prince George, Maryland, United States",38.803929,-76.8518695,county,matched,,private
+@I12768628167@:death,@I12768628167@,Martha Lee,9,death,26 Nov 1744,"Prince George's, Maryland, United States","Prince George's, Maryland, United States",38.803929,-76.8518695,county,matched,,private
+@I12768634659@:death,@I12768634659@,James Hook,9,death,1738,"Prince George's, Maryland, United States","Prince George's, Maryland, United States",38.803929,-76.8518695,county,matched,,private
+@I12768634661@:death,@I12768634661@,margaret thrasher,9,death,1738,"Prince George's, Maryland, United States","Prince George's, Maryland, United States",38.803929,-76.8518695,county,matched,,private
+@I12784604939@:death,@I12784604939@,John Ankrom,9,death,1730,"Maryland, United States","Maryland, United States",39.5162401,-76.9382069,Broad region,matched,,private
+@I12784604940@:death,@I12784604940@,Ann Spencer Chapman,9,death,1717,"Westmoreland, Virginia, United States","Westmoreland, Virginia, United States",38.1153203,-76.7567355,county,matched,,private
+@I12768639178@:death,@I12768639178@,Richard Ashman,9,death,11 May 1698,"Charles, Maryland, United States","Charles, Maryland, United States",38.4991611,-77.027847,county,matched,,private
+@I12768639180@:death,@I12768639180@,Ann,9,death,1717,"Charles, Maryland, United States","Charles, Maryland, United States",38.4991611,-77.027847,county,matched,,private
+@I12763345354@:death,@I12763345354@,Hans Wilm Puderbach,9,death,,Germany,Germany,,,,needs_review,,private
+@I12763345357@:death,@I12763345357@,Catharina Ditz,9,death,1734,"Niederaden, Unna, Nordrhein-Westfalen, Germany","Niederaden, Unna, Nordrhein-Westfalen, Germany",51.5928017,7.5661392,suburb,matched,,private
+@I12781803623@:death,@I12781803623@,Sarah ADAMS,9,death,1695,"Baden-Wuerttemberg, Germany","Baden-Wuerttemberg, Germany",48.53775,9.041169,state,matched,,private
+@I12777321828@:death,@I12777321828@,Johannes Philip Schweickhardt,9,death,,"Baden, Baden-Baden, Baden-Wuerttemberg, Germany","Baden, Baden-Baden, Baden-Wuerttemberg, Germany",48.7610716,8.239959,town,matched,,private
+@I12777321829@:death,@I12777321829@,Anna Maria Stambach,9,death,7 Feb 1735,"Cannstatt, Stuttgart, Baden-Wuerttemberg, Germany","Cannstatt, Stuttgart, Baden-Wuerttemberg, Germany",48.8048828,9.2146797,suburb,matched,,private
+@I12055621859@:death,@I12055621859@,Johann Phillip Metzger,9,death,24 Dec 1738,"Mainzweiler, Neunkirchen, Saarland, Germany","Mainzweiler, Neunkirchen, Saarland, Germany",49.4157754,7.1184202,village,matched,,private
+@I12055621866@:death,@I12055621866@,Anna Katharina Dhom,9,death,1707,"Nieder Linexweiler, Germany","Nieder Linexweiler, Germany",,,,not_found,,private
+@I12781789482@:death,@I12781789482@,Johann Kasper Scherer,9,death,1713,,,,,,no_location,,private
+@I12781789483@:death,@I12781789483@,Anna Catharina Mueller,9,death,4 Jul 1756,"Haßloch, Bad Durkheim, Rheinland-Pfalz, Germany","Haßloch, Bad Durkheim, Rheinland-Pfalz, Germany",49.362976,8.2565755,town,matched,,private
+@I5086375813@:death,@I5086375813@,Johannes Huber,9,death,12 Oct 1784,"Manheim, Lancaster, Pennsylvania, United States","Manheim, Lancaster, Pennsylvania, United States",40.1637359,-76.3952429,town,matched,,private
+@I5086375840@:death,@I5086375840@,Maria Magdalena,9,death,1802,"Manheim, Lancaster, Pennsylvania, United States","Manheim, Lancaster, Pennsylvania, United States",40.1637359,-76.3952429,town,matched,,private
+@I12781787019@:death,@I12781787019@,Jacob Good,9,death,19 Aug 1797,"Washington, Maryland, United States","Washington, Maryland, United States",39.5893502,-77.710254,county,matched,,private
+@I12781787020@:death,@I12781787020@,Elizabeth Garber,9,death,1761,"Pennsylvania, Somerset, Pennsylvania, United States","Pennsylvania, Somerset, Pennsylvania, United States",39.9997899,-79.0452697,motorway,matched,,private
+@I5066875189@:death,@I5066875189@,Laughlin Flinn,9,death,4 Sep 1758,"Amelia, Lunenburg, Virginia, United States","Amelia, Lunenburg, Virginia, United States",,,,not_found,,private
+@I5066879758@:death,@I5066879758@,Elizabeth Stokes,9,death,1761,"Virginia, United States","Virginia, United States",37.1232245,-78.4927721,Broad region,matched,,private
+@I12111802381@:death,@I12111802381@,Dennis Capps,9,death,4 Apr 1749,"Currituck, Currituck, North Carolina, United States","Currituck, Currituck, North Carolina, United States",36.4498773,-76.0154824,village,matched,,private
+@I12111802392@:death,@I12111802392@,Millborough LEWIS,9,death,1732,"Currituck, Currituck, North Carolina, United States","Currituck, Currituck, North Carolina, United States",36.4498773,-76.0154824,village,matched,,private
+@I12768664469@:death,@I12768664469@,William Nathan Prather,9,death,20 Sep 1780,"Prince George's, Maryland, United States","Prince George's, Maryland, United States",38.803929,-76.8518695,county,matched,,private
+@I12768664470@:death,@I12768664470@,Martha Prather,9,death,1780,"Prince George, Maryland, United States","Prince George, Maryland, United States",38.803929,-76.8518695,county,matched,,private
+@I12768666652@:death,@I12768666652@,John Aldridge,9,death,1752,"Prince George's, Maryland, United States","Prince George's, Maryland, United States",38.803929,-76.8518695,county,matched,,private
+@I12768666653@:death,@I12768666653@,Eleanor,9,death,1760,"Prince George's, Maryland, United States","Prince George's, Maryland, United States",38.803929,-76.8518695,county,matched,,private
+@I412315010542@:death,@I412315010542@,Thomas Wyatt,9,death,Oct 1751,"Cropredy, Oxfordshire, England","Cropredy, Oxfordshire, England",52.122826,-1.3280951,suburb,matched,,private
+@I412315010304@:death,@I412315010304@,Lancelot Dawes,9,death,22 Nov 1761,"Leicestershire, England","Leicestershire, England",52.666667,-1.0,county,matched,,private
+@I412315010317@:death,@I412315010317@,Elizabeth Barker,9,death,17 May 1748,,,,,,no_location,,private
+@I1712023863@:death,@I1712023863@,John J Hubbard,10,death,2 Jan 1727,"Middletown, Middlesex, Connecticut, United States","Middletown, Middlesex, Connecticut, United States",41.5623178,-72.6509061,city,matched,,private
+@I1712023943@:death,@I1712023943@,Mary Phillips,10,death,21 Oct 1736,"Middletown, Middlesex, Connecticut, United States","Middletown, Middlesex, Connecticut, United States",41.5623178,-72.6509061,city,matched,,private
+@I1713250222@:death,@I1713250222@,Ephraim Hollister,10,death,1733,"Glastonbury, Hartford, Connecticut, USA","Glastonbury, Hartford, Connecticut, United States",41.7123218,-72.608146,town,matched,,private
+@I1713250233@:death,@I1713250233@,Elizabeth Green,10,death,1733,"Glastonbury, Hartford, Connecticut, USA","Glastonbury, Hartford, Connecticut, United States",41.7123218,-72.608146,town,matched,,private
+@I5085438812@:death,@I5085438812@,Richard Woodward,10,death,23 Nov 1739,"Canterbury, Windham, Connecticut, United States","Canterbury, Windham, Connecticut, United States",41.6982056,-71.9709821,village,matched,,private
+@I5085438836@:death,@I5085438836@,Mary Nayle,10,death,29 Jun 1725,"Canterbury, Windham, Connecticut, United States","Canterbury, Windham, Connecticut, United States",41.6982056,-71.9709821,village,matched,,private
+@I12772618471@:death,@I12772618471@,John Armstrong,10,death,31 Mar 1757,"Norwich, New London, Connecticut, United States","Norwich, New London, Connecticut, United States",41.5243631,-72.0759134,city,matched,,private
+@I12772618475@:death,@I12772618475@,Ann Worth,10,death,3 Mar 1757,"Norwich, New London, Connecticut, United States","Norwich, New London, Connecticut, United States",41.5243631,-72.0759134,city,matched,,private
+@I12763315517@:death,@I12763315517@,Thomas Miller,10,death,24 Sep 1727,"Middletown, Middlesex, Connecticut, United States","Middletown, Middlesex, Connecticut, United States",41.5623178,-72.6509061,city,matched,,private
+@I12763315519@:death,@I12763315519@,Mary Rowell,10,death,3 Apr 1735,"Amesbury, Essex, Massachusetts, United States","Amesbury, Essex, Massachusetts, United States",42.8579536,-70.9300921,town,matched,,private
+@I1723431784@:death,@I1723431784@,William Tyler,10,death,1693,"Milford, New Haven, Connecticut, United States","Milford, New Haven, Connecticut, United States",41.3711857,-73.0318092,nature_reserve,matched,,private
+@I1723431791@:death,@I1723431791@,Abigail Terrell,10,death,27 Feb 1712,"Milford, New Haven, Connecticut, United States","Milford, New Haven, Connecticut, United States",41.3711857,-73.0318092,nature_reserve,matched,,private
+@I1723451309@:death,@I1723451309@,Thomas Hall,10,death,17 Sep 1711,"Wallingford, New Haven, Connecticut, United States","Wallingford, New Haven, Connecticut, United States",41.4564233,-72.8239356,town,matched,,private
+@I1723451324@:death,@I1723451324@,Grace Watson,10,death,1 May 1731,"Wallingford, New Haven, Connecticut, United States","Wallingford, New Haven, Connecticut, United States",41.4564233,-72.8239356,town,matched,,private
+@I1723336216@:death,@I1723336216@,Charles Chauncey,10,death,31 Dec 1714,"Stratford, Fairfield, Connecticut, United States","Stratford, Fairfield, Connecticut, United States",,,,not_found,,private
+@I1723336230@:death,@I1723336230@,Sarah Burr,10,death,15 Jun 1697,"Fairfield, Fairfield, Connecticut, United States","Fairfield, Fairfield, Connecticut, United States",41.1428951,-73.2584121,railway,matched,,private
+@I1723357084@:death,@I1723357084@,John Wakeman,10,death,15 Feb 1708,"Fairfield, Fairfield, Connecticut, United States","Fairfield, Fairfield, Connecticut, United States",41.1428951,-73.2584121,railway,matched,,private
+@I1723357105@:death,@I1723357105@,Martha Hubbell,10,death,5 Jun 1710,"Fairfield, Fairfield, Connecticut, United States","Fairfield, Fairfield, Connecticut, United States",41.1428951,-73.2584121,railway,matched,,private
+@I1737321978@:death,@I1737321978@,Stephen Hine,10,death,1719,"Milford, New Haven, Connecticut, United States","Milford, New Haven, Connecticut, United States",41.3711857,-73.0318092,nature_reserve,matched,,private
+@I1737321997@:death,@I1737321997@,Sarah Bristol,10,death,17 Nov 1719,"Guilford, New Haven, Connecticut, United States","Guilford, New Haven, Connecticut, United States",41.2818335,-72.8759748,residential,matched,,private
+@I1737442726@:death,@I1737442726@,Joseph Lines,10,death,1736,"New Haven, New Haven, Connecticut, United States","New Haven, New Haven, Connecticut, United States",41.3082138,-72.9250518,city,matched,,private
+@I1737442798@:death,@I1737442798@,Abigail Johnson,10,death,1705,"Branford, New Haven, Connecticut, United States","Branford, New Haven, Connecticut, United States",41.2797657,-72.8148923,town,matched,,private
+@I1737472892@:death,@I1737472892@,John Wilmot,10,death,7 Feb 1732,"New Haven, New Haven, Connecticut, United States","New Haven, New Haven, Connecticut, United States",41.3082138,-72.9250518,city,matched,,private
+@I1737472931@:death,@I1737472931@,Sarah Clark,10,death,17 Jun 1718,"New Haven, New Haven, Connecticut, United States","New Haven, New Haven, Connecticut, United States",41.3082138,-72.9250518,city,matched,,private
+@I1720411339@:death,@I1720411339@,Robert Williams,10,death,1734,"Goshen, Chester, Pennsylvania, United States","Goshen, Chester, Pennsylvania, United States",39.9735711,-75.5812707,city,matched,,private
+@I1720411379@:death,@I1720411379@,Gwen Cadwallader,10,death,1734,"Uwchlan, Chester, Pennsylvania, United States","Uwchlan, Chester, Pennsylvania, United States",40.0886271,-75.7050455,city,matched,,private
+@I13850718399@:death,@I13850718399@,Humphrey Eaton,10,death,21 Jan 1684,"Darby, Chester, Pennsylvania, United States","Darby, Chester, Pennsylvania, United States",39.9492849,-75.3285638,stream,matched,,private
+@I13850718406@:death,@I13850718406@,Martha Batte,10,death,9 Jul 1717,"Charles City, Charles, Virginia, United States","Charles City, Charles, Virginia, United States",37.342801,-77.0664642,census,matched,,private
+@I1723471804@:death,@I1723471804@,Joseph Marks,10,death,5 Jul 1775,"Brookfield, Worcester, Massachusetts, United States","Brookfield, Worcester, Massachusetts, United States",42.216319,-72.1028018,town,matched,,private
+@I1723471819@:death,@I1723471819@,Mary Marks,10,death,1 May 1750,"Massachusetts, United States","Massachusetts, United States",42.3788774,-72.032366,Broad region,matched,,private
+@I1723478000@:death,@I1723478000@,John Ledyard,10,death,4 Nov 1748,"Moreland, Montgomery, Pennsylvania, United States","Moreland, Montgomery, Pennsylvania, United States",40.1602544,-75.1045218,city,matched,,private
+@I1723478022@:death,@I1723478022@,Charity Wheatley,10,death,16 Dec 1751,"Philadelphia, Delaware, Pennsylvania, United States","Philadelphia, Delaware, Pennsylvania, United States",39.875018,-75.2352128,aeroway,matched,,private
+@I12769487809@:death,@I12769487809@,Thomas Oliphant West,10,death,23 Dec 1740,"New Kent, New Kent, Virginia, United States","New Kent, New Kent, Virginia, United States",37.511702,-76.9864946,census,matched,,private
+@I12769487810@:death,@I12769487810@,Agnes Ester Burton,10,death,1720,"King William, King William, Virginia, United States","King William, King William, Virginia, United States",37.6877935,-77.0207463,census,matched,,private
+@I1718134791@:death,@I1718134791@,Daniel Weeks,10,death,23 Mar 1698,"Oyster Bay, Nassau, New York, United States","Oyster Bay, Nassau, New York, United States",40.7696568,-73.4998608,municipality,matched,,private
+@I1718134818@:death,@I1718134818@,Mary Alling,10,death,23 Mar 1698,"Long Island City, Queens, New York, United States","Long Island City, Queens, New York, United States",40.7455316,-73.9484995,quarter,matched,,private
+@I12790492826@:death,@I12790492826@,Nathaniel Duncan,10,death,1699,"Albemarle Parrish, Surry, Virginia, United States","Albemarle Parrish, Surry, Virginia, United States",,,,not_found,,private
+@I12788746354@:death,@I12788746354@,James Anderson,10,death,1711,"Bristol Parish, Henrico, Virginia, United States","Bristol Parish, Henrico, Virginia, United States",,,,not_found,,private
+@I12788746355@:death,@I12788746355@,Elizabeth Thweatt,10,death,1712,"Prince George, Prince George, Virginia, United States","Prince George, Prince George, Virginia, United States",37.219263,-77.2669045,census,matched,,private
+@I12768653558@:death,@I12768653558@,Jacob Merten,10,death,19 Oct 1669,"Notzingen, Esslingen, Baden-Wuerttemberg, Germany","Notzingen, Esslingen, Baden-Wuerttemberg, Germany",48.6704113,9.4576869,village,matched,,private
+@I12768653559@:death,@I12768653559@,Margrethe Eichen,10,death,1 Sep 1693,"Muesen, Germany","Muesen, Germany",50.9870173,8.0417227,village,matched,,private
+@I12048637857@:death,@I12048637857@,Henrich Spielmann,10,death,3 Mar 1706,"Oberschelden, Siegen-Wittgenstein, Nordrhein-Westfalen, Germany","Oberschelden, Siegen-Wittgenstein, Nordrhein-Westfalen, Germany",50.8673535,7.9499594,village,matched,,private
+@I12048637872@:death,@I12048637872@,Agnes Risserodt,10,death,11 Sep 1690,"Oberschelden, Siegen-Wittgenstein, Nordrhein-Westfalen, Germany","Oberschelden, Siegen-Wittgenstein, Nordrhein-Westfalen, Germany",50.8673535,7.9499594,village,matched,,private
+@I5028571188@:death,@I5028571188@,Thomas Wells,10,death,26 Sep 1718,"Herring Creek Hundred in Queen Annes Parish, Prince George's, Maryland, United States","Herring Creek Hundred in Queen Annes Parish, Prince George's, Maryland, United States",,,,not_found,,private
+@I5028571198@:death,@I5028571198@,Frances Smith,10,death,1733,"Prince George, Maryland, United States","Prince George, Maryland, United States",38.803929,-76.8518695,county,matched,,private
+@I12768575927@:death,@I12768575927@,Richard Duckett,10,death,29 Oct 1733,"Prince George's, Maryland, United States","Prince George's, Maryland, United States",38.803929,-76.8518695,county,matched,,private
+@I12768575931@:death,@I12768575931@,Charity Jacob,10,death,7 May 1741,"Prince George's, Maryland, United States","Prince George's, Maryland, United States",38.803929,-76.8518695,county,matched,,private
+@I12768633167@:death,@I12768633167@,Joseph Lakin,10,death,1 Apr 1747,"Groton, Middlesex, Massachusetts, United States","Groton, Middlesex, Massachusetts, United States",42.6112242,-71.5745402,town,matched,,private
+@I12768633169@:death,@I12768633169@,Hannah Lakin,10,death,1739,"Solebury, Bucks, Pennsylvania, United States","Solebury, Bucks, Pennsylvania, United States",40.3648096,-75.0139404,city,matched,,private
+@I12784606382@:death,@I12784606382@,William Lee,10,death,1696,"Suit, King and Queen, Virginia, United States","Suit, King and Queen, Virginia, United States",,,,not_found,,private
+@I12784606384@:death,@I12784606384@,Ann Didsbury,10,death,1694,"Maryland, United States","Maryland, United States",39.5162401,-76.9382069,Broad region,matched,,private
+@I12055498542@:death,@I12055498542@,Gregor Jonas Huber,10,death,23 Apr 1741,"Ellerstadt, Bad Durkheim, Rheinland-Pfalz, Germany","Ellerstadt, Bad Durkheim, Rheinland-Pfalz, Germany",49.4631041,8.2617078,village,matched,,private
+@I12055498567@:death,@I12055498567@,Anna Maria Kruetzer,10,death,12 Apr 1756,"Ellerstadt, Bad Durkheim, Rheinland-Pfalz, Germany","Ellerstadt, Bad Durkheim, Rheinland-Pfalz, Germany",49.4631041,8.2617078,village,matched,,private
+@I5066879708@:death,@I5066879708@,Laughlin Flinn,10,death,1731,"Kent, Maryland, United States","Kent, Maryland, United States",39.2587546,-76.1038454,county,matched,,private
+@I5066879725@:death,@I5066879725@,Margaret Laughlin Flinn,10,death,1740,"Kent, Maryland, United States","Kent, Maryland, United States",39.2587546,-76.1038454,county,matched,,private
+@I12782875626@:death,@I12782875626@,William Capps,10,death,6 May 1666,"Lower, Norfolk, Virginia, United States","Lower, Norfolk, Virginia, United States",36.8891632,-76.2598771,recreation_ground,matched,,private
+@I12782875628@:death,@I12782875628@,Margaret Woodhouse,10,death,1666,"prob Lynnhaven Parish, Princess Ann, Virginia, United States","prob Lynnhaven Parish, Princess Ann, Virginia, United States",,,,not_found,,private
+@I12782877607@:death,@I12782877607@,John Lewis,10,death,29 Apr 1689,"Virginia, United States","Virginia, United States",37.1232245,-78.4927721,Broad region,matched,,private
+@I12782877610@:death,@I12782877610@,Mary Garner,10,death,20 Apr 1726,"St Stephens Parish, Northumberland, Virginia, United States","St Stephens Parish, Northumberland, Virginia, United States",,,,not_found,,private
+@I12775349600@:death,@I12775349600@,William Nathan Prather,10,death,1747,"Calvert, Maryland, United States","Calvert, Maryland, United States",38.5288529,-76.537764,county,matched,,private
+@I12775349602@:death,@I12775349602@,Ann Yates,10,death,1735,"Maryland, United States","Maryland, United States",39.5162401,-76.9382069,Broad region,matched,,private
+@I12782891531@:death,@I12782891531@,John Prather,10,death,20 Mar 1736,"Prince George's, Maryland, United States","Prince George's, Maryland, United States",38.803929,-76.8518695,county,matched,,private
+@I12782891533@:death,@I12782891533@,Elizabeth Biggers,10,death,21 Apr 1737,"Prince George, Maryland, United States","Prince George, Maryland, United States",38.803929,-76.8518695,county,matched,,private
+@I12768668022@:death,@I12768668022@,Thomas Aldridge,10,death,15 Jul 1703,"All Hollows Parish, Anne Arundel, Maryland, United States","All Hollows Parish, Anne Arundel, Maryland, United States",,,,not_found,,private
+@I12768668025@:death,@I12768668025@,Elizabeth Purdy,10,death,10 Feb 1723,"All Hallows Parish, Anne Arundel, Maryland, United States","All Hallows Parish, Anne Arundel, Maryland, United States",,,,not_found,,private
+@I412315010576@:death,@I412315010576@,THOMAS WYATT (9th mmggf),10,death,03 Mar 1707,"Cropredy, Oxfordshire, England","Cropredy, Oxfordshire, England",52.122826,-1.3280951,suburb,matched,,private
+@I412315010581@:death,@I412315010581@,Mary  9x,10,death,Jun 1727,"Cropredy, Oxfordshire, England","Cropredy, Oxfordshire, England",52.122826,-1.3280951,suburb,matched,,private
+@I412315010354@:death,@I412315010354@,Frances  Palliser,10,death,1733,,,,,,no_location,,private
+@I412315010379@:death,@I412315010379@,Thomasin Trist,10,death,1773,", , , England",England,52.5310214,-1.2649062,Broad country,matched,,private
+@I1712042053@:death,@I1712042053@,"Joseph Sr, Hubbard",11,death,26 DEC 1686,Middletown Middlesex CT USA,"Middletown, Middlesex, Connecticut, United States",41.5623178,-72.6509061,city,matched,,private
+@I1712042107@:death,@I1712042107@,Mary Porter,11,death,10 JUN 1707,"Middletown, Middlesex, Connecticut, USA","Middletown, Middlesex, Connecticut, United States",41.5623178,-72.6509061,city,matched,,private
+@I12763301404@:death,@I12763301404@,George Phillips,11,death,3 Apr 1739,"Long Island City, Queens, New York, United States","Long Island City, Queens, New York, United States",40.7455316,-73.9484995,quarter,matched,,private
+@I12763301409@:death,@I12763301409@,Sarah Hallett,11,death,12 Apr 1730,"Brookhaven, Suffolk, New York, United States","Brookhaven, Suffolk, New York, United States",40.7792653,-72.9153827,town,matched,,private
+@I1713252811@:death,@I1713252811@,John Hollister,11,death,24 Nov 1711,"Glastonbury, Hartford, Connecticut, United States","Glastonbury, Hartford, Connecticut, United States",41.7123218,-72.608146,town,matched,,private
+@I1713252825@:death,@I1713252825@,Sarah Goodrich,11,death,24 Nov 1700,"Glastonbury, Hartford, Connecticut, United States","Glastonbury, Hartford, Connecticut, United States",41.7123218,-72.608146,town,matched,,private
+@I12763323225@:death,@I12763323225@,John Green,11,death,1757,"prob Crum Elbow, Dutchess, New York, United States","prob Crum Elbow, Dutchess, New York, United States",,,,not_found,,private
+@I12763323228@:death,@I12763323228@,Elizabeth Tobias,11,death,,"Dutchess, New York, United States","Dutchess, New York, United States",41.7194303,-73.7516205,county,matched,,private
+@I5085446592@:death,@I5085446592@,John WOODWARD,11,death,3 Nov 1732,"Newton, Middlesex, Massachusetts, United States","Newton, Middlesex, Massachusetts, United States",42.3300435,-71.194862,city,matched,,private
+@I5085446609@:death,@I5085446609@,Rebecca ROBBINS,11,death,8 Jan 1696,"Newton, Middlesex, Massachusetts, United States","Newton, Middlesex, Massachusetts, United States",42.3300435,-71.194862,city,matched,,private
+@I12813500909@:death,@I12813500909@,Henry Nayle,11,death,11 Jun 1726,"Thornbury, Chester, Pennsylvania, United States","Thornbury, Chester, Pennsylvania, United States",39.9229642,-75.5571749,city,matched,,private
+@I12813500912@:death,@I12813500912@,Deborah Maddox,11,death,5 Oct 1750,"Thornbury, Chester, Pennsylvania, United States","Thornbury, Chester, Pennsylvania, United States",39.9229642,-75.5571749,city,matched,,private
+@I12772619715@:death,@I12772619715@,Benjamin ARMSTRONG,11,death,10 Jan 1717,"Norwich, New London, Connecticut, United States","Norwich, New London, Connecticut, United States",41.5243631,-72.0759134,city,matched,,private
+@I12772619716@:death,@I12772619716@,Rachel BLANCHE,11,death,1686,"Norwich, New London, Connecticut, United States","Norwich, New London, Connecticut, United States",41.5243631,-72.0759134,city,matched,,private
+@I12772626325@:death,@I12772626325@,James Worth,11,death,1725,"Boston, Suffolk, Massachusetts, United States","Boston, Suffolk, Massachusetts, United States",42.3588336,-71.0578303,city,matched,,private
+@I12772626326@:death,@I12772626326@,Elizabeth Worth,11,death,1725,"Lebanon, New London, Connecticut, United States","Lebanon, New London, Connecticut, United States",41.5901093,-72.1590588,secondary,matched,,private
+@I1723437383@:death,@I1723437383@,Laurence Tyler,11,death,Jan 1663,"Cranbrook, Kent, England","Cranbrook, Kent, England",51.0965459,0.5321089,town,matched,,private
+@I1723437391@:death,@I1723437391@,Dorothy,11,death,1663,"Cranbrook, Kent, England","Cranbrook, Kent, England",51.0965459,0.5321089,town,matched,,private
+@I1775724041@:death,@I1775724041@,Roger Terrill,11,death,3 Feb 1682,"Milford, New Haven, Connecticut, United States","Milford, New Haven, Connecticut, United States",41.3711857,-73.0318092,nature_reserve,matched,,private
+@I1775724338@:death,@I1775724338@,Abigail Ufford,11,death,1658,"Milford, New Haven, Connecticut, United States","Milford, New Haven, Connecticut, United States",41.3711857,-73.0318092,nature_reserve,matched,,private
+@I1723455099@:death,@I1723455099@,John Hall,11,death,3 May 1676,"Wallingford, New Haven, Connecticut, United States","Wallingford, New Haven, Connecticut, United States",41.4564233,-72.8239356,town,matched,,private
+@I1723455126@:death,@I1723455126@,Jane Woolen,11,death,31 May 1676,"Wallingford, New Haven, Connecticut, United States","Wallingford, New Haven, Connecticut, United States",41.4564233,-72.8239356,town,matched,,private
+@I1723459754@:death,@I1723459754@,Edward Watson,11,death,1660,"New Haven, New Haven, Connecticut, United States","New Haven, New Haven, Connecticut, United States",41.3082138,-72.9250518,city,matched,,private
+@I1723460258@:death,@I1723460258@,Grace Walker,11,death,20 Dec 1728,"New Haven, New Haven, Connecticut, United States","New Haven, New Haven, Connecticut, United States",41.3082138,-72.9250518,city,matched,,private
+@I1723401882@:death,@I1723401882@,Israel Chauncey,11,death,14 Mar 1703,"Stratford, Fairfield, Connecticut, United States","Stratford, Fairfield, Connecticut, United States",,,,not_found,,private
+@I1723401904@:death,@I1723401904@,Mary Nichols,11,death,8 Jan 1669,"Boston, Suffolk, Massachusetts, United States","Boston, Suffolk, Massachusetts, United States",42.3588336,-71.0578303,city,matched,,private
+@I1723343634@:death,@I1723343634@,John Burr,11,death,1694,"Fairfield, Fairfield, Connecticut, United States","Fairfield, Fairfield, Connecticut, United States",41.1428951,-73.2584121,railway,matched,,private
+@I1723343650@:death,@I1723343650@,Sarah Fitch,11,death,Jun 1719,"Fairfield, Fairfield, Connecticut, United States","Fairfield, Fairfield, Connecticut, United States",41.1428951,-73.2584121,railway,matched,,private
+@I12049257080@:death,@I12049257080@,Samuel Wakeman,11,death,8 Mar 1692,"Fairfield, Fairfield, Connecticut, United States","Fairfield, Fairfield, Connecticut, United States",41.1428951,-73.2584121,railway,matched,,private
+@I12049257109@:death,@I12049257109@,Hannah Goodyear,11,death,8 Mar 1692,"Fairfield, Fairfield, Connecticut, United States","Fairfield, Fairfield, Connecticut, United States",41.1428951,-73.2584121,railway,matched,,private
+@I12049263686@:death,@I12049263686@,Richard Hubbell,11,death,23 Oct 1699,"Pequonnock, Fairfiled, Connecticut, United States","Pequonnock, Fairfiled, Connecticut, United States",,,,not_found,,private
+@I12049263692@:death,@I12049263692@,Elizabeth Meigs,11,death,23 Oct 1664,"Fairfield, Fairfield, Connecticut, United States","Fairfield, Fairfield, Connecticut, United States",41.1428951,-73.2584121,railway,matched,,private
+@I1737329869@:death,@I1737329869@,Thomas Hine,11,death,1698,"Milford, New Haven, Connecticut, United States","Milford, New Haven, Connecticut, United States",41.3711857,-73.0318092,nature_reserve,matched,,private
+@I1737329905@:death,@I1737329905@,Elizabeth Lane,11,death,1673,"Milford, New Haven, Connecticut, United States","Milford, New Haven, Connecticut, United States",41.3711857,-73.0318092,nature_reserve,matched,,private
+@I1737365269@:death,@I1737365269@,Henry Bristol,11,death,29 Jan 1694,"New Haven, New Haven, Connecticut, United States","New Haven, New Haven, Connecticut, United States",41.3082138,-72.9250518,city,matched,,private
+@I1737365321@:death,@I1737365321@,Lydia Brown,11,death,1719,"New Haven, New Haven, Connecticut, United States","New Haven, New Haven, Connecticut, United States",41.3082138,-72.9250518,city,matched,,private
+@I1737451536@:death,@I1737451536@,Ralph Lines,11,death,7 Sep 1689,"New Haven, New Haven, Connecticut, United States","New Haven, New Haven, Connecticut, United States",41.3082138,-72.9250518,city,matched,,private
+@I1737451566@:death,@I1737451566@,Alice Budd,11,death,1689,"New Haven, New Haven, Connecticut, United States","New Haven, New Haven, Connecticut, United States",41.3082138,-72.9250518,city,matched,,private
+@I1737493717@:death,@I1737493717@,William Wilmot,11,death,14 Oct 1687,"New Haven, New Haven, Connecticut, United States","New Haven, New Haven, Connecticut, United States",41.3082138,-72.9250518,city,matched,,private
+@I1737493755@:death,@I1737493755@,Sarah Thomas,11,death,28 Dec 1711,"New Haven, New Haven, Connecticut, United States","New Haven, New Haven, Connecticut, United States",41.3082138,-72.9250518,city,matched,,private
+@I1720425255@:death,@I1720425255@,Ellis Williams,11,death,19 Apr 1691,"Merion, Chester, Pennsylvania, United States","Merion, Chester, Pennsylvania, United States",40.009898,-75.6228319,residential,matched,,private
+@I1720425273@:death,@I1720425273@,Ellin Williams,11,death,1650,,,,,,no_location,,private
+@I5014998176@:death,@I5014998176@,Marks,11,death,,"Massachusetts, United States","Massachusetts, United States",42.3788774,-72.032366,Broad region,matched,,private
+@I1737542989@:death,@I1737542989@,Wheatley,11,death,,"Pennsylvania, United States","Pennsylvania, United States",40.9699889,-77.7278831,Broad region,matched,,private
+@I12769491137@:death,@I12769491137@,John West,11,death,15 Nov 1689,"West Point, Gloucester, Virginia, United States","West Point, Gloucester, Virginia, United States",37.2556993,-76.496445,residential,matched,,private
+@I12769491140@:death,@I12769491140@,Ursula Unity Croshaw,11,death,20 Apr 1669,"New Kent, New Kent, Virginia, United States","New Kent, New Kent, Virginia, United States",37.511702,-76.9864946,census,matched,,private
+@I1718142231@:death,@I1718142231@,FRANCIS Weekes,11,death,22 Jun 1689,"Gravesend, LI, New York, United States","Gravesend, LI, New York, United States",40.5961338,-73.9739426,neighbourhood,matched,,private
+@I1718142244@:death,@I1718142244@,Elizabeth LUTHER,11,death,1673,"Oyster Bay, Nassau, New York, United States","Oyster Bay, Nassau, New York, United States",40.7696568,-73.4998608,municipality,matched,,private
+@I1775675219@:death,@I1775675219@,ABRAHAM Alling,11,death,1711,"Suffolk, Livingston, New York, United States","Suffolk, Livingston, New York, United States",42.7913483,-77.8240969,building,matched,,private
+@I1775675454@:death,@I1775675454@,Mary Gatchell,11,death,1697,"Suffolk, Livingston, New York, United States","Suffolk, Livingston, New York, United States",42.7913483,-77.8240969,building,matched,,private
+@I12788748142@:death,@I12788748142@,Reynard Anderson,11,death,1690,"Charles City, Charles, Virginia, United States","Charles City, Charles, Virginia, United States",37.342801,-77.0664642,census,matched,,private
+@I12788748143@:death,@I12788748143@,Elizabeth Skiffen,11,death,1694,"Charles City, Charles, Virginia, United States","Charles City, Charles, Virginia, United States",37.342801,-77.0664642,census,matched,,private
+@I5028593120@:death,@I5028593120@,Thomas Wells,11,death,1685,"Prince George's, Maryland, United States","Prince George's, Maryland, United States",38.803929,-76.8518695,county,matched,,private
+@I5028593129@:death,@I5028593129@,Elizabeth Mellows,11,death,1682,"Southwark, Surrey, England","England, United Kingdom",52.5310214,-1.2649062,country/constituent country,approximate,England-level fallback for unresolved or potentially misleading geocode; original location retained.,private
+@I12768580035@:death,@I12768580035@,William Duckett,11,death,1 Nov 1686,"Corsham, Wiltshire, England","Corsham, Wiltshire, England",51.4268594,-2.1846229,suburb,matched,,private
+@I12768580036@:death,@I12768580036@,Elizabeth Henshaw,11,death,1680,England,England,52.5310214,-1.2649062,Broad country,matched,,private
+@I12768582354@:death,@I12768582354@,John JACOB,11,death,29 Oct 1726,"All Hallows, Anne Arundel, Maryland, United States","All Hallows, Anne Arundel, Maryland, United States",38.9203947,-76.633109,amenity,matched,,private
+@I12768582357@:death,@I12768582357@,Anne Cheney,11,death,29 Apr 1730,"South River Hundred, Anne Arundel, Maryland, United States","South River Hundred, Anne Arundel, Maryland, United States",,,,not_found,,private
+@I12781780819@:death,@I12781780819@,Johann Heinrich Huber,11,death,1706,"Oberkulm, Aargau, Switzerland","Oberkulm, Aargau, Switzerland",47.2989191,8.1216116,village,matched,,private
+@I12781780821@:death,@I12781780821@,Maria Margaretta Hoffman,11,death,1740,"Ellerstadt, Bad Durkheim, Rheinland-Pfalz, Germany","Ellerstadt, Bad Durkheim, Rheinland-Pfalz, Germany",49.4631041,8.2617078,village,matched,,private
+@I12782880308@:death,@I12782880308@,William Capps,11,death,1629,"Kegoughtan Parish, Elizabeth City, Virginia, United States","Kegoughtan Parish, Elizabeth City, Virginia, United States",,,,not_found,,private
+@I12782880310@:death,@I12782880310@,Catherine Jernegan,11,death,1629,"Elizabeth City, Virginia, United States","Elizabeth City, Virginia, United States",36.8605022,-76.3069824,road,matched,,private
+@I12775351545@:death,@I12775351545@,Jonathan Prather,11,death,21 Aug 1680,"Calvert, Maryland, United States","Calvert, Maryland, United States",38.5288529,-76.537764,county,matched,,private
+@I12775351549@:death,@I12775351549@,Lyle Jane Mckay,11,death,7 Dec 1713,"Brookfield Plantation, Prince George's, Maryland, United States","Brookfield Plantation, Prince George's, Maryland, United States",,,,not_found,,private
+@I12782894778@:death,@I12782894778@,George Yate,11,death,6 Jun 1691,"Anne Arundel, Maryland, United States","Anne Arundel, Maryland, United States",38.9722583,-76.573454,county,matched,,private
+@I12782894779@:death,@I12782894779@,Mary Wells,11,death,21 Jan 1698,"All Hallows Parish, Anne Arundel, Maryland, United States","All Hallows Parish, Anne Arundel, Maryland, United States",,,,not_found,,private
+@I12782904266@:death,@I12782904266@,Nicholas Aldridge,11,death,21 Nov 1708,"Severn, Anne Arundel, Maryland, United States","Severn, Anne Arundel, Maryland, United States",39.1354665,-76.7006238,statistical,matched,,private
+@I12782904267@:death,@I12782904267@,Martha Besson,11,death,19 Oct 1719,"All Hollows Parish, Anne Arundel, Maryland, United States","All Hollows Parish, Anne Arundel, Maryland, United States",,,,not_found,,private
+@I12782905934@:death,@I12782905934@,John Purdy,11,death,16 Nov 1712,"Anne Arundel, Maryland, United States","Anne Arundel, Maryland, United States",38.9722583,-76.573454,county,matched,,private
+@I412315010420@:death,@I412315010420@,Margaret Lancaster,11,death,1670,England,England,52.5310214,-1.2649062,Broad country,matched,,private
+@I1712052236@:death,@I1712052236@,George Hubbard Sr.,12,death,18 Mar 1684,"Middletown Riverside Cemetery, Middlesex, Connecticut, United States","Middletown, Connecticut, United States",41.5623178,-72.6509061,city,approximate,City-level fallback for spelling variant or cemetery; does not establish exact cemetery or death site.,private
+@I1712052289@:death,@I1712052289@,Elizabeth Watts,12,death,6 Dec 1702,"Middletown, Middlesex, Connecticut, United States","Middletown, Middlesex, Connecticut, United States",41.5623178,-72.6509061,city,matched,,private
+@I12096280043@:death,@I12096280043@,Robert Porter,12,death,17 Sep 1689,"Farmington, Hartford, Connecticut, United States","Farmington, Hartford, Connecticut, United States",41.7198216,-72.8320435,town,matched,,private
+@I12763303796@:death,@I12763303796@,Samuel Phillips,12,death,22 Apr 1696,"Rowley, Essex, Massachusetts, United States","Rowley, Essex, Massachusetts, United States",42.7136977,-70.8818364,village,matched,,private
+@I12763303798@:death,@I12763303798@,Sarah Appleton,12,death,15 Jul 1714,"Rowley, Essex, Massachusetts, United States","Rowley, Essex, Massachusetts, United States",42.7136977,-70.8818364,village,matched,,private
+@I12763335463@:death,@I12763335463@,William Hallett,12,death,18 Aug 1729,"Long Island City, Queens, New York, United States","Long Island City, Queens, New York, United States",40.7455316,-73.9484995,quarter,matched,,private
+@I12763335464@:death,@I12763335464@,Sarah Woolsey,12,death,18 Aug 1727,"Long Island City, Queens, New York, United States","Long Island City, Queens, New York, United States",40.7455316,-73.9484995,quarter,matched,,private
+@I1713259421@:death,@I1713259421@,John Hollister,12,death,3 Apr 1665,"Wethersfield, Hartford, Connecticut, United States","Wethersfield, Hartford, Connecticut, United States",41.7142665,-72.6525922,town,matched,,private
+@I1713259434@:death,@I1713259434@,Joanna Joan Treat,12,death,Oct 1694,"Wethersfield, Hartford, Connecticut, United States","Wethersfield, Hartford, Connecticut, United States",41.7142665,-72.6525922,town,matched,,private
+@I1723150846@:death,@I1723150846@,William Goodrich,12,death,1676,"Wethersfield, Hartford, Connecticut, United States","Wethersfield, Hartford, Connecticut, United States",41.7142665,-72.6525922,town,matched,,private
+@I1723150874@:death,@I1723150874@,Sarah Marvin,12,death,16 Jan 1702,"Stratford, Fairfield, Connecticut, United States","Stratford, Fairfield, Connecticut, United States",,,,not_found,,private
+@I5085452622@:death,@I5085452622@,George Woodward,12,death,31 May 1676,"Watertown, Middlesex, Massachusetts, United States","Watertown, Middlesex, Massachusetts, United States",42.3652576,-71.1843234,city,matched,,private
+@I5085452741@:death,@I5085452741@,Mary Gibbson,12,death,1658,"Watertown, Middlesex, Massachusetts, United States","Watertown, Middlesex, Massachusetts, United States",42.3652576,-71.1843234,city,matched,,private
+@I12772621076@:death,@I12772621076@,Jonathan ARMSTRONG,12,death,1701,"Roxbury, Suffolk, Massachusetts, United States","Roxbury, Suffolk, Massachusetts, United States",42.3289067,-71.0850853,suburb,matched,,private
+@I12772621078@:death,@I12772621078@,Martha Armstrong,12,death,Dec 1709,"Roxbury, Suffolk, Massachusetts, United States","Roxbury, Suffolk, Massachusetts, United States",42.3289067,-71.0850853,suburb,matched,,private
+@I12772627497@:death,@I12772627497@,Lionel Worth,12,death,29 Jun 1667,"Newbury, Essex, Massachusetts, United States","Newbury, Essex, Massachusetts, United States",42.7664975,-70.8458022,village,matched,,private
+@I12772627501@:death,@I12772627501@,Susannah Whipple,12,death,10 Aug 1692,"Salisbury, Essex, Massachusetts, United States","Salisbury, Essex, Massachusetts, United States",42.8418855,-70.8602328,town,matched,,private
+@I1723440843@:death,@I1723440843@,Laurence Tyler,12,death,1637,"Munslow, Shropshire, England","Munslow, Shropshire, England",52.4830429,-2.7054554,village,matched,,private
+@I1723440858@:death,@I1723440858@,Ellen Sale,12,death,24 Jul 1611,"Chesham, Buckinghamshire, England","England, United Kingdom",52.5310214,-1.2649062,country/constituent country,approximate,England-level fallback for unresolved or potentially misleading geocode; original location retained.,private
+@I12023722979@:death,@I12023722979@,Robert Terrell,12,death,12 Jun 1643,"Reading, Berkshire, England","England, United Kingdom",52.5310214,-1.2649062,country/constituent country,approximate,England-level fallback for unresolved or potentially misleading geocode; original location retained.,private
+@I12023722985@:death,@I12023722985@,Jane Baldwin M,12,death,30 Jan 1662,"Reading, Berkshire, England","England, United Kingdom",52.5310214,-1.2649062,country/constituent country,approximate,England-level fallback for unresolved or potentially misleading geocode; original location retained.,private
+@I12023713273@:death,@I12023713273@,Thomas Ufford,12,death,20 Aug 1660,"Milford, New Haven, Connecticut, United States","Milford, New Haven, Connecticut, United States",41.3711857,-73.0318092,nature_reserve,matched,,private
+@I12023713283@:death,@I12023713283@,Isabel Camp Bryan,12,death,27 Dec 1660,"Milford, New Haven, Connecticut, United States","Milford, New Haven, Connecticut, United States",41.3711857,-73.0318092,nature_reserve,matched,,private
+@I1723462610@:death,@I1723462610@,Robert Watson,12,death,1637,"Windsor, Hartford, Connecticut, United States","Windsor, Hartford, Connecticut, United States",41.8525984,-72.6437022,town,matched,,private
+@I1723462618@:death,@I1723462618@,Elizabeth Watson,12,death,Jun 1638,"Plymouth, Litchfield, Connecticut, United States","Plymouth, Litchfield, Connecticut, United States",,,,not_found,,private
+@I1723405665@:death,@I1723405665@,Charles Chauncey,12,death,19 Feb 1672,"Cambridge, Middlesex, Massachusetts, United States","Cambridge, Middlesex, Massachusetts, United States",42.3656347,-71.1040018,city,matched,,private
+@I1723405687@:death,@I1723405687@,Catherine Eyre,12,death,23 Jan 1667,"Cambridge, Middlesex, Massachusetts, United States","Cambridge, Middlesex, Massachusetts, United States",42.3656347,-71.1040018,city,matched,,private
+@I12772611511@:death,@I12772611511@,Isaac Nichols,12,death,1695,"Stratford, Fairfield, Connecticut, United States","Stratford, Fairfield, Connecticut, United States",,,,not_found,,private
+@I12772611517@:death,@I12772611517@,Marjorie Margaret Washburn,12,death,1675,"Stratford, Fairfield, Connecticut, United States","Stratford, Fairfield, Connecticut, United States",,,,not_found,,private
+@I1723348330@:death,@I1723348330@,Jehue Burr,12,death,1654,"Fairfield, Fairfield, Connecticut, United States","Fairfield, Fairfield, Connecticut, United States",41.1428951,-73.2584121,railway,matched,,private
+@I1723348340@:death,@I1723348340@,Elizabeth Cable,12,death,1642,"Fairfield, Fairfield, Connecticut, United States","Fairfield, Fairfield, Connecticut, United States",41.1428951,-73.2584121,railway,matched,,private
+@I1723353507@:death,@I1723353507@,Thomas Fitch,12,death,Jan 1633,"Bocking, Essex, England","Bocking, Essex, England",51.8838073,0.5499129,village,matched,,private
+@I1723353525@:death,@I1723353525@,Anna Reeve,12,death,20 Jan 1686,"Norwalk, Fairfield, Connecticut, United States","Norwalk, Fairfield, Connecticut, United States",41.2111039,-73.4316566,river,matched,,private
+@I12049282680@:death,@I12049282680@,John Wakeman,12,death,1661,"Hartford, Hartford, Connecticut, United States","Hartford, Hartford, Connecticut, United States",41.7661621,-72.6732726,city,matched,,private
+@I12049282689@:death,@I12049282689@,Elizabeth Hopkins,12,death,1658,"New Haven, New Haven, Connecticut, United States","New Haven, New Haven, Connecticut, United States",41.3082138,-72.9250518,city,matched,,private
+@I12049297472@:death,@I12049297472@,Stephen GOODYEAR,12,death,1658,,,,,,no_location,,private
+@I12049297492@:death,@I12049297492@,Mary Lewen,12,death,1646,,,,,,no_location,,private
+@I12049303811@:death,@I12049303811@,Richard Hubbell,12,death,1662,"Worcester, Worcestershire, England","Worcester, Worcestershire, England",52.1965281,-2.2095608,city,matched,,private
+@I12049303848@:death,@I12049303848@,Sarah Wakeman,12,death,1662,"Worcester, Worcestershire, England","Worcester, Worcestershire, England",52.1965281,-2.2095608,city,matched,,private
+@I12772082011@:death,@I12772082011@,John Meigs,12,death,4 Jan 1671,"Killingsworth, Middlesex, Connecticut, United States","Killingsworth, Middlesex, Connecticut, United States",,,,not_found,,private
+@I12772082015@:death,@I12772082015@,Tomasine Fry,12,death,4 Jan 1672,"Killingworth, Middlesex, Massachusetts, United States","Killingworth, Middlesex, Massachusetts, United States",,,,not_found,,private
+@I1737334345@:death,@I1737334345@,Thomas Hine,12,death,,"Milford, New Haven, Connecticut, United States","Milford, New Haven, Connecticut, United States",41.3711857,-73.0318092,nature_reserve,matched,,private
+@I1737343906@:death,@I1737343906@,Abigail Ward,12,death,1638,"Milford, New Haven, Connecticut, United States","Milford, New Haven, Connecticut, United States",41.3711857,-73.0318092,nature_reserve,matched,,private
+@I1775758685@:death,@I1775758685@,John Lane,12,death,1 Sep 1669,"Milford, New Haven, Connecticut, United States","Milford, New Haven, Connecticut, United States",41.3711857,-73.0318092,nature_reserve,matched,,private
+@I12788739332@:death,@I12788739332@,Daniel Bristol,12,death,,"Landwit Major, Glamorgan, Wales","Landwit Major, Glamorgan, Wales",,,,not_found,,private
+@I12788739335@:death,@I12788739335@,Hester Sperry,12,death,,"Landwit Major, Glamorgan, Wales","Landwit Major, Glamorgan, Wales",,,,not_found,,private
+@I1775772792@:death,@I1775772792@,Francis Brown,12,death,13 Apr 1668,"New Haven, New Haven, Connecticut, United States","New Haven, New Haven, Connecticut, United States",41.3082138,-72.9250518,city,matched,,private
+@I1775773023@:death,@I1775773023@,Mary Edwards,12,death,7 Dec 1693,"New Haven, New Haven, Connecticut, United States","New Haven, New Haven, Connecticut, United States",41.3082138,-72.9250518,city,matched,,private
+@I1737500716@:death,@I1737500716@,Benjamin Wilmot,12,death,18 Aug 1669,"New Haven, New Haven, Connecticut, United States","New Haven, New Haven, Connecticut, United States",41.3082138,-72.9250518,city,matched,,private
+@I1737500841@:death,@I1737500841@,Ann Ladd,12,death,7 Oct 1668,"New Haven, New Haven, Connecticut, United States","New Haven, New Haven, Connecticut, United States",41.3082138,-72.9250518,city,matched,,private
+@I1993362088@:death,@I1993362088@,Ellis Ap WILLIAMS,12,death,26 Feb 1645,"Caernarvonshire, Wales","Caernarvonshire, Wales",53.0602065,-4.053882,vice_county,matched,,private
+@I1993362115@:death,@I1993362115@,Margaret John,12,death,1645,Wales,"Wales, United Kingdom",52.2928116,-3.73893,Broad country,matched,,private
+@I12769493043@:death,@I12769493043@,John West,12,death,1659,"West Point, King William, Virginia, United States","West Point, King William, Virginia, United States",37.5315303,-76.7963566,town,matched,,private
+@I12769493045@:death,@I12769493045@,Anne Claiborne,12,death,10 Apr 1667,"Williamsberg, James City, Virginia, United States","Williamsberg, James City, Virginia, United States",,,,not_found,,private
+@I12777082250@:death,@I12777082250@,Joseph Croshaw,12,death,10 Apr 1667,"Burton Parish, York, Virginia, United States","Burton Parish, York, Virginia, United States",,,,not_found,,private
+@I12777082251@:death,@I12777082251@,Elizabeth Yeardley,12,death,1666,"Brurton Parish, York, Virginia, United States","Brurton Parish, York, Virginia, United States",,,,not_found,,private
+@I1718167365@:death,@I1718167365@,FRANCIS Weekes,12,death,28 Mar 1637,"Middlesex, Virginia, United States","Middlesex, Virginia, United States",37.6221412,-76.5904374,county,matched,,private
+@I1718167377@:death,@I1718167377@,WILMOT Coffin,12,death,1623,,,,,,no_location,,private
+@I1775683287@:death,@I1775683287@,John Alling,12,death,,"Marblehead, Essex, Massachusetts, United States","Marblehead, Essex, Massachusetts, United States",42.500096,-70.8578253,town,matched,,private
+@I12775371065@:death,@I12775371065@,John Gatchell,12,death,6 Oct 1697,"Salisbury, Essex, Massachusetts, United States","Salisbury, Essex, Massachusetts, United States",42.8418855,-70.8602328,town,matched,,private
+@I12775371066@:death,@I12775371066@,Wilbra Wilborough,12,death,11 Oct 1684,"Salem, Essex, Massachusetts, United States","Salem, Essex, Massachusetts, United States",42.5214439,-70.8956743,city,matched,,private
+@I12813647828@:death,@I12813647828@,Thomas Anderson,12,death,1650,"Gloucester, Gloucester, Virginia, United States","Gloucester, Gloucester, Virginia, United States",37.4148403,-76.529435,town,matched,,private
+@I12813647829@:death,@I12813647829@,Frances Jones,12,death,1640,England,England,52.5310214,-1.2649062,Broad country,matched,,private
+@I12768597653@:death,@I12768597653@,John DUCKETT,12,death,Oct 1648,"Colne, Huntingdonshire, England","Colne, Huntingdonshire, England",52.3729278,0.016277,suburb,matched,,private
+@I12768597654@:death,@I12768597654@,Jane WINTER,12,death,1627,England,England,52.5310214,-1.2649062,Broad country,matched,,private
+@I12768587987@:death,@I12768587987@,Richard Jacob,12,death,1653,"Dover, Kent, England","Dover, Kent, England",51.1251275,1.3134228,town,matched,,private
+@I12768587990@:death,@I12768587990@,Catherine Jarret,12,death,1653,"Dover, Kent, England","Dover, Kent, England",51.1251275,1.3134228,town,matched,,private
+@I12768585314@:death,@I12768585314@,Richard Cheney,12,death,6 Mar 1685,"Anne Arundel, Maryland, United States","Anne Arundel, Maryland, United States",38.9722583,-76.573454,county,matched,,private
+@I12768585317@:death,@I12768585317@,Mary Charity WOOD,12,death,1668,"Anne Arundel, Maryland, United States","Anne Arundel, Maryland, United States",38.9722583,-76.573454,county,matched,,private
+@I12775353049@:death,@I12775353049@,Thomas Prather,12,death,1666,"Nr, Elizabeth, Virginia, United States","Nr, Elizabeth, Virginia, United States",36.8404257,-76.2179935,neighbourhood,matched,,private
+@I12775358070@:death,@I12775358070@,Mary Powell McKay,12,death,1630,"Near, Elizabeth, Virginia, United States","Near, Elizabeth, Virginia, United States",,,,not_found,,private
+@I12775353051@:death,@I12775353051@,Mary Mckay,12,death,1680,"Norfolk, Norfolk, Virginia, United States","Norfolk, Norfolk, Virginia, United States",36.8434901,-76.2761014,railway,matched,,private

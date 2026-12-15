@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Family History Atlas</title><link rel="stylesheet" href="vendor/leaflet/leaflet.css"><link rel="stylesheet" href="style.css"></head>
+<body>
+<header><div><p class="eyebrow">THE HUBBARD FAMILY · A GEOGRAPHY OF MEMORY</p><h1>Family History Atlas</h1><p class="subtitle">Across generations, oceans and the American heartland.</p></div><nav aria-label="Atlas pages"><a href="tree.html" style="color:inherit">Family tree →</a></nav></header>
+<main>
+<section class="stats" aria-label="Atlas summary"><div><strong id="peopleCount">—</strong><span>Direct ancestors</span></div><div><strong id="eventCount">—</strong><span>Mapped life events</span></div><div><strong id="placeCount">—</strong><span>Distinct map locations</span></div><div><strong id="generationCount">—</strong><span>Generations back</span></div></section>
+<div class="layout">
+<aside class="filters"><h2>Explore the atlas</h2><label for="search">Find an ancestor or place</label><input id="search" type="search" placeholder="e.g. Augusta Lofgren"><label for="branch">Family branch</label><select id="branch"><option value="all">All branches</option><option value="paternal">Father's side</option><option value="maternal">Mother's side</option><option value="both">Both sides</option></select>
+<label for="eventType">Life events</label><select id="eventType"><option value="all">All events</option><option value="birth">Births</option><option value="death">Deaths</option><option value="other">Other places</option></select>
+<label for="generation">Generations 0–<output id="genLabel">12</output></label><input type="range" id="generation" min="0" max="12" value="12">
+<label>Historical period</label><div class="years"><input aria-label="Start year" id="startYear" type="number"><span>to</span><input aria-label="End year" id="endYear" type="number"></div>
+<label class="check"><input type="checkbox" id="undated" checked> Include undated events</label>
+<label class="check"><input type="checkbox" id="approx" checked> Include broad / approximate places</label>
+<div class="actions"><button id="reset">Reset filters</button><button id="fit">Fit results</button></div>
+<div class="legend"><h3>Map key</h3><p><i class="dot father"></i> Father's side</p><p><i class="dot mother"></i> Mother's side</p><p><i class="dot both"></i> Both / other</p><p><i class="dot hollow"></i> Approximate location</p><small>Marker size reflects the number of events at a location. Click a marker to explore.</small></div></aside>
+<section class="map-panel"><div class="map-toolbar"><div><strong>Places through time</strong><span id="resultCount" aria-live="polite">Loading…</span></div><div class="quick"><button data-view="world">World</button><button data-view="us">U.S.</button><button data-view="europe">Europe</button><button data-view="midwest">Midwest</button></div></div><div id="map" aria-label="Interactive ancestral locations map"></div><p id="mapNote" class="map-note">Location markers show recorded life events, not verified migration routes. Basemap © OpenStreetMap contributors.</p></section>
+<aside id="details" class="details" aria-live="polite"><p class="eyebrow">PEOPLE &amp; PLACES</p><h2>Every place has a story</h2><p>Select a map marker or an ancestor below to discover the people connected to it.</p><div id="detailContent"></div></aside>
+</div>
+<section class="directory"><div class="section-head"><div><p class="eyebrow">THE FAMILY RECORD</p><h2>Ancestor directory</h2></div><span id="directoryCount"></span></div><div id="peopleList" class="people"></div><button id="more">Show more ancestors</button></section>
+</main><footer>Family History Atlas · Generations 0–12 · Research in progress · Not for public distribution</footer><script src="vendor/leaflet/leaflet.min.js"></script><script src="app.js"></script></body></html>

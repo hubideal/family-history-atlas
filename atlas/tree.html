@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Family Tree | Family History Atlas</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="tree.css">
+  <script src="tree.js" defer></script>
+</head>
+<body>
+  <header>
+    <div><p class="eyebrow">FAMILY HISTORY ATLAS</p><h1>Family Tree</h1></div>
+    <nav aria-label="Atlas pages"><a class="map-return" href="./">← Family map</a></nav>
+  </header>
+  <main>
+    <p id="tree-status" role="status">Loading the family tree…</p>
+    <div id="tree-layout" class="tree-layout" hidden>
+      <section class="tree-panel" aria-labelledby="browse-title">
+        <h2 id="browse-title">Explore your ancestors</h2>
+        <div class="tree-controls">
+          <form id="find-person">
+            <label for="person-query">Search by name</label>
+            <input id="person-query" type="search" placeholder="George Hubbard" autocomplete="off">
+          </form>
+          <button id="tree-reset" type="button">Reset tree</button>
+        </div>
+        <div id="tree-results" hidden></div>
+        <div id="tree-root" class="tree-root"></div>
+      </section>
+      <aside id="tree-profile" class="tree-panel" aria-labelledby="profile-title" tabindex="-1">
+        <h2 id="profile-title">Ancestor profile</h2>
+        <p>Select a name to see their dates, places, and recorded parents.</p>
+      </aside>
+    </div>
+  </main>
+  <footer>Family History Atlas · Private working edition</footer>
+</body>
+</html>

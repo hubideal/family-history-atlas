@@ -1,0 +1,21 @@
+[hidden] { display: none !important; }
+.map-return { color: inherit; }
+.tree-layout { display: grid; grid-template-columns: minmax(0, 2fr) minmax(0, 1fr); gap: 16px; align-items: start; }
+.tree-panel { border: 1px solid var(--line); background: var(--panel); padding: clamp(12px, 2vw, 24px); border-radius: 6px; }
+.tree-controls { display: flex; align-items: end; gap: 12px; margin: 16px 0; flex-wrap: wrap; }
+#find-person { flex: 1 1 180px; }
+#find-person label { display: block; font-weight: 600; margin-bottom: 4px; }
+#tree-results { border-bottom: 1px solid var(--line); padding-bottom: 12px; margin-bottom: 16px; }
+.tree-root ul { list-style: none; margin: 0; padding: 0; }
+.tree-root ul ul { margin-left: 5px; padding-left: clamp(4px, 1vw, 12px); border-left: 1px solid var(--line); }
+.tree-node { margin: 6px 0; }
+.tree-root summary { cursor: pointer; padding: 5px 0; color: var(--muted); }
+.tree-root summary:focus-visible { outline: 2px solid var(--green); }
+.tree-card { text-align: left; max-width: 100%; overflow-wrap: anywhere; }
+.tree-card[aria-pressed="true"] { border-color: var(--green); background: #dfeae1; }
+.tree-branch { border-left: 3px solid var(--branch-color); padding-left: 8px; }
+.tree-relationship { display: block; color: var(--muted); font-size: 11px; }
+.tree-event { border-top: 1px solid var(--line); margin-top: 14px; padding-top: 12px; }
+.tree-event p { margin: 4px 0; }
+#tree-profile a { color: var(--green); }
+@media (max-width: 700px) { .tree-layout { grid-template-columns: 1fr; } }

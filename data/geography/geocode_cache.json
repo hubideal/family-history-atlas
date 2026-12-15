@@ -1,0 +1,4415 @@
+{
+  "England": {
+    "latitude": 52.5310214,
+    "longitude": -1.2649062,
+    "matched_place": "England, United Kingdom",
+    "matched_type": "state",
+    "matched_country": "United Kingdom",
+    "matched_region": "England",
+    "geocode_status": "matched"
+  },
+  "United States": {
+    "latitude": 39.7837304,
+    "longitude": -100.445882,
+    "matched_place": "United States",
+    "matched_type": "country",
+    "matched_country": "United States",
+    "matched_region": "",
+    "geocode_status": "matched"
+  },
+  "Wales, United Kingdom": {
+    "latitude": 52.2928116,
+    "longitude": -3.73893,
+    "matched_place": "Wales, United Kingdom",
+    "matched_type": "state",
+    "matched_country": "United Kingdom",
+    "matched_region": "Wales",
+    "geocode_status": "matched"
+  },
+  "Sweden": {
+    "latitude": 59.6749712,
+    "longitude": 14.5208584,
+    "matched_place": "Sweden",
+    "matched_type": "country",
+    "matched_country": "Sweden",
+    "matched_region": "",
+    "geocode_status": "matched"
+  },
+  "Somerset, England": {
+    "latitude": 51.1617509,
+    "longitude": -3.0753867,
+    "matched_place": "Somerset, England, United Kingdom",
+    "matched_type": "ceremonial",
+    "matched_country": "United Kingdom",
+    "matched_region": "England",
+    "geocode_status": "matched"
+  },
+  "Wiltshire, England": {
+    "latitude": 51.324162,
+    "longitude": -1.9032487,
+    "matched_place": "Wiltshire, England, United Kingdom",
+    "matched_type": "ceremonial",
+    "matched_country": "United Kingdom",
+    "matched_region": "England",
+    "geocode_status": "matched"
+  },
+  "Surrey, England": {
+    "latitude": 51.2715316,
+    "longitude": -0.3414524,
+    "matched_place": "Surrey, England, United Kingdom",
+    "matched_type": "county",
+    "matched_country": "United Kingdom",
+    "matched_region": "England",
+    "geocode_status": "matched"
+  },
+  "Suffolk, England": {
+    "latitude": 52.2410014,
+    "longitude": 1.0465716,
+    "matched_place": "Suffolk, England, United Kingdom",
+    "matched_type": "county",
+    "matched_country": "United Kingdom",
+    "matched_region": "England",
+    "geocode_status": "matched"
+  },
+  "Lincolnshire, England": {
+    "latitude": 53.1823034,
+    "longitude": -0.2031209,
+    "matched_place": "Lincolnshire, England, United Kingdom",
+    "matched_type": "ceremonial",
+    "matched_country": "United Kingdom",
+    "matched_region": "England",
+    "geocode_status": "matched"
+  },
+  "Virginia, United States": {
+    "latitude": 37.1232245,
+    "longitude": -78.4927721,
+    "matched_place": "Virginia, United States",
+    "matched_type": "state",
+    "matched_country": "United States",
+    "matched_region": "Virginia",
+    "geocode_status": "matched"
+  },
+  "Pennsylvania, United States": {
+    "latitude": 40.9699889,
+    "longitude": -77.7278831,
+    "matched_place": "Pennsylvania, United States",
+    "matched_type": "state",
+    "matched_country": "United States",
+    "matched_region": "Pennsylvania",
+    "geocode_status": "matched"
+  },
+  "Maryland, United States": {
+    "latitude": 39.5162401,
+    "longitude": -76.9382069,
+    "matched_place": "Maryland, United States",
+    "matched_type": "state",
+    "matched_country": "United States",
+    "matched_region": "Maryland",
+    "geocode_status": "matched"
+  },
+  "North Carolina, United States": {
+    "latitude": 35.6729639,
+    "longitude": -79.0392919,
+    "matched_place": "North Carolina, United States",
+    "matched_type": "state",
+    "matched_country": "United States",
+    "matched_region": "North Carolina",
+    "geocode_status": "matched"
+  },
+  "Massachusetts, United States": {
+    "latitude": 42.3788774,
+    "longitude": -72.032366,
+    "matched_place": "Massachusetts, United States",
+    "matched_type": "state",
+    "matched_country": "United States",
+    "matched_region": "Massachusetts",
+    "geocode_status": "matched"
+  },
+  "Iowa, United States": {
+    "latitude": 41.9216734,
+    "longitude": -93.3122705,
+    "matched_place": "Iowa, United States",
+    "matched_type": "state",
+    "matched_country": "United States",
+    "matched_region": "Iowa",
+    "geocode_status": "matched"
+  },
+  "Kentucky, United States": {
+    "latitude": 37.5726028,
+    "longitude": -85.1551411,
+    "matched_place": "Kentucky, United States",
+    "matched_type": "state",
+    "matched_country": "United States",
+    "matched_region": "Kentucky",
+    "geocode_status": "matched"
+  },
+  "Tennessee, United States": {
+    "latitude": 35.7730076,
+    "longitude": -86.2820081,
+    "matched_place": "Tennessee, United States",
+    "matched_type": "state",
+    "matched_country": "United States",
+    "matched_region": "Tennessee",
+    "geocode_status": "matched"
+  },
+  "West Virginia, United States": {
+    "latitude": 38.4758406,
+    "longitude": -80.8408415,
+    "matched_place": "West Virginia, United States",
+    "matched_type": "state",
+    "matched_country": "United States",
+    "matched_region": "West Virginia",
+    "geocode_status": "matched"
+  },
+  "Ohio, United States": {
+    "latitude": 40.2253569,
+    "longitude": -82.6881395,
+    "matched_place": "Ohio, United States",
+    "matched_type": "state",
+    "matched_country": "United States",
+    "matched_region": "Ohio",
+    "geocode_status": "matched"
+  },
+  "Connecticut, United States": {
+    "latitude": 41.6500201,
+    "longitude": -72.7342163,
+    "matched_place": "Connecticut, United States",
+    "matched_type": "state",
+    "matched_country": "United States",
+    "matched_region": "Connecticut",
+    "geocode_status": "matched"
+  },
+  "Missouri, United States": {
+    "latitude": 38.7604815,
+    "longitude": -92.5617875,
+    "matched_place": "Missouri, United States",
+    "matched_type": "state",
+    "matched_country": "United States",
+    "matched_region": "Missouri",
+    "geocode_status": "matched"
+  },
+  "Nebraska, United States": {
+    "latitude": 41.7370229,
+    "longitude": -99.5873816,
+    "matched_place": "Nebraska, United States",
+    "matched_type": "state",
+    "matched_country": "United States",
+    "matched_region": "Nebraska",
+    "geocode_status": "matched"
+  },
+  "New York, United States": {
+    "latitude": 40.7127281,
+    "longitude": -74.0060152,
+    "matched_place": "New York, United States",
+    "matched_type": "city",
+    "matched_country": "United States",
+    "matched_region": "New York",
+    "geocode_status": "matched"
+  },
+  "Indiana, United States": {
+    "latitude": 40.3270127,
+    "longitude": -86.1746933,
+    "matched_place": "Indiana, United States",
+    "matched_type": "state",
+    "matched_country": "United States",
+    "matched_region": "Indiana",
+    "geocode_status": "matched"
+  },
+  "Hesse-Homburg, Germany": {
+    "latitude": 50.2191524,
+    "longitude": 8.6232998,
+    "matched_place": "NTT Germany AG & Co. KG, 7, Horexstraße, Gonzenheim, Bad Homburg vor der Höhe, Hochtaunuskreis, Hesse, 61352, Germany",
+    "matched_type": "building",
+    "matched_country": "Germany",
+    "matched_region": "Hesse",
+    "geocode_status": "matched"
+  },
+  "New Haven, New Haven, Connecticut, United States": {
+    "latitude": 41.3082138,
+    "longitude": -72.9250518,
+    "matched_place": "New Haven, South Central Connecticut Planning Region, Connecticut, United States",
+    "matched_type": "city",
+    "matched_country": "United States",
+    "matched_region": "Connecticut",
+    "geocode_status": "matched"
+  },
+  "Milford, New Haven, Connecticut, United States": {
+    "latitude": 41.3711857,
+    "longitude": -73.0318092,
+    "matched_place": "Milford Meadows, Woodbridge, South Central Connecticut Planning Region, Connecticut, United States",
+    "matched_type": "nature_reserve",
+    "matched_country": "United States",
+    "matched_region": "Connecticut",
+    "geocode_status": "matched"
+  },
+  "Fairfield, Fairfield, Connecticut, United States": {
+    "latitude": 41.1428951,
+    "longitude": -73.2584121,
+    "matched_place": "Fairfield, Carter Henry Drive, Fairfield, Greater Bridgeport Planning Region, Connecticut, 06824, United States",
+    "matched_type": "railway",
+    "matched_country": "United States",
+    "matched_region": "Connecticut",
+    "geocode_status": "matched"
+  },
+  "Lyons, Mills, Iowa, United States": {
+    "latitude": 40.9443614,
+    "longitude": -95.7835887,
+    "matched_place": "Lyons Township, Mills County, Iowa, United States",
+    "matched_type": "municipality",
+    "matched_country": "United States",
+    "matched_region": "Iowa",
+    "geocode_status": "matched"
+  },
+  "Middletown, Middlesex, Connecticut, United States": {
+    "latitude": 41.5623178,
+    "longitude": -72.6509061,
+    "matched_place": "Middletown, Lower Connecticut River Valley Planning Region, Connecticut, United States",
+    "matched_type": "city",
+    "matched_country": "United States",
+    "matched_region": "Connecticut",
+    "geocode_status": "matched"
+  },
+  "Prince George's, Maryland, United States": {
+    "latitude": 38.803929,
+    "longitude": -76.8518695,
+    "matched_place": "Prince George's County, Maryland, United States",
+    "matched_type": "county",
+    "matched_country": "United States",
+    "matched_region": "Maryland",
+    "geocode_status": "matched"
+  },
+  "Wallingford, New Haven, Connecticut, United States": {
+    "latitude": 41.4564233,
+    "longitude": -72.8239356,
+    "matched_place": "Wallingford, South Central Connecticut Planning Region, Connecticut, 06492, United States",
+    "matched_type": "town",
+    "matched_country": "United States",
+    "matched_region": "Connecticut",
+    "geocode_status": "matched"
+  },
+  "Frederick, Frederick, Maryland, United States": {
+    "latitude": 39.415779,
+    "longitude": -77.4127562,
+    "matched_place": "Frederick, Frederick County, Maryland, United States",
+    "matched_type": "city",
+    "matched_country": "United States",
+    "matched_region": "Maryland",
+    "geocode_status": "matched"
+  },
+  "Reading, Berkshire, England": {
+    "latitude": 51.4206831,
+    "longitude": -0.9752254,
+    "matched_place": "Redcentric Reading, 3-5, Worton Drive, Manor Commercial Centre, Kennet Island, Whitley Wood, Reading, England, RG2 0TG, United Kingdom",
+    "matched_type": "building",
+    "matched_country": "United Kingdom",
+    "matched_region": "England",
+    "geocode_status": "matched"
+  },
+  "Adel, Dallas, Iowa, United States": {
+    "latitude": 41.6174123,
+    "longitude": -94.0185176,
+    "matched_place": "Adel, Adel Township, Dallas County, Iowa, United States",
+    "matched_type": "town",
+    "matched_country": "United States",
+    "matched_region": "Iowa",
+    "geocode_status": "matched"
+  },
+  "Springfield, Sarpy, Nebraska, United States": {
+    "latitude": 41.0818396,
+    "longitude": -96.1310942,
+    "matched_place": "Springfield, Sarpy County, Nebraska, 68059, United States",
+    "matched_type": "city",
+    "matched_country": "United States",
+    "matched_region": "Nebraska",
+    "geocode_status": "matched"
+  },
+  "Norwich, New London, Connecticut, United States": {
+    "latitude": 41.5243631,
+    "longitude": -72.0759134,
+    "matched_place": "Norwich, Southeastern Connecticut Planning Region, Connecticut, United States",
+    "matched_type": "city",
+    "matched_country": "United States",
+    "matched_region": "Connecticut",
+    "geocode_status": "matched"
+  },
+  "Stratford, Fairfield, Connecticut, United States": {
+    "geocode_status": "not_found"
+  },
+  "Wethersfield, Hartford, Connecticut, United States": {
+    "latitude": 41.7142665,
+    "longitude": -72.6525922,
+    "matched_place": "Wethersfield, Capitol Planning Region, Connecticut, 06109, United States",
+    "matched_type": "town",
+    "matched_country": "United States",
+    "matched_region": "Connecticut",
+    "geocode_status": "matched"
+  },
+  "Lawrence, Indiana, United States": {
+    "latitude": 38.8400395,
+    "longitude": -86.4880717,
+    "matched_place": "Lawrence County, Indiana, United States",
+    "matched_type": "county",
+    "matched_country": "United States",
+    "matched_region": "Indiana",
+    "geocode_status": "matched"
+  },
+  "Dover, Kent, England": {
+    "latitude": 51.1251275,
+    "longitude": 1.3134228,
+    "matched_place": "Dover, Kent, England, CT16 1NB, United Kingdom",
+    "matched_type": "town",
+    "matched_country": "United Kingdom",
+    "matched_region": "England",
+    "geocode_status": "matched"
+  },
+  "Caswell, North Carolina, United States": {
+    "latitude": 36.4035101,
+    "longitude": -79.3357315,
+    "matched_place": "Caswell County, North Carolina, United States",
+    "matched_type": "county",
+    "matched_country": "United States",
+    "matched_region": "North Carolina",
+    "geocode_status": "matched"
+  },
+  "All Hallows Parish, Anne Arundel, Maryland, United States": {
+    "geocode_status": "not_found"
+  },
+  "Watertown, Middlesex, Massachusetts, United States": {
+    "latitude": 42.3652576,
+    "longitude": -71.1843234,
+    "matched_place": "Watertown, Middlesex County, Massachusetts, United States",
+    "matched_type": "city",
+    "matched_country": "United States",
+    "matched_region": "Massachusetts",
+    "geocode_status": "matched"
+  },
+  "Charles City, Charles, Virginia, United States": {
+    "latitude": 37.342801,
+    "longitude": -77.0664642,
+    "matched_place": "Charles City, Charles City County, Virginia, United States",
+    "matched_type": "census",
+    "matched_country": "United States",
+    "matched_region": "Virginia",
+    "geocode_status": "matched"
+  },
+  "Siegen, Siegen-Wittgenstein, Nordrhein-Westfalen, Germany": {
+    "latitude": 50.8759626,
+    "longitude": 8.0164616,
+    "matched_place": "Siegen Hauptbahnhof, Bahnhofstraße, Siegen, Kreis Siegen-Wittgenstein, North Rhine-Westphalia, 57072, Germany",
+    "matched_type": "railway",
+    "matched_country": "Germany",
+    "matched_region": "North Rhine-Westphalia",
+    "geocode_status": "matched"
+  },
+  "Bellevue, Sarpy, Nebraska, United States": {
+    "latitude": 41.1365122,
+    "longitude": -95.8937398,
+    "matched_place": "Bellevue, Sarpy County, Nebraska, United States",
+    "matched_type": "city",
+    "matched_country": "United States",
+    "matched_region": "Nebraska",
+    "geocode_status": "matched"
+  },
+  "Rawles, Mills, Iowa, United States": {
+    "latitude": 40.9415137,
+    "longitude": -95.6710778,
+    "matched_place": "Rawles Township, Mills County, Iowa, United States",
+    "matched_type": "municipality",
+    "matched_country": "United States",
+    "matched_region": "Iowa",
+    "geocode_status": "matched"
+  },
+  "Beaver, Dallas, Iowa, United States": {
+    "latitude": 41.8149609,
+    "longitude": -93.9894172,
+    "matched_place": "Beaver Township, Dallas County, Iowa, 50039, United States",
+    "matched_type": "municipality",
+    "matched_country": "United States",
+    "matched_region": "Iowa",
+    "geocode_status": "matched"
+  },
+  "Grant, Dallas, Iowa, United States": {
+    "latitude": 41.7281444,
+    "longitude": -93.8728461,
+    "matched_place": "Grant Township, Dallas County, Iowa, 50109, United States",
+    "matched_type": "municipality",
+    "matched_country": "United States",
+    "matched_region": "Iowa",
+    "geocode_status": "matched"
+  },
+  "Long Island City, Queens, New York, United States": {
+    "latitude": 40.7455316,
+    "longitude": -73.9484995,
+    "matched_place": "Long Island City, Queens, Queens County, New York, 11109, United States",
+    "matched_type": "quarter",
+    "matched_country": "United States",
+    "matched_region": "New York",
+    "geocode_status": "matched"
+  },
+  "Calvert, Maryland, United States": {
+    "latitude": 38.5288529,
+    "longitude": -76.537764,
+    "matched_place": "Calvert County, Maryland, United States",
+    "matched_type": "county",
+    "matched_country": "United States",
+    "matched_region": "Maryland",
+    "geocode_status": "matched"
+  },
+  "Dallas Center, Dallas, Iowa, United States": {
+    "latitude": 41.6844045,
+    "longitude": -93.9622388,
+    "matched_place": "Dallas Center, Dallas County, Iowa, 50063, United States",
+    "matched_type": "village",
+    "matched_country": "United States",
+    "matched_region": "Iowa",
+    "geocode_status": "matched"
+  },
+  "Hartford, Hartford, Connecticut, United States": {
+    "latitude": 41.7661621,
+    "longitude": -72.6732726,
+    "matched_place": "Hartford, Capitol Planning Region, Connecticut, United States",
+    "matched_type": "city",
+    "matched_country": "United States",
+    "matched_region": "Connecticut",
+    "geocode_status": "matched"
+  },
+  "Prince George, Maryland, United States": {
+    "latitude": 38.803929,
+    "longitude": -76.8518695,
+    "matched_place": "Prince George's County, Maryland, United States",
+    "matched_type": "county",
+    "matched_country": "United States",
+    "matched_region": "Maryland",
+    "geocode_status": "matched"
+  },
+  "Germantown, Orange, Virginia, United States": {
+    "geocode_status": "not_found"
+  },
+  "Southwark, Surrey, England": {
+    "latitude": 51.3069904,
+    "longitude": -0.2269724,
+    "matched_place": "Southwark, 2-22;22a, Long Walk, Nork, Burgh Heath, Reigate and Banstead, Surrey, England, KT18 5TW, United Kingdom",
+    "matched_type": "building",
+    "matched_country": "United Kingdom",
+    "matched_region": "England",
+    "geocode_status": "matched"
+  },
+  "Rowley, Essex, Massachusetts, United States": {
+    "latitude": 42.7136977,
+    "longitude": -70.8818364,
+    "matched_place": "Rowley, Essex County, Massachusetts, 01969, United States",
+    "matched_type": "village",
+    "matched_country": "United States",
+    "matched_region": "Massachusetts",
+    "geocode_status": "matched"
+  },
+  "Anne Arundel, Maryland, United States": {
+    "latitude": 38.9722583,
+    "longitude": -76.573454,
+    "matched_place": "Anne Arundel County, Maryland, United States",
+    "matched_type": "county",
+    "matched_country": "United States",
+    "matched_region": "Maryland",
+    "geocode_status": "matched"
+  },
+  "Cropredy, Oxfordshire, England": {
+    "latitude": 52.122826,
+    "longitude": -1.3280951,
+    "matched_place": "Cropredy, Cherwell District, Oxfordshire, England, United Kingdom",
+    "matched_type": "suburb",
+    "matched_country": "United Kingdom",
+    "matched_region": "England",
+    "geocode_status": "matched"
+  },
+  "Woodbury, Bedford, Pennsylvania, United States": {
+    "latitude": 40.2264672,
+    "longitude": -78.3666805,
+    "matched_place": "Woodbury, Bedford County, Pennsylvania, United States",
+    "matched_type": "village",
+    "matched_country": "United States",
+    "matched_region": "Pennsylvania",
+    "geocode_status": "matched"
+  },
+  "Surry, North Carolina, United States": {
+    "latitude": 36.4135582,
+    "longitude": -80.7013751,
+    "matched_place": "Surry County, North Carolina, United States",
+    "matched_type": "county",
+    "matched_country": "United States",
+    "matched_region": "North Carolina",
+    "geocode_status": "matched"
+  },
+  "Grant Township, Dallas, Iowa, United States": {
+    "latitude": 41.7281444,
+    "longitude": -93.8728461,
+    "matched_place": "Grant Township, Dallas County, Iowa, 50109, United States",
+    "matched_type": "municipality",
+    "matched_country": "United States",
+    "matched_region": "Iowa",
+    "geocode_status": "matched"
+  },
+  "Chatham, North Carolina, United States": {
+    "latitude": 35.7151316,
+    "longitude": -79.2533035,
+    "matched_place": "Chatham County, North Carolina, United States",
+    "matched_type": "county",
+    "matched_country": "United States",
+    "matched_region": "North Carolina",
+    "geocode_status": "matched"
+  },
+  "Ellerstadt, Bad Durkheim, Rheinland-Pfalz, Germany": {
+    "latitude": 49.4631041,
+    "longitude": 8.2617078,
+    "matched_place": "Ellerstadt, Wachenheim an der Weinstraße, Landkreis Bad Dürkheim, Rhineland-Palatinate, 67158, Germany",
+    "matched_type": "village",
+    "matched_country": "Germany",
+    "matched_region": "Rhineland-Palatinate",
+    "geocode_status": "matched"
+  },
+  "Woodbridge, New Haven, Connecticut, United States": {
+    "latitude": 41.3531983,
+    "longitude": -73.0114935,
+    "matched_place": "Woodbridge, South Central Connecticut Planning Region, Connecticut, 06525, United States",
+    "matched_type": "town",
+    "matched_country": "United States",
+    "matched_region": "Connecticut",
+    "geocode_status": "matched"
+  },
+  "Christian, Kentucky, United States": {
+    "latitude": 36.8778665,
+    "longitude": -87.5014545,
+    "matched_place": "Christian County, Kentucky, United States",
+    "matched_type": "county",
+    "matched_country": "United States",
+    "matched_region": "Kentucky",
+    "geocode_status": "matched"
+  },
+  "Boston, Suffolk, Massachusetts, United States": {
+    "latitude": 42.3588336,
+    "longitude": -71.0578303,
+    "matched_place": "Boston, Suffolk County, Massachusetts, United States",
+    "matched_type": "city",
+    "matched_country": "United States",
+    "matched_region": "Massachusetts",
+    "geocode_status": "matched"
+  },
+  "Springfield Precinct (Incl. Sarpy County Alms House), Sarpy, Nebraska, United States": {
+    "geocode_status": "not_found"
+  },
+  "Dallas County, Iowa, United States": {
+    "latitude": 41.6744179,
+    "longitude": -94.0394437,
+    "matched_place": "Dallas County, Iowa, United States",
+    "matched_type": "county",
+    "matched_country": "United States",
+    "matched_region": "Iowa",
+    "geocode_status": "matched"
+  },
+  "Omaha, Douglas, Nebraska, United States": {
+    "latitude": 41.2587459,
+    "longitude": -95.9383758,
+    "matched_place": "Omaha, Douglas County, Nebraska, United States",
+    "matched_type": "city",
+    "matched_country": "United States",
+    "matched_region": "Nebraska",
+    "geocode_status": "matched"
+  },
+  "South River, Anne Arundel, Maryland, United States": {
+    "latitude": 38.9245733,
+    "longitude": -76.5081207,
+    "matched_place": "South River, Riva, Anne Arundel County, Maryland, United States",
+    "matched_type": "river",
+    "matched_country": "United States",
+    "matched_region": "Maryland",
+    "geocode_status": "matched"
+  },
+  "Middleton, Middlesex, Connecticut, United States": {
+    "geocode_status": "not_found"
+  },
+  "Sarpy, Nebraska, United States": {
+    "latitude": 41.0923005,
+    "longitude": -96.1007561,
+    "matched_place": "Sarpy County, Nebraska, United States",
+    "matched_type": "county",
+    "matched_country": "United States",
+    "matched_region": "Nebraska",
+    "geocode_status": "matched"
+  },
+  "Montgomery, Franklin, Pennsylvania, United States": {
+    "latitude": 39.7818945,
+    "longitude": -77.8939256,
+    "matched_place": "Montgomery Township, Franklin County, Pennsylvania, 17236, United States",
+    "matched_type": "city",
+    "matched_country": "United States",
+    "matched_region": "Pennsylvania",
+    "geocode_status": "matched"
+  },
+  "Charles, Maryland, United States": {
+    "latitude": 38.4991611,
+    "longitude": -77.027847,
+    "matched_place": "Charles County, Maryland, United States",
+    "matched_type": "county",
+    "matched_country": "United States",
+    "matched_region": "Maryland",
+    "geocode_status": "matched"
+  },
+  "Lincoln County, NC": {
+    "latitude": 35.4866424,
+    "longitude": -81.2062724,
+    "matched_place": "Lincoln County, North Carolina, United States",
+    "matched_type": "county",
+    "matched_country": "United States",
+    "matched_region": "North Carolina",
+    "geocode_status": "matched"
+  },
+  "Martinsburg, Blair, Pennsylvania, United States": {
+    "latitude": 40.3111875,
+    "longitude": -78.3241796,
+    "matched_place": "Martinsburg, Blair County, Pennsylvania, United States",
+    "matched_type": "village",
+    "matched_country": "United States",
+    "matched_region": "Pennsylvania",
+    "geocode_status": "matched"
+  },
+  "Washington, Indiana, United States": {
+    "latitude": 38.5612578,
+    "longitude": -86.1179768,
+    "matched_place": "Washington County, Indiana, United States",
+    "matched_type": "county",
+    "matched_country": "United States",
+    "matched_region": "Indiana",
+    "geocode_status": "matched"
+  },
+  "Bocking, Essex, England": {
+    "latitude": 51.8838073,
+    "longitude": 0.5499129,
+    "matched_place": "Bocking, Braintree, Essex, England, CM7 2TB, United Kingdom",
+    "matched_type": "village",
+    "matched_country": "United Kingdom",
+    "matched_region": "England",
+    "geocode_status": "matched"
+  },
+  "Banbury, Oxfordshire, England": {
+    "latitude": 52.0601807,
+    "longitude": -1.3402795,
+    "matched_place": "Banbury, Oxfordshire, England, United Kingdom",
+    "matched_type": "town",
+    "matched_country": "United Kingdom",
+    "matched_region": "England",
+    "geocode_status": "matched"
+  },
+  "Mills, Iowa, United States": {
+    "latitude": 41.0171392,
+    "longitude": -95.6087477,
+    "matched_place": "Mills County, Iowa, United States",
+    "matched_type": "county",
+    "matched_country": "United States",
+    "matched_region": "Iowa",
+    "geocode_status": "matched"
+  },
+  "Cranbrook, Kent, England": {
+    "latitude": 51.0965459,
+    "longitude": 0.5321089,
+    "matched_place": "Cranbrook, Hartley, Tunbridge Wells, Kent, England, TN17 3ES, United Kingdom",
+    "matched_type": "town",
+    "matched_country": "United Kingdom",
+    "matched_region": "England",
+    "geocode_status": "matched"
+  },
+  "Shrewsbury, Shropshire, England": {
+    "latitude": 52.707755,
+    "longitude": -2.7540658,
+    "matched_place": "Shrewsbury, Shropshire, England, United Kingdom",
+    "matched_type": "town",
+    "matched_country": "United Kingdom",
+    "matched_region": "England",
+    "geocode_status": "matched"
+  },
+  "Tyler, West Virginia, United States": {
+    "latitude": 39.4552913,
+    "longitude": -80.8682493,
+    "matched_place": "Tyler County, West Virginia, United States",
+    "matched_type": "county",
+    "matched_country": "United States",
+    "matched_region": "West Virginia",
+    "geocode_status": "matched"
+  },
+  "Newton, Middlesex, Massachusetts, United States": {
+    "latitude": 42.3300435,
+    "longitude": -71.194862,
+    "matched_place": "Newton, Middlesex County, Massachusetts, United States",
+    "matched_type": "city",
+    "matched_country": "United States",
+    "matched_region": "Massachusetts",
+    "geocode_status": "matched"
+  },
+  "Albemarle Parrish, Surry, Virginia, United States": {
+    "geocode_status": "not_found"
+  },
+  "Flintham, Nottinghamshire, England": {
+    "latitude": 53.0122394,
+    "longitude": -0.9046455,
+    "matched_place": "Flintham, Rushcliffe, Nottinghamshire, East Midlands, England, United Kingdom",
+    "matched_type": "suburb",
+    "matched_country": "United Kingdom",
+    "matched_region": "England",
+    "geocode_status": "matched"
+  },
+  "Flinn, Lawrence, Indiana, United States": {
+    "latitude": 38.860248,
+    "longitude": -86.4836036,
+    "matched_place": "Flinn Farms' Bedford Feed & Seed, 917, 17th Street, Bedford, Lawrence County, Indiana, 47421, United States",
+    "matched_type": "shop",
+    "matched_country": "United States",
+    "matched_region": "Indiana",
+    "geocode_status": "matched"
+  },
+  "Cannstatt, Stuttgart, Baden-Wuerttemberg, Germany": {
+    "latitude": 48.8048828,
+    "longitude": 9.2146797,
+    "matched_place": "Bad Cannstatt, Stuttgart, Baden-Württemberg, Germany",
+    "matched_type": "suburb",
+    "matched_country": "Germany",
+    "matched_region": "Baden-Württemberg",
+    "geocode_status": "matched"
+  },
+  "Sugar Grove, Wythe, Virginia, United States": {
+    "geocode_status": "not_found"
+  },
+  "Canterbury, Windham, Connecticut, United States": {
+    "latitude": 41.6982056,
+    "longitude": -71.9709821,
+    "matched_place": "Canterbury, Northeastern Connecticut Planning Region, Connecticut, 06331, United States",
+    "matched_type": "village",
+    "matched_country": "United States",
+    "matched_region": "Connecticut",
+    "geocode_status": "matched"
+  },
+  "Dallas, Iowa, United States": {
+    "latitude": 41.6744179,
+    "longitude": -94.0394437,
+    "matched_place": "Dallas County, Iowa, United States",
+    "matched_type": "county",
+    "matched_country": "United States",
+    "matched_region": "Iowa",
+    "geocode_status": "matched"
+  },
+  "Sussex, England": {
+    "latitude": 50.9345648,
+    "longitude": -0.0461899,
+    "matched_place": "Sussex, England, United Kingdom",
+    "matched_type": "traditional",
+    "matched_country": "United Kingdom",
+    "matched_region": "England",
+    "geocode_status": "matched"
+  },
+  "Salisbury, Essex, Massachusetts, United States": {
+    "latitude": 42.8418855,
+    "longitude": -70.8602328,
+    "matched_place": "Salisbury, Essex County, Massachusetts, 01952, United States",
+    "matched_type": "town",
+    "matched_country": "United States",
+    "matched_region": "Massachusetts",
+    "geocode_status": "matched"
+  },
+  "Cedar District, Cedar, Missouri, United States": {
+    "latitude": 37.687228,
+    "longitude": -93.8013285,
+    "matched_place": "Cedar County Ambulance District Station 1, 319, Englewood Drive, Stockton, Cedar County, Missouri, 65785, United States",
+    "matched_type": "emergency",
+    "matched_country": "United States",
+    "matched_region": "Missouri",
+    "geocode_status": "matched"
+  },
+  "Lyons Township, Mills, Iowa, United States": {
+    "latitude": 40.9443614,
+    "longitude": -95.7835887,
+    "matched_place": "Lyons Township, Mills County, Iowa, United States",
+    "matched_type": "municipality",
+    "matched_country": "United States",
+    "matched_region": "Iowa",
+    "geocode_status": "matched"
+  },
+  "Manheim, Lancaster, Pennsylvania, United States": {
+    "latitude": 40.1637359,
+    "longitude": -76.3952429,
+    "matched_place": "Manheim, Lancaster County, Pennsylvania, 17545, United States",
+    "matched_type": "town",
+    "matched_country": "United States",
+    "matched_region": "Pennsylvania",
+    "geocode_status": "matched"
+  },
+  "Roxbury, Suffolk, Massachusetts, United States": {
+    "latitude": 42.3289067,
+    "longitude": -71.0850853,
+    "matched_place": "Roxbury, Boston, Suffolk County, Massachusetts, 02119, United States",
+    "matched_type": "suburb",
+    "matched_country": "United States",
+    "matched_region": "Massachusetts",
+    "geocode_status": "matched"
+  },
+  "Thornbury, Chester, Pennsylvania, United States": {
+    "latitude": 39.9229642,
+    "longitude": -75.5571749,
+    "matched_place": "Thornbury Township, Chester County, Pennsylvania, 19395, United States",
+    "matched_type": "city",
+    "matched_country": "United States",
+    "matched_region": "Pennsylvania",
+    "geocode_status": "matched"
+  },
+  "Tyler, Virginia, United States": {
+    "latitude": 39.4552913,
+    "longitude": -80.8682493,
+    "matched_place": "Tyler County, West Virginia, United States",
+    "matched_type": "county",
+    "matched_country": "United States",
+    "matched_region": "West Virginia",
+    "geocode_status": "matched"
+  },
+  "Norfolk, England": {
+    "latitude": 52.666667,
+    "longitude": 1.0,
+    "matched_place": "Norfolk, England, United Kingdom",
+    "matched_type": "county",
+    "matched_country": "United Kingdom",
+    "matched_region": "England",
+    "geocode_status": "matched"
+  },
+  "King William, King William, Virginia, United States": {
+    "latitude": 37.6877935,
+    "longitude": -77.0207463,
+    "matched_place": "King William, King William County, Virginia, United States",
+    "matched_type": "census",
+    "matched_country": "United States",
+    "matched_region": "Virginia",
+    "geocode_status": "matched"
+  },
+  "Queen Anne Parish, Prince George, Maryland, United States": {
+    "geocode_status": "not_found"
+  },
+  "Minburn, Dallas, Iowa, United States of America": {
+    "latitude": 41.7554458,
+    "longitude": -94.0294955,
+    "matched_place": "Minburn, Sugar Grove Township, Dallas County, Iowa, United States",
+    "matched_type": "village",
+    "matched_country": "United States",
+    "matched_region": "Iowa",
+    "geocode_status": "matched"
+  },
+  "Beaver Township, Dallas, Iowa, United States": {
+    "latitude": 41.8149609,
+    "longitude": -93.9894172,
+    "matched_place": "Beaver Township, Dallas County, Iowa, 50039, United States",
+    "matched_type": "municipality",
+    "matched_country": "United States",
+    "matched_region": "Iowa",
+    "geocode_status": "matched"
+  },
+  "Pembrokeshire, Wales": {
+    "latitude": 51.8339209,
+    "longitude": -4.916667,
+    "matched_place": "Pembrokeshire, Wales, United Kingdom",
+    "matched_type": "county",
+    "matched_country": "United Kingdom",
+    "matched_region": "Wales",
+    "geocode_status": "matched"
+  },
+  "Bavaria, Germany": {
+    "latitude": 48.9467562,
+    "longitude": 11.4038717,
+    "matched_place": "Bavaria, Germany",
+    "matched_type": "state",
+    "matched_country": "Germany",
+    "matched_region": "Bavaria",
+    "geocode_status": "matched"
+  },
+  "North Woodbury, Blair, Pennsylvania, United States": {
+    "latitude": 40.2834,
+    "longitude": -78.3112224,
+    "matched_place": "North Woodbury Township, Blair County, Pennsylvania, United States",
+    "matched_type": "city",
+    "matched_country": "United States",
+    "matched_region": "Pennsylvania",
+    "geocode_status": "matched"
+  },
+  "Glastonbury, Hartford, Connecticut, United States": {
+    "latitude": 41.7123218,
+    "longitude": -72.608146,
+    "matched_place": "Glastonbury, Capitol Planning Region, Connecticut, United States",
+    "matched_type": "town",
+    "matched_country": "United States",
+    "matched_region": "Connecticut",
+    "geocode_status": "matched"
+  },
+  "St Edmonds, Suffolk, England": {
+    "geocode_status": "not_found"
+  },
+  "Germantown, Fauquier, Virginia, United States": {
+    "latitude": 38.6137328,
+    "longitude": -77.7416588,
+    "matched_place": "Germantown, Bealeton, Fauquier County, Virginia, 22728, United States",
+    "matched_type": "locality",
+    "matched_country": "United States",
+    "matched_region": "Virginia",
+    "geocode_status": "matched"
+  },
+  "Stockton, Cedar, Missouri, United States": {
+    "latitude": 37.6989279,
+    "longitude": -93.796044,
+    "matched_place": "Stockton, Cedar County, Missouri, 65785, United States",
+    "matched_type": "town",
+    "matched_country": "United States",
+    "matched_region": "Missouri",
+    "geocode_status": "matched"
+  },
+  "Hannover, Stadt Hannover, Niedersachsen, Germany": {
+    "latitude": 52.3903207,
+    "longitude": 9.6263465,
+    "matched_place": "Stichkanal Hannover-Linden, Seelze, Region Hannover, Lower Saxony, Germany",
+    "matched_type": "canal",
+    "matched_country": "Germany",
+    "matched_region": "Lower Saxony",
+    "geocode_status": "matched"
+  },
+  "Plymouth, Litchfield, Connecticut, United States": {
+    "geocode_status": "not_found"
+  },
+  "Marblehead, Essex, Massachusetts, United States": {
+    "latitude": 42.500096,
+    "longitude": -70.8578253,
+    "matched_place": "Marblehead, Essex County, Massachusetts, 01945, United States",
+    "matched_type": "town",
+    "matched_country": "United States",
+    "matched_region": "Massachusetts",
+    "geocode_status": "matched"
+  },
+  "Jefferson, Frederick, Maryland, United States": {
+    "latitude": 39.3659725,
+    "longitude": -77.5415398,
+    "matched_place": "Jefferson, Frederick County, Maryland, 21755, United States",
+    "matched_type": "statistical",
+    "matched_country": "United States",
+    "matched_region": "Maryland",
+    "geocode_status": "matched"
+  },
+  "Shropshire, England": {
+    "latitude": 52.6523394,
+    "longitude": -2.6435641,
+    "matched_place": "Shropshire (Ceremonial), England, United Kingdom",
+    "matched_type": "ceremonial",
+    "matched_country": "United Kingdom",
+    "matched_region": "England",
+    "geocode_status": "matched"
+  },
+  "Dallas Center Town, Dallas, Iowa, United States": {
+    "geocode_status": "not_found"
+  },
+  "Queens, Queens, New York, United States": {
+    "latitude": 40.7135078,
+    "longitude": -73.8283132,
+    "matched_place": "Queens, Queens County, New York, United States",
+    "matched_type": "suburb",
+    "matched_country": "United States",
+    "matched_region": "New York",
+    "geocode_status": "matched"
+  },
+  "Hartford, Middlesex, CT": {
+    "latitude": 41.5667644,
+    "longitude": -72.6514546,
+    "matched_place": "Saint John's Square, Middletown, Lower Connecticut River Valley Planning Region, Connecticut, 06457, United States",
+    "matched_type": "trunk",
+    "matched_country": "United States",
+    "matched_region": "Connecticut",
+    "geocode_status": "matched"
+  },
+  "Midland, Boone, Nebraska, United States": {
+    "geocode_status": "not_found"
+  },
+  "Jamestown, James, Virginia, United States": {
+    "latitude": 37.2089184,
+    "longitude": -76.7783003,
+    "matched_place": "Jamestown, James City County, Virginia, 23081, United States",
+    "matched_type": "locality",
+    "matched_country": "United States",
+    "matched_region": "Virginia",
+    "geocode_status": "matched"
+  },
+  "Munslow, Shropshire, England": {
+    "latitude": 52.4830429,
+    "longitude": -2.7054554,
+    "matched_place": "Munslow, Shropshire, England, United Kingdom",
+    "matched_type": "village",
+    "matched_country": "United Kingdom",
+    "matched_region": "England",
+    "geocode_status": "matched"
+  },
+  "Neithrop, Oxfordshire, England": {
+    "latitude": 52.0623627,
+    "longitude": -1.3536887,
+    "matched_place": "Neithrop, Cherwell District, Oxfordshire, England, OX16 0QS, United Kingdom",
+    "matched_type": "suburb",
+    "matched_country": "United Kingdom",
+    "matched_region": "England",
+    "geocode_status": "matched"
+  },
+  "Lyanes, Mills, Iowa, United States": {
+    "geocode_status": "not_found"
+  },
+  "Frederick, Maryland, United States": {
+    "latitude": 39.415779,
+    "longitude": -77.4127562,
+    "matched_place": "Frederick, Frederick County, Maryland, United States",
+    "matched_type": "city",
+    "matched_country": "United States",
+    "matched_region": "Maryland",
+    "geocode_status": "matched"
+  },
+  "Fletching, Sussex, England": {
+    "latitude": 50.9963913,
+    "longitude": 0.0322943,
+    "matched_place": "Fletching, Wealden, East Sussex, England, United Kingdom",
+    "matched_type": "suburb",
+    "matched_country": "United Kingdom",
+    "matched_region": "England",
+    "geocode_status": "matched"
+  },
+  "Prince George, Prince George, Virginia, United States": {
+    "latitude": 37.219263,
+    "longitude": -77.2669045,
+    "matched_place": "Prince George, Prince George County, Virginia, 23875, United States",
+    "matched_type": "census",
+    "matched_country": "United States",
+    "matched_region": "Virginia",
+    "geocode_status": "matched"
+  },
+  "Sugar Grove, Dallas, Iowa, United States": {
+    "latitude": 41.7255026,
+    "longitude": -93.989504,
+    "matched_place": "Sugar Grove Township, Dallas County, Iowa, 50167, United States",
+    "matched_type": "municipality",
+    "matched_country": "United States",
+    "matched_region": "Iowa",
+    "geocode_status": "matched"
+  },
+  "Lancaster, Lancaster, Pennsylvania, United States": {
+    "latitude": 40.0379958,
+    "longitude": -76.3056707,
+    "matched_place": "Lancaster, Lancaster County, Pennsylvania, 17575, United States",
+    "matched_type": "city",
+    "matched_country": "United States",
+    "matched_region": "Pennsylvania",
+    "geocode_status": "matched"
+  },
+  "London, London, England": {
+    "latitude": 51.5156177,
+    "longitude": -0.0919983,
+    "matched_place": "City of London, Greater London, England, United Kingdom",
+    "matched_type": "city",
+    "matched_country": "United Kingdom",
+    "matched_region": "England",
+    "geocode_status": "matched"
+  },
+  "Glenwood, Mills, Iowa, United States": {
+    "latitude": 41.0469437,
+    "longitude": -95.7425055,
+    "matched_place": "Glenwood, Glenwood Township, Mills County, Iowa, United States",
+    "matched_type": "town",
+    "matched_country": "United States",
+    "matched_region": "Iowa",
+    "geocode_status": "matched"
+  },
+  "Surry, Surry, Virginia, United States": {
+    "latitude": 37.1381363,
+    "longitude": -76.834945,
+    "matched_place": "Surry, Surry County, Virginia, United States",
+    "matched_type": "village",
+    "matched_country": "United States",
+    "matched_region": "Virginia",
+    "geocode_status": "matched"
+  },
+  "Eschwege, Werra-Meissner-Kreis, Hessen, Germany": {
+    "latitude": 51.1733518,
+    "longitude": 10.0680632,
+    "matched_place": "Eschwege, Werra-Meißner-Kreis, Hesse, 37269, Germany",
+    "matched_type": "municipality",
+    "matched_country": "Germany",
+    "matched_region": "Hesse",
+    "geocode_status": "matched"
+  },
+  "Marion, Pembrokeshire, Wales": {
+    "geocode_status": "not_found"
+  },
+  "Prospect, New Haven, Connecticut, United States": {
+    "latitude": 41.3260516,
+    "longitude": -72.9219523,
+    "matched_place": "Prospect Hill, Dixwell, New Haven, South Central Connecticut Planning Region, Connecticut, 06504, United States",
+    "matched_type": "neighbourhood",
+    "matched_country": "United States",
+    "matched_region": "Connecticut",
+    "geocode_status": "matched"
+  },
+  "Mainzweiler, Neunkirchen, Saarland, Germany": {
+    "latitude": 49.4157754,
+    "longitude": 7.1184202,
+    "matched_place": "Mainzweiler, Ottweiler, Landkreis Neunkirchen, Saarland, Germany",
+    "matched_type": "village",
+    "matched_country": "Germany",
+    "matched_region": "Saarland",
+    "geocode_status": "matched"
+  },
+  "Oberrhaden, Germany": {
+    "geocode_status": "not_found"
+  },
+  "Bellevue, Sarpy, Nebraska Territory, United States": {
+    "geocode_status": "not_found"
+  },
+  "Woodford, Kentucky, United States": {
+    "latitude": 38.0686424,
+    "longitude": -84.7404532,
+    "matched_place": "Woodford County, Kentucky, United States",
+    "matched_type": "county",
+    "matched_country": "United States",
+    "matched_region": "Kentucky",
+    "geocode_status": "matched"
+  },
+  "Oyster Bay, Queens, New York, United States": {
+    "geocode_status": "not_found"
+  },
+  "Brookfield, Worcester, Massachusetts, United States": {
+    "latitude": 42.216319,
+    "longitude": -72.1028018,
+    "matched_place": "Brookfield, Worcester County, Massachusetts, United States",
+    "matched_type": "town",
+    "matched_country": "United States",
+    "matched_region": "Massachusetts",
+    "geocode_status": "matched"
+  },
+  "Norfolk, Independent Cities, Virginia, United States": {
+    "geocode_status": "not_found"
+  },
+  "Newtown, Queens, New York, United States": {
+    "latitude": 40.7372246,
+    "longitude": -73.8772168,
+    "matched_place": "Grand Avenue–Newtown, 51st Avenue, Elmhurst, Queens, Queens County, New York, 11373, United States",
+    "matched_type": "railway",
+    "matched_country": "United States",
+    "matched_region": "New York",
+    "geocode_status": "matched"
+  },
+  "West Point, King William, Virginia, United States": {
+    "latitude": 37.5315303,
+    "longitude": -76.7963566,
+    "matched_place": "West Point, King William County, Virginia, 23118, United States",
+    "matched_type": "town",
+    "matched_country": "United States",
+    "matched_region": "Virginia",
+    "geocode_status": "matched"
+  },
+  "Ashtabula, Ashtabula, Ohio, United States": {
+    "latitude": 41.8647873,
+    "longitude": -80.7841284,
+    "matched_place": "Ashtabula, Ashtabula Township, Ashtabula County, Ohio, 44004, United States",
+    "matched_type": "city",
+    "matched_country": "United States",
+    "matched_region": "Ohio",
+    "geocode_status": "matched"
+  },
+  "Bedford, Pennsylvania, United States": {
+    "latitude": 40.0271453,
+    "longitude": -78.5237447,
+    "matched_place": "Bedford County, Pennsylvania, United States",
+    "matched_type": "county",
+    "matched_country": "United States",
+    "matched_region": "Pennsylvania",
+    "geocode_status": "matched"
+  },
+  "Adel Town, Dallas, Iowa, United States": {
+    "geocode_status": "not_found"
+  },
+  "Clinton, Buckinghamshire, England": {
+    "latitude": 51.8025136,
+    "longitude": -0.7274903,
+    "matched_place": "Aston Clinton, Buckinghamshire, England, United Kingdom",
+    "matched_type": "village",
+    "matched_country": "United Kingdom",
+    "matched_region": "England",
+    "geocode_status": "matched"
+  },
+  "Oberschelden, Siegen-Wittgenstein, Nordrhein-Westfalen, Germany": {
+    "latitude": 50.8673535,
+    "longitude": 7.9499594,
+    "matched_place": "Oberschelden, Siegen, Kreis Siegen-Wittgenstein, North Rhine-Westphalia, 57080, Germany",
+    "matched_type": "village",
+    "matched_country": "Germany",
+    "matched_region": "North Rhine-Westphalia",
+    "geocode_status": "matched"
+  },
+  "Windsor, Hartford, Connecticut, United States": {
+    "latitude": 41.8525984,
+    "longitude": -72.6437022,
+    "matched_place": "Windsor, Capitol Planning Region, Connecticut, United States",
+    "matched_type": "town",
+    "matched_country": "United States",
+    "matched_region": "Connecticut",
+    "geocode_status": "matched"
+  },
+  "Oberkulm, Aargau, Switzerland": {
+    "latitude": 47.2989191,
+    "longitude": 8.1216116,
+    "matched_place": "Oberkulm, Bezirk Kulm, Aargau, 5727, Switzerland",
+    "matched_type": "village",
+    "matched_country": "Switzerland",
+    "matched_region": "Aargau",
+    "geocode_status": "matched"
+  },
+  "Boone, Dallas, Iowa, United States": {
+    "latitude": 41.5516471,
+    "longitude": -93.8438621,
+    "matched_place": "Boone Township, Dallas County, Iowa, United States",
+    "matched_type": "municipality",
+    "matched_country": "United States",
+    "matched_region": "Iowa",
+    "geocode_status": "matched"
+  },
+  "York, Virginia, United States": {
+    "latitude": 37.2230374,
+    "longitude": -76.5156945,
+    "matched_place": "York County, Virginia, United States",
+    "matched_type": "county",
+    "matched_country": "United States",
+    "matched_region": "Virginia",
+    "geocode_status": "matched"
+  },
+  "Baden, Baden-Baden, Baden-Wuerttemberg, Germany": {
+    "latitude": 48.7610716,
+    "longitude": 8.239959,
+    "matched_place": "Baden-Baden, Baden-Württemberg, Germany",
+    "matched_type": "town",
+    "matched_country": "Germany",
+    "matched_region": "Baden-Württemberg",
+    "geocode_status": "matched"
+  },
+  "Omaha Ward 8, Douglas, Nebraska, United States": {
+    "latitude": 41.2587459,
+    "longitude": -95.9383758,
+    "matched_place": "Omaha, Douglas County, Nebraska, United States",
+    "matched_type": "city",
+    "matched_country": "United States",
+    "matched_region": "Nebraska",
+    "geocode_status": "matched"
+  },
+  "Coshocton County, Ohio, United States": {
+    "latitude": 40.2905684,
+    "longitude": -81.9271441,
+    "matched_place": "Coshocton County, Ohio, United States",
+    "matched_type": "county",
+    "matched_country": "United States",
+    "matched_region": "Ohio",
+    "geocode_status": "matched"
+  },
+  "Papillion, Sarpy County, Nebraska, United States": {
+    "latitude": 41.1544433,
+    "longitude": -96.0422378,
+    "matched_place": "Papillion, Sarpy County, Nebraska, 68046, United States",
+    "matched_type": "city",
+    "matched_country": "United States",
+    "matched_region": "Nebraska",
+    "geocode_status": "matched"
+  },
+  "Omaha Ward 1, Douglas, Nebraska, United States": {
+    "latitude": 41.2587459,
+    "longitude": -95.9383758,
+    "matched_place": "Omaha, Douglas County, Nebraska, United States",
+    "matched_type": "city",
+    "matched_country": "United States",
+    "matched_region": "Nebraska",
+    "geocode_status": "matched"
+  },
+  "Coshocton county, Ohio, United States": {
+    "latitude": 40.2905684,
+    "longitude": -81.9271441,
+    "matched_place": "Coshocton County, Ohio, United States",
+    "matched_type": "county",
+    "matched_country": "United States",
+    "matched_region": "Ohio",
+    "geocode_status": "matched"
+  },
+  "VA, United States": {
+    "latitude": 37.1232245,
+    "longitude": -78.4927721,
+    "matched_place": "Virginia, United States",
+    "matched_type": "state",
+    "matched_country": "United States",
+    "matched_region": "Virginia",
+    "geocode_status": "matched"
+  },
+  "Barren, Kentucky, United States": {
+    "latitude": 36.9584649,
+    "longitude": -85.925817,
+    "matched_place": "Barren County, Kentucky, United States",
+    "matched_type": "county",
+    "matched_country": "United States",
+    "matched_region": "Kentucky",
+    "geocode_status": "matched"
+  },
+  "Banbury St Mary, Oxfordshire, England": {
+    "geocode_status": "not_found"
+  },
+  "Notzingen, Esslingen, Baden-Wuerttemberg, Germany": {
+    "latitude": 48.6704113,
+    "longitude": 9.4576869,
+    "matched_place": "Notzingen, VVG der Stadt Kirchheim unter Teck, Landkreis Esslingen, Baden-Württemberg, 73274, Germany",
+    "matched_type": "village",
+    "matched_country": "Germany",
+    "matched_region": "Baden-Württemberg",
+    "geocode_status": "matched"
+  },
+  "Hollidaysburg, Blair, Pennsylvania, United States": {
+    "latitude": 40.430774,
+    "longitude": -78.3900826,
+    "matched_place": "Hollidaysburg, Blair County, Pennsylvania, 16648, United States",
+    "matched_type": "town",
+    "matched_country": "United States",
+    "matched_region": "Pennsylvania",
+    "geocode_status": "matched"
+  },
+  "Williamsburg, Independent Cities, Virginia, United States": {
+    "geocode_status": "not_found"
+  },
+  "Springfeild Sarpy County, Ne": {
+    "geocode_status": "not_found"
+  },
+  "Spotsylvania, Spotsylvania, Virginia, United States": {
+    "latitude": 38.2202509,
+    "longitude": -77.4406119,
+    "matched_place": "Spotsylvania, 9442, Crossroads Parkway, Fredericksburg, Spotsylvania County, Virginia, 22408, United States",
+    "matched_type": "railway",
+    "matched_country": "United States",
+    "matched_region": "Virginia",
+    "geocode_status": "matched"
+  },
+  "Bedford, Bedford, Pennsylvania, United States": {
+    "latitude": 40.0186921,
+    "longitude": -78.5039069,
+    "matched_place": "Bedford, Bedford County, Pennsylvania, United States",
+    "matched_type": "town",
+    "matched_country": "United States",
+    "matched_region": "Pennsylvania",
+    "geocode_status": "matched"
+  },
+  "Rappahannock, Virginia, United States": {
+    "latitude": 38.6926326,
+    "longitude": -78.1495818,
+    "matched_place": "Rappahannock County, Virginia, United States",
+    "matched_type": "county",
+    "matched_country": "United States",
+    "matched_region": "Virginia",
+    "geocode_status": "matched"
+  },
+  "Hants, England": {
+    "latitude": 50.9125822,
+    "longitude": -1.3975608,
+    "matched_place": "Royal South Hants Hospital, Brintons Terrace, Bellevue, Nichols Town, Southampton, England, SO14 0YG, United Kingdom",
+    "matched_type": "amenity",
+    "matched_country": "United Kingdom",
+    "matched_region": "England",
+    "geocode_status": "matched"
+  },
+  "Minburn, Dallas, Iowa, United States": {
+    "latitude": 41.7554458,
+    "longitude": -94.0294955,
+    "matched_place": "Minburn, Sugar Grove Township, Dallas County, Iowa, 50167, United States",
+    "matched_type": "village",
+    "matched_country": "United States",
+    "matched_region": "Iowa",
+    "geocode_status": "matched"
+  },
+  "Norwich, Norfolk, England": {
+    "latitude": 52.6285576,
+    "longitude": 1.2923954,
+    "matched_place": "Norwich, Norfolk, England, United Kingdom",
+    "matched_type": "city",
+    "matched_country": "United Kingdom",
+    "matched_region": "England",
+    "geocode_status": "matched"
+  },
+  "Guilford, New Haven, Connecticut, United States": {
+    "latitude": 41.2818335,
+    "longitude": -72.8759748,
+    "matched_place": "Guilford Court, East Haven, South Central Connecticut Planning Region, Connecticut, 06512, United States",
+    "matched_type": "residential",
+    "matched_country": "United States",
+    "matched_region": "Connecticut",
+    "geocode_status": "matched"
+  },
+  "Birmingham, Chester, Pennsylvania, United States": {
+    "latitude": 39.9051099,
+    "longitude": -75.5943746,
+    "matched_place": "Birmingham, Birmingham Township, Chester County, Pennsylvania, 19366, United States",
+    "matched_type": "hamlet",
+    "matched_country": "United States",
+    "matched_region": "Pennsylvania",
+    "geocode_status": "matched"
+  },
+  "Halifax, Halifax, Virginia, United States": {
+    "latitude": 36.7661444,
+    "longitude": -78.9287299,
+    "matched_place": "Halifax, Halifax County, Virginia, United States",
+    "matched_type": "village",
+    "matched_country": "United States",
+    "matched_region": "Virginia",
+    "geocode_status": "matched"
+  },
+  "Bewdley, Worcestershire, England": {
+    "latitude": 52.3754763,
+    "longitude": -2.3162408,
+    "matched_place": "Bewdley, Wyre Forest, Worcestershire, England, United Kingdom",
+    "matched_type": "town",
+    "matched_country": "United Kingdom",
+    "matched_region": "England",
+    "geocode_status": "matched"
+  },
+  "St Barnalas, Queen Anne's, Maryland, United States": {
+    "geocode_status": "not_found"
+  },
+  "Quincy, Franklin, Pennsylvania, United States": {
+    "latitude": 39.8034264,
+    "longitude": -77.5744351,
+    "matched_place": "Quincy, Quincy Township, Franklin County, Pennsylvania, 17247, United States",
+    "matched_type": "village",
+    "matched_country": "United States",
+    "matched_region": "Pennsylvania",
+    "geocode_status": "matched"
+  },
+  "Weymouth, Dorset, England": {
+    "latitude": 50.6096257,
+    "longitude": -2.4543424,
+    "matched_place": "Weymouth, Dorset, England, United Kingdom",
+    "matched_type": "town",
+    "matched_country": "United Kingdom",
+    "matched_region": "England",
+    "geocode_status": "matched"
+  },
+  "St Barnabas, Prince George's, Maryland, United States": {
+    "latitude": 38.8751128,
+    "longitude": -76.7583023,
+    "matched_place": "Saint Barnabas Church, Oak Grove Road, Leeland, Prince George's County, Maryland, 20774, United States",
+    "matched_type": "amenity",
+    "matched_country": "United States",
+    "matched_region": "Maryland",
+    "geocode_status": "matched"
+  },
+  "Queen Anne, Prince George's, Maryland, United States": {
+    "latitude": 38.9034255,
+    "longitude": -76.6935506,
+    "matched_place": "Queen Anne, Bowie, Prince George's County, Maryland, United States",
+    "matched_type": "statistical",
+    "matched_country": "United States",
+    "matched_region": "Maryland",
+    "geocode_status": "matched"
+  },
+  "Iyndon, Oxfordshire, England": {
+    "geocode_status": "not_found"
+  },
+  "Wherwell, Northamptonshire, England": {
+    "geocode_status": "not_found"
+  },
+  "Isle, Virginia, United States": {
+    "latitude": 36.8953677,
+    "longitude": -76.7248143,
+    "matched_place": "Isle of Wight County, Virginia, United States",
+    "matched_type": "county",
+    "matched_country": "United States",
+    "matched_region": "Virginia",
+    "geocode_status": "matched"
+  },
+  "Currituck, Currituck, North Carolina, United States": {
+    "latitude": 36.4498773,
+    "longitude": -76.0154824,
+    "matched_place": "Currituck, Currituck County, North Carolina, 27956, United States",
+    "matched_type": "village",
+    "matched_country": "United States",
+    "matched_region": "North Carolina",
+    "geocode_status": "matched"
+  },
+  "Ohio, Virginia, United States": {
+    "latitude": 40.0984771,
+    "longitude": -80.6109467,
+    "matched_place": "Ohio County, West Virginia, United States",
+    "matched_type": "county",
+    "matched_country": "United States",
+    "matched_region": "West Virginia",
+    "geocode_status": "matched"
+  },
+  "All Hollows Parish, Anne Arundel, Maryland, United States": {
+    "geocode_status": "not_found"
+  },
+  "All Hallows, Anne Arundel, Maryland, United States": {
+    "latitude": 38.9203947,
+    "longitude": -76.633109,
+    "matched_place": "All Hallows Chapel Cemetery, Central Avenue, Davidsonville, Anne Arundel County, Maryland, 21035, United States",
+    "matched_type": "amenity",
+    "matched_country": "United States",
+    "matched_region": "Maryland",
+    "geocode_status": "matched"
+  },
+  "Oxfordshire, England": {
+    "latitude": 51.833333,
+    "longitude": -1.25,
+    "matched_place": "Oxfordshire, England, United Kingdom",
+    "matched_type": "county",
+    "matched_country": "United Kingdom",
+    "matched_region": "England",
+    "geocode_status": "matched"
+  },
+  "Lincoln, North Carolina, United States": {
+    "latitude": 35.4866424,
+    "longitude": -81.2062724,
+    "matched_place": "Lincoln County, North Carolina, United States",
+    "matched_type": "county",
+    "matched_country": "United States",
+    "matched_region": "North Carolina",
+    "geocode_status": "matched"
+  },
+  "Yardley Bury, Hertfordshire, England": {
+    "geocode_status": "not_found"
+  },
+  "Round Hill, Loudoun, Virginia, United States": {
+    "latitude": 39.132723,
+    "longitude": -77.7686273,
+    "matched_place": "Round Hill, Loudoun County, Virginia, United States",
+    "matched_type": "village",
+    "matched_country": "United States",
+    "matched_region": "Virginia",
+    "geocode_status": "matched"
+  },
+  "Accomack, Virginia, United States": {
+    "latitude": 37.7422207,
+    "longitude": -75.6743538,
+    "matched_place": "Accomack County, Virginia, United States",
+    "matched_type": "county",
+    "matched_country": "United States",
+    "matched_region": "Virginia",
+    "geocode_status": "matched"
+  },
+  "Marion, Chester, Pennsylvania, United States": {
+    "latitude": 40.0390733,
+    "longitude": -75.5129116,
+    "matched_place": "John and Marion Herzak Memorial Park, Malvern, Chester County, Pennsylvania, United States",
+    "matched_type": "park",
+    "matched_country": "United States",
+    "matched_region": "Pennsylvania",
+    "geocode_status": "matched"
+  },
+  "Lower, Norfolk, Virginia, United States": {
+    "latitude": 36.8891632,
+    "longitude": -76.2598771,
+    "matched_place": "Norfolk Collegiate Lower School Campus Sports Field, 5429, Norfolk, Virginia, 23509, United States",
+    "matched_type": "recreation_ground",
+    "matched_country": "United States",
+    "matched_region": "Virginia",
+    "geocode_status": "matched"
+  },
+  "Abingdon, Washington, Virginia, United States": {
+    "latitude": 36.7104018,
+    "longitude": -81.975249,
+    "matched_place": "Abingdon, Washington County, Virginia, United States",
+    "matched_type": "town",
+    "matched_country": "United States",
+    "matched_region": "Virginia",
+    "geocode_status": "matched"
+  },
+  "Rutland, Worcester, Massachusetts, United States": {
+    "latitude": 42.3767722,
+    "longitude": -71.9543851,
+    "matched_place": "Rutland, Worcester County, Massachusetts, 01543, United States",
+    "matched_type": "town",
+    "matched_country": "United States",
+    "matched_region": "Massachusetts",
+    "geocode_status": "matched"
+  },
+  "Omaha City, Douglas, Nebraska, United States": {
+    "latitude": 41.220622,
+    "longitude": -96.0642997,
+    "matched_place": "City of Omaha Road Maintenance, Millard, Omaha, Douglas County, Nebraska, United States",
+    "matched_type": "industrial",
+    "matched_country": "United States",
+    "matched_region": "Nebraska",
+    "geocode_status": "matched"
+  },
+  "Omaha, Douglas County, Nebraska, United States": {
+    "latitude": 41.2587459,
+    "longitude": -95.9383758,
+    "matched_place": "Omaha, Douglas County, Nebraska, United States",
+    "matched_type": "city",
+    "matched_country": "United States",
+    "matched_region": "Nebraska",
+    "geocode_status": "matched"
+  },
+  "Oyster Bay, Nassau, New York, United States": {
+    "latitude": 40.7696568,
+    "longitude": -73.4998608,
+    "matched_place": "Town of Oyster Bay, Nassau County, New York, United States",
+    "matched_type": "municipality",
+    "matched_country": "United States",
+    "matched_region": "New York",
+    "geocode_status": "matched"
+  },
+  "Worcester, Worcestershire, England": {
+    "latitude": 52.1965281,
+    "longitude": -2.2095608,
+    "matched_place": "Worcester, Worcestershire, England, United Kingdom",
+    "matched_type": "city",
+    "matched_country": "United Kingdom",
+    "matched_region": "England",
+    "geocode_status": "matched"
+  },
+  "Baden-Wuerttemberg, Germany": {
+    "latitude": 48.53775,
+    "longitude": 9.041169,
+    "matched_place": "Baden-Württemberg, Germany",
+    "matched_type": "state",
+    "matched_country": "Germany",
+    "matched_region": "Baden-Württemberg",
+    "geocode_status": "matched"
+  },
+  "Sioux City, Woodbury, Iowa, United States": {
+    "latitude": 42.4966815,
+    "longitude": -96.4058782,
+    "matched_place": "Sioux City, Woodbury County, Iowa, United States",
+    "matched_type": "city",
+    "matched_country": "United States",
+    "matched_region": "Iowa",
+    "geocode_status": "matched"
+  },
+  "Badby, Northamptonshire, England": {
+    "latitude": 52.2261761,
+    "longitude": -1.1814946,
+    "matched_place": "Badby, Northamptonshire, England, NN11 3AN, United Kingdom",
+    "matched_type": "village",
+    "matched_country": "United Kingdom",
+    "matched_region": "England",
+    "geocode_status": "matched"
+  },
+  "Jamestowne, Virginia, United States": {
+    "latitude": 37.2112196,
+    "longitude": -76.777067,
+    "matched_place": "Historic Jamestowne - Visitor Center, 1368, Colonial National Historic Parkway, James City County, Virginia, 23081, United States",
+    "matched_type": "tourism",
+    "matched_country": "United States",
+    "matched_region": "Virginia",
+    "geocode_status": "matched"
+  },
+  "Ashtabula, Ohio, United States": {
+    "latitude": 41.8647873,
+    "longitude": -80.7841284,
+    "matched_place": "Ashtabula, Ashtabula Township, Ashtabula County, Ohio, 44004, United States",
+    "matched_type": "city",
+    "matched_country": "United States",
+    "matched_region": "Ohio",
+    "geocode_status": "matched"
+  },
+  "Shelby, Kentucky, United States": {
+    "latitude": 38.2215625,
+    "longitude": -85.2111267,
+    "matched_place": "Shelby County, Kentucky, United States",
+    "matched_type": "county",
+    "matched_country": "United States",
+    "matched_region": "Kentucky",
+    "geocode_status": "matched"
+  },
+  "Kent, Maryland, United States": {
+    "latitude": 39.2587546,
+    "longitude": -76.1038454,
+    "matched_place": "Kent County, Maryland, United States",
+    "matched_type": "county",
+    "matched_country": "United States",
+    "matched_region": "Maryland",
+    "geocode_status": "matched"
+  },
+  "Woodbury Twp, Huntingdon, Pennsylvania, United States": {
+    "geocode_status": "not_found"
+  },
+  "Amesbury, Essex, Massachusetts, United States": {
+    "latitude": 42.8579536,
+    "longitude": -70.9300921,
+    "matched_place": "Amesbury, Essex County, Massachusetts, 01913, United States",
+    "matched_type": "town",
+    "matched_country": "United States",
+    "matched_region": "Massachusetts",
+    "geocode_status": "matched"
+  },
+  "Woodbury, Blair, Pennsylvania, United States": {
+    "latitude": 40.4495,
+    "longitude": -78.2096187,
+    "matched_place": "Woodbury Township, Blair County, Pennsylvania, United States",
+    "matched_type": "city",
+    "matched_country": "United States",
+    "matched_region": "Pennsylvania",
+    "geocode_status": "matched"
+  },
+  "Landwit Major, Glamorgan, Wales": {
+    "geocode_status": "not_found"
+  },
+  "Lawrence County, Indiana, United States": {
+    "latitude": 38.8400395,
+    "longitude": -86.4880717,
+    "matched_place": "Lawrence County, Indiana, United States",
+    "matched_type": "county",
+    "matched_country": "United States",
+    "matched_region": "Indiana",
+    "geocode_status": "matched"
+  },
+  "Amelia, Lunenburg, Virginia, United States": {
+    "geocode_status": "not_found"
+  },
+  "St Martins, Norfolk, England": {
+    "latitude": 52.5337907,
+    "longitude": 1.166216,
+    "matched_place": "St Martins, The Street, Fundenhall, Ashwellthorpe and Fundenhall, South Norfolk, Norfolk, England, NR16 1EY, United Kingdom",
+    "matched_type": "building",
+    "matched_country": "United Kingdom",
+    "matched_region": "England",
+    "geocode_status": "matched"
+  },
+  "Papillion, Sarpy, Nebraska, United States": {
+    "latitude": 41.1544433,
+    "longitude": -96.0422378,
+    "matched_place": "Papillion, Sarpy County, Nebraska, 68046, United States",
+    "matched_type": "city",
+    "matched_country": "United States",
+    "matched_region": "Nebraska",
+    "geocode_status": "matched"
+  },
+  "County, Wiltshire, England": {
+    "latitude": 51.3153654,
+    "longitude": -2.2082879,
+    "matched_place": "County Way, Trowbridge, Wiltshire, England, BA14 7AA, United Kingdom",
+    "matched_type": "trunk",
+    "matched_country": "United Kingdom",
+    "matched_region": "England",
+    "geocode_status": "matched"
+  },
+  "Philadelphia, Delaware, Pennsylvania, United States": {
+    "latitude": 39.875018,
+    "longitude": -75.2352128,
+    "matched_place": "Philadelphia International Airport, 8000, Essington Avenue, Philadelphia, Delaware County, Pennsylvania, 19153, United States",
+    "matched_type": "aeroway",
+    "matched_country": "United States",
+    "matched_region": "Pennsylvania",
+    "geocode_status": "matched"
+  },
+  "Niederlinxweiler, Rheinland-Pfalz, Germany": {
+    "geocode_status": "not_found"
+  },
+  "Muessen, Hassensieger, Nordrhein-Westfalen, Germany": {
+    "geocode_status": "not_found"
+  },
+  "Chesham, Buckinghamshire, England": {
+    "latitude": 51.705012,
+    "longitude": -0.6110784,
+    "matched_place": "Chesham, Station Yard, Old Town, Chesham, Chesham and Villages Community Board, Lye Green, Buckinghamshire, England, HP5 1DB, United Kingdom",
+    "matched_type": "railway",
+    "matched_country": "United Kingdom",
+    "matched_region": "England",
+    "geocode_status": "matched"
+  },
+  "Cheshire, England": {
+    "latitude": 53.2141028,
+    "longitude": -2.4717701,
+    "matched_place": "Cheshire, England, United Kingdom",
+    "matched_type": "ceremonial",
+    "matched_country": "United Kingdom",
+    "matched_region": "England",
+    "geocode_status": "matched"
+  },
+  "Providence, Providence, Rhode Island, United States": {
+    "latitude": 41.8239891,
+    "longitude": -71.4128343,
+    "matched_place": "Providence, Providence County, Rhode Island, United States",
+    "matched_type": "city",
+    "matched_country": "United States",
+    "matched_region": "Rhode Island",
+    "geocode_status": "matched"
+  },
+  "Washfield, Devon, England": {
+    "latitude": 50.927639,
+    "longitude": -3.5146784,
+    "matched_place": "Washfield, Lower Washfield, Mid Devon, Devon, Devon and Torbay, England, United Kingdom",
+    "matched_type": "village",
+    "matched_country": "United Kingdom",
+    "matched_region": "England",
+    "geocode_status": "matched"
+  },
+  "Chester, Cheshire, England": {
+    "latitude": 53.1908873,
+    "longitude": -2.8908955,
+    "matched_place": "Chester, Cheshire West and Chester, England, CH1 2ET, United Kingdom",
+    "matched_type": "city",
+    "matched_country": "United Kingdom",
+    "matched_region": "England",
+    "geocode_status": "matched"
+  },
+  "Ware, Hertfordshire, England": {
+    "latitude": 51.8109057,
+    "longitude": -0.0311721,
+    "matched_place": "Ware, Great Amwell, East Hertfordshire, Hertfordshire, England, United Kingdom",
+    "matched_type": "town",
+    "matched_country": "United Kingdom",
+    "matched_region": "England",
+    "geocode_status": "matched"
+  },
+  "Elizabeth City, Virginia, United States": {
+    "latitude": 36.8605022,
+    "longitude": -76.3069824,
+    "matched_place": "Elizabeth River Trail - Atlantic City Spur, Norfolk, Virginia, 23507, United States",
+    "matched_type": "road",
+    "matched_country": "United States",
+    "matched_region": "Virginia",
+    "geocode_status": "matched"
+  },
+  "Eaton, Wiltshire, England": {
+    "latitude": 51.6544939,
+    "longitude": -1.8015225,
+    "matched_place": "Water Eaton, Latton, Marston Meysey, Wiltshire, England, SN6 6JU, United Kingdom",
+    "matched_type": "hamlet",
+    "matched_country": "United Kingdom",
+    "matched_region": "England",
+    "geocode_status": "matched"
+  },
+  "Christian County, Kentucky, United States": {
+    "latitude": 36.8778665,
+    "longitude": -87.5014545,
+    "matched_place": "Christian County, Kentucky, United States",
+    "matched_type": "county",
+    "matched_country": "United States",
+    "matched_region": "Kentucky",
+    "geocode_status": "matched"
+  },
+  "Taylor Twp., Bedford Co., Pennsylvania, United States": {
+    "latitude": 40.104854,
+    "longitude": -78.6409734,
+    "matched_place": "Taylor Road, Napier Township, Bedford County, Pennsylvania, 15554, United States",
+    "matched_type": "residential",
+    "matched_country": "United States",
+    "matched_region": "Pennsylvania",
+    "geocode_status": "matched"
+  },
+  "Dörrenbach, Oberbergischer Kreis, Nordrhein-Westfalen, Germany": {
+    "latitude": 51.0705414,
+    "longitude": 7.4164858,
+    "matched_place": "Dörrenbach, Klüppelberg, Bühlstahl, Fähnrichsstüttem, Wipperfürth, Oberbergischer Kreis, North Rhine-Westphalia, 51688, Germany",
+    "matched_type": "isolated_dwelling",
+    "matched_country": "Germany",
+    "matched_region": "North Rhine-Westphalia",
+    "geocode_status": "matched"
+  },
+  "Polk, Missouri, United States": {
+    "latitude": 37.6200803,
+    "longitude": -93.4087994,
+    "matched_place": "Polk County, Missouri, United States",
+    "matched_type": "county",
+    "matched_country": "United States",
+    "matched_region": "Missouri",
+    "geocode_status": "matched"
+  },
+  "Canterbury, Kent, England": {
+    "latitude": 51.2800275,
+    "longitude": 1.0802533,
+    "matched_place": "Canterbury, Kent, England, CT1 2JA, United Kingdom",
+    "matched_type": "city",
+    "matched_country": "United Kingdom",
+    "matched_region": "England",
+    "geocode_status": "matched"
+  },
+  "Pinhook, Lawrence County, Indiana, United States": {
+    "latitude": 38.8153301,
+    "longitude": -86.356377,
+    "matched_place": "Pinhook, Lawrence County, Indiana, United States",
+    "matched_type": "hamlet",
+    "matched_country": "United States",
+    "matched_region": "Indiana",
+    "geocode_status": "matched"
+  },
+  "Douglas County, Nebraska, United States": {
+    "latitude": 41.2954112,
+    "longitude": -96.1415672,
+    "matched_place": "Douglas County, Nebraska, United States",
+    "matched_type": "county",
+    "matched_country": "United States",
+    "matched_region": "Nebraska",
+    "geocode_status": "matched"
+  },
+  "District 61, Tyler, Virginia, United States": {
+    "latitude": 39.5650753,
+    "longitude": -80.996496,
+    "matched_place": "Sistersville Historic District, Sistersville, Tyler County, West Virginia, 26175, United States",
+    "matched_type": "neighbourhood",
+    "matched_country": "United States",
+    "matched_region": "West Virginia",
+    "geocode_status": "matched"
+  },
+  "District 22, Fremont, Iowa, United States": {
+    "geocode_status": "not_found"
+  },
+  "District 17, Cedar, Missouri, United States": {
+    "geocode_status": "not_found"
+  },
+  "New Kent, New Kent, Virginia, United States": {
+    "latitude": 37.511702,
+    "longitude": -76.9864946,
+    "matched_place": "New Kent, New Kent County, Virginia, United States",
+    "matched_type": "census",
+    "matched_country": "United States",
+    "matched_region": "Virginia",
+    "geocode_status": "matched"
+  },
+  "Plymouth, Plymouth, Massachusetts, United States": {
+    "latitude": 41.9583799,
+    "longitude": -70.6673851,
+    "matched_place": "Plymouth, Plymouth County, Massachusetts, United States",
+    "matched_type": "city",
+    "matched_country": "United States",
+    "matched_region": "Massachusetts",
+    "geocode_status": "matched"
+  },
+  "Virginia Colony, VA": {
+    "latitude": 37.4139388,
+    "longitude": -79.1045635,
+    "matched_place": "Old Town Connector, Colony, Madison Heights, Amherst County, Virginia, 24505, United States",
+    "matched_type": "trunk",
+    "matched_country": "United States",
+    "matched_region": "Virginia",
+    "geocode_status": "matched"
+  },
+  "Dallas, IA": {
+    "latitude": 41.6744179,
+    "longitude": -94.0394437,
+    "matched_place": "Dallas County, Iowa, United States",
+    "matched_type": "county",
+    "matched_country": "United States",
+    "matched_region": "Iowa",
+    "geocode_status": "matched"
+  },
+  "Corsham, Wiltshire, England": {
+    "latitude": 51.4268594,
+    "longitude": -2.1846229,
+    "matched_place": "Corsham, Wiltshire, England, United Kingdom",
+    "matched_type": "suburb",
+    "matched_country": "United Kingdom",
+    "matched_region": "England",
+    "geocode_status": "matched"
+  },
+  "USA, VA, West Virginia, United States": {
+    "latitude": 38.4320077,
+    "longitude": -79.444606,
+    "matched_place": "Doe Hill, Virginia 24443, 7583, Doe Hill Road, Doe Hill, Highland County, Virginia, 24443, United States",
+    "matched_type": "amenity",
+    "matched_country": "United States",
+    "matched_region": "Virginia",
+    "geocode_status": "matched"
+  },
+  "Council Bluffs Ward 5, Pottawattamie, Iowa, United States": {
+    "latitude": 41.258841,
+    "longitude": -95.8519484,
+    "matched_place": "Council Bluffs, Kane Township, Pottawattamie County, Iowa, United States",
+    "matched_type": "city",
+    "matched_country": "United States",
+    "matched_region": "Iowa",
+    "geocode_status": "matched"
+  },
+  "Dallas Center, Dallas County, Iowa, United States": {
+    "latitude": 41.6844045,
+    "longitude": -93.9622388,
+    "matched_place": "Dallas Center, Dallas County, Iowa, 50063, United States",
+    "matched_type": "village",
+    "matched_country": "United States",
+    "matched_region": "Iowa",
+    "geocode_status": "matched"
+  },
+  "Niederlinxweiler, Sankt Wendel, Saarland, Germany": {
+    "latitude": 49.4307645,
+    "longitude": 7.1619049,
+    "matched_place": "Niederlinxweiler, Sankt Wendel, Landkreis St. Wendel, Saarland, Germany",
+    "matched_type": "city_district",
+    "matched_country": "Germany",
+    "matched_region": "Saarland",
+    "geocode_status": "matched"
+  },
+  "Niederaden, Unna, Nordrhein-Westfalen, Germany": {
+    "latitude": 51.5928017,
+    "longitude": 7.5661392,
+    "matched_place": "Niederaden, Lünen, Kreis Unna, North Rhine-Westphalia, Germany",
+    "matched_type": "suburb",
+    "matched_country": "Germany",
+    "matched_region": "North Rhine-Westphalia",
+    "geocode_status": "matched"
+  },
+  "Moreland, Montgomery, Pennsylvania, United States": {
+    "latitude": 40.1602544,
+    "longitude": -75.1045218,
+    "matched_place": "Upper Moreland Township, Montgomery County, Pennsylvania, 19090, United States",
+    "matched_type": "city",
+    "matched_country": "United States",
+    "matched_region": "Pennsylvania",
+    "geocode_status": "matched"
+  },
+  "Bristol, Somerset, England": {
+    "latitude": 51.1872576,
+    "longitude": -3.0870714,
+    "matched_place": "Stockland Bristol, Combwich, Somerset, England, United Kingdom",
+    "matched_type": "hamlet",
+    "matched_country": "United Kingdom",
+    "matched_region": "England",
+    "geocode_status": "matched"
+  },
+  "Priors Hardwick, Warwickshire, England": {
+    "latitude": 52.2010854,
+    "longitude": -1.3113177,
+    "matched_place": "Priors Hardwick CP, Stratford-on-Avon, Warwickshire, England, United Kingdom",
+    "matched_type": "village",
+    "matched_country": "United Kingdom",
+    "matched_region": "England",
+    "geocode_status": "matched"
+  },
+  "Montgomery, Virginia, United States": {
+    "latitude": 37.1577332,
+    "longitude": -80.3196022,
+    "matched_place": "Montgomery, Den Hill, Montgomery County, Virginia, United States",
+    "matched_type": "locality",
+    "matched_country": "United States",
+    "matched_region": "Virginia",
+    "geocode_status": "matched"
+  },
+  "Montgomery, Montgomery, Pennsylvania, United States": {
+    "latitude": 40.2408812,
+    "longitude": -75.2256493,
+    "matched_place": "Montgomery Township, Montgomery County, Pennsylvania, United States",
+    "matched_type": "city",
+    "matched_country": "United States",
+    "matched_region": "Pennsylvania",
+    "geocode_status": "matched"
+  },
+  "Bratton, Wiltshire, England": {
+    "latitude": 51.2708164,
+    "longitude": -2.1241052,
+    "matched_place": "Bratton, Wiltshire, England, United Kingdom",
+    "matched_type": "village",
+    "matched_country": "United Kingdom",
+    "matched_region": "England",
+    "geocode_status": "matched"
+  },
+  "Brurton Parish, York, Virginia, United States": {
+    "geocode_status": "not_found"
+  },
+  "Westchester, New York, United States": {
+    "latitude": 41.1763139,
+    "longitude": -73.7907554,
+    "matched_place": "Westchester County, New York, United States",
+    "matched_type": "county",
+    "matched_country": "United States",
+    "matched_region": "New York",
+    "geocode_status": "matched"
+  },
+  "Goshen, Chester, Pennsylvania, United States": {
+    "latitude": 39.9735711,
+    "longitude": -75.5812707,
+    "matched_place": "West Goshen Township, Chester County, Pennsylvania, United States",
+    "matched_type": "city",
+    "matched_country": "United States",
+    "matched_region": "Pennsylvania",
+    "geocode_status": "matched"
+  },
+  "Westerly, Washington, Rhode Island, United States": {
+    "latitude": 41.3775996,
+    "longitude": -71.8272911,
+    "matched_place": "Westerly, South County, Rhode Island, United States",
+    "matched_type": "town",
+    "matched_country": "United States",
+    "matched_region": "Rhode Island",
+    "geocode_status": "matched"
+  },
+  "Boone, Boone, Nebraska, United States": {
+    "latitude": 41.6264005,
+    "longitude": -97.9175582,
+    "matched_place": "Boone, Boone County, Nebraska, 68620, United States",
+    "matched_type": "hamlet",
+    "matched_country": "United States",
+    "matched_region": "Nebraska",
+    "geocode_status": "matched"
+  },
+  "Westmoreland, Virginia, United States": {
+    "latitude": 38.1153203,
+    "longitude": -76.7567355,
+    "matched_place": "Westmoreland County, Virginia, United States",
+    "matched_type": "county",
+    "matched_country": "United States",
+    "matched_region": "Virginia",
+    "geocode_status": "matched"
+  },
+  "Prince William, Virginia, United States": {
+    "latitude": 38.7389846,
+    "longitude": -77.5536743,
+    "matched_place": "Prince William County, Virginia, United States",
+    "matched_type": "county",
+    "matched_country": "United States",
+    "matched_region": "Virginia",
+    "geocode_status": "matched"
+  },
+  "Germantown, Virginia, United States": {
+    "latitude": 38.6137328,
+    "longitude": -77.7416588,
+    "matched_place": "Germantown, Bealeton, Fauquier County, Virginia, 22728, United States",
+    "matched_type": "locality",
+    "matched_country": "United States",
+    "matched_region": "Virginia",
+    "geocode_status": "matched"
+  },
+  "Des Moines, Polk, Iowa, United States": {
+    "latitude": 41.5868654,
+    "longitude": -93.6249494,
+    "matched_place": "Des Moines, Polk County, Iowa, United States",
+    "matched_type": "city",
+    "matched_country": "United States",
+    "matched_region": "Iowa",
+    "geocode_status": "matched"
+  },
+  "Waterbury, New Haven, Connecticut, United States": {
+    "latitude": 41.3721849,
+    "longitude": -72.858108,
+    "matched_place": "Waterbury Road, North Haven, South Central Connecticut Planning Region, Connecticut, 06473, United States",
+    "matched_type": "residential",
+    "matched_country": "United States",
+    "matched_region": "Connecticut",
+    "geocode_status": "matched"
+  },
+  "Suffolk, Livingston, New York, United States": {
+    "latitude": 42.7913483,
+    "longitude": -77.8240969,
+    "matched_place": "Suffolk Hall, 70, Red Jacket Drive, Village of Geneseo, Town of Geneseo, Livingston County, New York, 14454, United States",
+    "matched_type": "building",
+    "matched_country": "United States",
+    "matched_region": "New York",
+    "geocode_status": "matched"
+  },
+  "Franklin, New London, Connecticut, United States": {
+    "latitude": 41.6090547,
+    "longitude": -72.14619,
+    "matched_place": "Franklin, Southeastern Connecticut Planning Region, Connecticut, 06254, United States",
+    "matched_type": "village",
+    "matched_country": "United States",
+    "matched_region": "Connecticut",
+    "geocode_status": "matched"
+  },
+  "Cameron Parish, Loudon, Virginia, United States": {
+    "geocode_status": "not_found"
+  },
+  "Calston, Wiltshire, England": {
+    "geocode_status": "not_found"
+  },
+  "Cambridge, Middlesex, Massachusetts, United States": {
+    "latitude": 42.3656347,
+    "longitude": -71.1040018,
+    "matched_place": "Cambridge, Middlesex County, Massachusetts, United States",
+    "matched_type": "city",
+    "matched_country": "United States",
+    "matched_region": "Massachusetts",
+    "geocode_status": "matched"
+  },
+  "Probably near Bury St Edmonds, Suffolk, England": {
+    "geocode_status": "not_found"
+  },
+  "Person, North Carolina, United States": {
+    "latitude": 36.3967816,
+    "longitude": -78.9882995,
+    "matched_place": "Person County, North Carolina, United States",
+    "matched_type": "county",
+    "matched_country": "United States",
+    "matched_region": "North Carolina",
+    "geocode_status": "matched"
+  },
+  "Piscataway, Prince George's, Maryland, United States": {
+    "latitude": 38.7006716,
+    "longitude": -76.9721965,
+    "matched_place": "Piscataway, Fort Washington, Prince George's County, Maryland, 20607, United States",
+    "matched_type": "hamlet",
+    "matched_country": "United States",
+    "matched_region": "Maryland",
+    "geocode_status": "matched"
+  },
+  "Plymouth, Devon, England": {
+    "latitude": 50.4863619,
+    "longitude": -4.0908751,
+    "matched_place": "Plymouth Leat, Axtown, Buckland Monachorum, Yelverton, West Devon, Devon, Devon and Torbay, England, PL20 6HY, United Kingdom",
+    "matched_type": "stream",
+    "matched_country": "United Kingdom",
+    "matched_region": "England",
+    "geocode_status": "matched"
+  },
+  "Roxbury, Massachusetts, United States": {
+    "latitude": 42.3289067,
+    "longitude": -71.0850853,
+    "matched_place": "Roxbury, Boston, Suffolk County, Massachusetts, 02119, United States",
+    "matched_type": "suburb",
+    "matched_country": "United States",
+    "matched_region": "Massachusetts",
+    "geocode_status": "matched"
+  },
+  "Pleasants, West Virginia, United States": {
+    "latitude": 39.370369,
+    "longitude": -81.1545062,
+    "matched_place": "Pleasants County, West Virginia, United States",
+    "matched_type": "county",
+    "matched_country": "United States",
+    "matched_region": "West Virginia",
+    "geocode_status": "matched"
+  },
+  "Pitminster, Somerset, England": {
+    "latitude": 50.9676212,
+    "longitude": -3.1116128,
+    "matched_place": "Pitminster, Somerset, England, United Kingdom",
+    "matched_type": "village",
+    "matched_country": "United Kingdom",
+    "matched_region": "England",
+    "geocode_status": "matched"
+  },
+  "Plymouth, Massachusetts, United States": {
+    "latitude": 41.9426657,
+    "longitude": -70.7618592,
+    "matched_place": "Plymouth County, Massachusetts, United States",
+    "matched_type": "county",
+    "matched_country": "United States",
+    "matched_region": "Massachusetts",
+    "geocode_status": "matched"
+  },
+  "Ribbesford, Worcestershire, England": {
+    "latitude": 52.364074,
+    "longitude": -2.3142509,
+    "matched_place": "Ribbesford, Wyre Forest, Worcestershire, England, United Kingdom",
+    "matched_type": "hamlet",
+    "matched_country": "United Kingdom",
+    "matched_region": "England",
+    "geocode_status": "matched"
+  },
+  "Ritchie, West Virginia, United States": {
+    "latitude": 39.1666305,
+    "longitude": -81.0474662,
+    "matched_place": "Ritchie County, West Virginia, United States",
+    "matched_type": "county",
+    "matched_country": "United States",
+    "matched_region": "West Virginia",
+    "geocode_status": "matched"
+  },
+  "Reydon, Suffolk, England": {
+    "latitude": 52.3383192,
+    "longitude": 1.6687647,
+    "matched_place": "Reydon, East Suffolk, Suffolk, England, United Kingdom",
+    "matched_type": "village",
+    "matched_country": "United Kingdom",
+    "matched_region": "England",
+    "geocode_status": "matched"
+  },
+  "Ridgeville, Cuyahoga, Ohio, United States": {
+    "latitude": 41.383796,
+    "longitude": -81.9747809,
+    "matched_place": "Primrose School of North Ridgeville, 32121, Cook Road, Pine Ridge Trailer Park, North Ridgeville, Olmsted Township, Lorain County, Ohio, 44039, United States",
+    "matched_type": "amenity",
+    "matched_country": "United States",
+    "matched_region": "Ohio",
+    "geocode_status": "matched"
+  },
+  "Polk County, Iowa, United States": {
+    "latitude": 41.6765808,
+    "longitude": -93.5921448,
+    "matched_place": "Polk County, Iowa, United States",
+    "matched_type": "county",
+    "matched_country": "United States",
+    "matched_region": "Iowa",
+    "geocode_status": "matched"
+  },
+  "Richfield, Sarpy, Nebraska, United States": {
+    "latitude": 41.1083321,
+    "longitude": -96.0752931,
+    "matched_place": "Richfield, Fairview Precinct, Sarpy County, Nebraska, United States",
+    "matched_type": "hamlet",
+    "matched_country": "United States",
+    "matched_region": "Nebraska",
+    "geocode_status": "matched"
+  },
+  "Pequonnock, Fairfiled, Connecticut, United States": {
+    "geocode_status": "not_found"
+  },
+  "Perry, Delaware, Indiana, United States": {
+    "latitude": 40.2570276,
+    "longitude": -85.3881495,
+    "matched_place": "North Perry Court, Delaware County, Indiana, 47303, United States",
+    "matched_type": "residential",
+    "matched_country": "United States",
+    "matched_region": "Indiana",
+    "geocode_status": "matched"
+  },
+  "Prince George, Amelia, Virginia, United States": {
+    "geocode_status": "not_found"
+  },
+  "Pennsylvania, Somerset, Pennsylvania, United States": {
+    "latitude": 39.9997899,
+    "longitude": -79.0452697,
+    "matched_place": "Pennsylvania Turnpike, Somerset Township, Somerset County, Pennsylvania, 15510, United States",
+    "matched_type": "motorway",
+    "matched_country": "United States",
+    "matched_region": "Pennsylvania",
+    "geocode_status": "matched"
+  },
+  "Preston, Suffolk, England, England": {
+    "latitude": 52.1191911,
+    "longitude": 0.8357589,
+    "matched_place": "Preston St. Mary, Babergh, Suffolk, England, United Kingdom",
+    "matched_type": "village",
+    "matched_country": "United Kingdom",
+    "matched_region": "England",
+    "geocode_status": "matched"
+  },
+  "Prince George Amelia, Georgia, United States": {
+    "geocode_status": "not_found"
+  },
+  "Reaqill, Grange, England": {
+    "geocode_status": "not_found"
+  },
+  "Palmyra, Washington, Indiana, United States": {
+    "latitude": 38.4358446,
+    "longitude": -86.1069713,
+    "matched_place": "Palmyra Lake, Washington County, Indiana, United States",
+    "matched_type": "lake",
+    "matched_country": "United States",
+    "matched_region": "Indiana",
+    "geocode_status": "matched"
+  },
+  "Newington, Oxfordshire, England": {
+    "latitude": 51.6649565,
+    "longitude": -1.1209114,
+    "matched_place": "Newington, South Oxfordshire, Oxfordshire, England, United Kingdom",
+    "matched_type": "village",
+    "matched_country": "United Kingdom",
+    "matched_region": "England",
+    "geocode_status": "matched"
+  },
+  "Roxbury, Norfolk, Massachusetts, United States": {
+    "latitude": 42.3085511,
+    "longitude": -71.1593554,
+    "matched_place": "West Roxbury Parkway, South Brookline, Chestnut Hill, Brookline, Norfolk County, Massachusetts, United States",
+    "matched_type": "park",
+    "matched_country": "United States",
+    "matched_region": "Massachusetts",
+    "geocode_status": "matched"
+  },
+  "Testwood, Wiltshire, England": {
+    "latitude": 51.0121102,
+    "longitude": -1.6205461,
+    "matched_place": "Testwood Copse, Cowesfield Gate, Whiteparish, Wiltshire, England, United Kingdom",
+    "matched_type": "wood",
+    "matched_country": "United Kingdom",
+    "matched_region": "England",
+    "geocode_status": "matched"
+  },
+  "Waukee, Dallas County, Iowa, United States": {
+    "latitude": 41.6118485,
+    "longitude": -93.8845129,
+    "matched_place": "Waukee, Walnut Township, Dallas County, Iowa, 50263, United States",
+    "matched_type": "town",
+    "matched_country": "United States",
+    "matched_region": "Iowa",
+    "geocode_status": "matched"
+  },
+  "Waubonsie Cemetery, Lyons Township, Mills County, Iowa, United S": {
+    "geocode_status": "not_found"
+  },
+  "Watton At Stone, Hertfordshire, England": {
+    "latitude": 51.8585119,
+    "longitude": -0.1165373,
+    "matched_place": "Watton-at-Stone, East Hertfordshire, Hertfordshire, England, SG14 3TF, United Kingdom",
+    "matched_type": "village",
+    "matched_country": "United Kingdom",
+    "matched_region": "England",
+    "geocode_status": "matched"
+  },
+  "Wath Upon Dearne, Yorkshire, England": {
+    "latitude": 53.5025235,
+    "longitude": -1.3450651,
+    "matched_place": "Wath upon Dearne, Rotherham, South Yorkshire, England, S63 7RZ, United Kingdom",
+    "matched_type": "town",
+    "matched_country": "United Kingdom",
+    "matched_region": "England",
+    "geocode_status": "matched"
+  },
+  "Washington, Virginia, United States": {
+    "latitude": 36.740236,
+    "longitude": -81.9421666,
+    "matched_place": "Washington County, Virginia, United States",
+    "matched_type": "county",
+    "matched_country": "United States",
+    "matched_region": "Virginia",
+    "geocode_status": "matched"
+  },
+  "Washington, Maryland, United States": {
+    "latitude": 39.5893502,
+    "longitude": -77.710254,
+    "matched_place": "Washington County, Maryland, United States",
+    "matched_type": "county",
+    "matched_country": "United States",
+    "matched_region": "Maryland",
+    "geocode_status": "matched"
+  },
+  "Washington, Franklin, Pennsylvania, United States": {
+    "geocode_status": "not_found"
+  },
+  "Washington County, Iowa, United States": {
+    "latitude": 41.3160082,
+    "longitude": -91.7340327,
+    "matched_place": "Washington County, Iowa, United States",
+    "matched_type": "county",
+    "matched_country": "United States",
+    "matched_region": "Iowa",
+    "geocode_status": "matched"
+  },
+  "Wales, England": {
+    "latitude": 53.3411904,
+    "longitude": -1.2847542,
+    "matched_place": "Wales, Rotherham, South Yorkshire, England, S26 5PP, United Kingdom",
+    "matched_type": "village",
+    "matched_country": "United Kingdom",
+    "matched_region": "England",
+    "geocode_status": "matched"
+  },
+  "Uwchlan, Chester, Pennsylvania, United States": {
+    "latitude": 40.0886271,
+    "longitude": -75.7050455,
+    "matched_place": "Upper Uwchlan Township, Chester County, Pennsylvania, 19480, United States",
+    "matched_type": "city",
+    "matched_country": "United States",
+    "matched_region": "Pennsylvania",
+    "geocode_status": "matched"
+  },
+  "Union, Porter, Indiana, United States": {
+    "latitude": 41.4629292,
+    "longitude": -87.0558808,
+    "matched_place": "Union Street Cemetery, Valparaiso, Porter County, Indiana, United States",
+    "matched_type": "cemetery",
+    "matched_country": "United States",
+    "matched_region": "Indiana",
+    "geocode_status": "matched"
+  },
+  "Union, Des Moines, Iowa, United States": {
+    "latitude": 41.5923398,
+    "longitude": -93.6228944,
+    "matched_place": "Community Choice Credit Union Convention Center, 833, 5th Avenue, Downtown, Des Moines, Polk County, Iowa, 50309, United States",
+    "matched_type": "amenity",
+    "matched_country": "United States",
+    "matched_region": "Iowa",
+    "geocode_status": "matched"
+  },
+  "Ulster, Down, Ireland": {
+    "latitude": 54.6468416,
+    "longitude": -5.7936064,
+    "matched_place": "Ulster Folk and Transport Museum, 153, Bangor Road, Holywood, Ards and North Down District, County Down, Northern Ireland, BT18 0EU, United Kingdom",
+    "matched_type": "tourism",
+    "matched_country": "United Kingdom",
+    "matched_region": "Northern Ireland",
+    "geocode_status": "matched"
+  },
+  "Tyler, Virginia now, West Virginia, United States": {
+    "geocode_status": "not_found"
+  },
+  "Tyler, Charles, Virginia, United States": {
+    "latitude": 37.341868,
+    "longitude": -77.0749269,
+    "matched_place": "John Tyler Memorial Highway, Charles City, Charles City County, Virginia, 23030, United States",
+    "matched_type": "trunk",
+    "matched_country": "United States",
+    "matched_region": "Virginia",
+    "geocode_status": "matched"
+  },
+  "Tunnelton, Indiana, United States": {
+    "latitude": 38.7686641,
+    "longitude": -86.342765,
+    "matched_place": "Tunnelton, Lawrence County, Indiana, 47467, United States",
+    "matched_type": "hamlet",
+    "matched_country": "United States",
+    "matched_region": "Indiana",
+    "geocode_status": "matched"
+  },
+  "Trendle, Somerset, England": {
+    "latitude": 51.146653,
+    "longitude": -3.262008,
+    "matched_place": "Trendle Ring, Quantock Moor, Chilcombe, Bicknoller, Somerset, England, TA4 4ER, United Kingdom",
+    "matched_type": "historic",
+    "matched_country": "United Kingdom",
+    "matched_region": "England",
+    "geocode_status": "matched"
+  },
+  "Welshbach, Saarland, Germany": {
+    "geocode_status": "not_found"
+  },
+  "West Point, Gloucester, Virginia, United States": {
+    "latitude": 37.2556993,
+    "longitude": -76.496445,
+    "matched_place": "West Greate Road, Camp Okee, Gloucester Point, Gloucester County, Virginia, 23062, United States",
+    "matched_type": "residential",
+    "matched_country": "United States",
+    "matched_region": "Virginia",
+    "geocode_status": "matched"
+  },
+  "Woodberry, Huntingdon, Pennsylvania, United States": {
+    "geocode_status": "not_found"
+  },
+  "prob Crum Elbow, Dutchess, New York, United States": {
+    "geocode_status": "not_found"
+  },
+  "Yorkshire, England": {
+    "latitude": 53.9825271,
+    "longitude": -1.38525,
+    "matched_place": "Yorkshire, England, United Kingdom",
+    "matched_type": "traditional",
+    "matched_country": "United Kingdom",
+    "matched_region": "England",
+    "geocode_status": "matched"
+  },
+  "York, England": {
+    "latitude": 53.9656579,
+    "longitude": -1.0743052,
+    "matched_place": "York, York and North Yorkshire, England, United Kingdom",
+    "matched_type": "county",
+    "matched_country": "United Kingdom",
+    "matched_region": "England",
+    "geocode_status": "matched"
+  },
+  "York River, New Kent, Virginia, United States": {
+    "latitude": 37.3154374,
+    "longitude": -76.5920459,
+    "matched_place": "York River, Gloucester County, Virginia, United States",
+    "matched_type": "river",
+    "matched_country": "United States",
+    "matched_region": "Virginia",
+    "geocode_status": "matched"
+  },
+  "Yardleyburg, Hertfordshire, England": {
+    "geocode_status": "not_found"
+  },
+  "Yardley, Hertfordshire, England": {
+    "latitude": 51.9688405,
+    "longitude": -0.2106057,
+    "matched_place": "Yardley, Lordship Estate, Jackmans Estate, Willian, Letchworth, Hertfordshire, England, SG6 2ST, United Kingdom",
+    "matched_type": "residential",
+    "matched_country": "United Kingdom",
+    "matched_region": "England",
+    "geocode_status": "matched"
+  },
+  "Wythe, Virginia, United States": {
+    "latitude": 36.9118401,
+    "longitude": -81.0639347,
+    "matched_place": "Wythe County, Virginia, United States",
+    "matched_type": "county",
+    "matched_country": "United States",
+    "matched_region": "Virginia",
+    "geocode_status": "matched"
+  },
+  "Wythe now, Smyth, Virginia, United States": {
+    "geocode_status": "not_found"
+  },
+  "Wingate, Dorchester, Maryland, United States": {
+    "latitude": 38.2820672,
+    "longitude": -76.0818827,
+    "matched_place": "Wingate, Dorchester County, Maryland, 21675, United States",
+    "matched_type": "hamlet",
+    "matched_country": "United States",
+    "matched_region": "Maryland",
+    "geocode_status": "matched"
+  },
+  "Wiltshire, Hampshire, England": {
+    "latitude": 51.1762502,
+    "longitude": -1.684,
+    "matched_place": "River Bourne (Wiltshire), Salisbury, Wiltshire, England, United Kingdom",
+    "matched_type": "river",
+    "matched_country": "United Kingdom",
+    "matched_region": "England",
+    "geocode_status": "matched"
+  },
+  "Willow Township, Greene, Iowa, United States": {
+    "latitude": 41.899194,
+    "longitude": -94.5712454,
+    "matched_place": "Willow Township, Greene County, Iowa, United States",
+    "matched_type": "municipality",
+    "matched_country": "United States",
+    "matched_region": "Iowa",
+    "geocode_status": "matched"
+  },
+  "Williamsberg, James City, Virginia, United States": {
+    "geocode_status": "not_found"
+  },
+  "Wherwell, Hampshire, England": {
+    "latitude": 51.169036,
+    "longitude": -1.4465619,
+    "matched_place": "Wherwell, Test Valley, Hampshire, England, United Kingdom",
+    "matched_type": "suburb",
+    "matched_country": "United Kingdom",
+    "matched_region": "England",
+    "geocode_status": "matched"
+  },
+  "Westover, Pittsylvania, Virginia, United States": {
+    "latitude": 36.6031692,
+    "longitude": -79.4871167,
+    "matched_place": "Westover Drive, Danville, Pittsylvania County, Virginia, 24541, United States",
+    "matched_type": "secondary",
+    "matched_country": "United States",
+    "matched_region": "Virginia",
+    "geocode_status": "matched"
+  },
+  "Weston, Cheshire, England": {
+    "latitude": 53.2566605,
+    "longitude": -2.1568834,
+    "matched_place": "Weston, Macclesfield, Cheshire East, England, SK11 8HL, United Kingdom",
+    "matched_type": "suburb",
+    "matched_country": "United Kingdom",
+    "matched_region": "England",
+    "geocode_status": "matched"
+  },
+  "Westmorelan, England": {
+    "geocode_status": "not_found"
+  },
+  "West, Wiltshire, England": {
+    "latitude": 51.0938969,
+    "longitude": -1.6619412,
+    "matched_place": "Winterslow Church of England Primary School, Middleton, East Winterslow, West Winterslow, Salisbury, Wiltshire, England, SP5 1RD, United Kingdom",
+    "matched_type": "amenity",
+    "matched_country": "United Kingdom",
+    "matched_region": "England",
+    "geocode_status": "matched"
+  },
+  "Tifth Ward, Iowa, United States": {
+    "geocode_status": "not_found"
+  },
+  "Teignhead, Devon, England": {
+    "latitude": 50.6466878,
+    "longitude": -3.9408013,
+    "matched_place": "Teignhead Great Marsh, Dartmoor Forest, West Devon, Devon, Devon and Torbay, England, United Kingdom",
+    "matched_type": "wetland",
+    "matched_country": "United Kingdom",
+    "matched_region": "England",
+    "geocode_status": "matched"
+  },
+  "Roxbury, Suffolk, England": {
+    "latitude": 42.319501,
+    "longitude": -71.0972033,
+    "matched_place": "Dimock Community Health Center, Columbus Avenue, Roxbury, Boston, Suffolk County, Massachusetts, 02119, United States",
+    "matched_type": "amenity",
+    "matched_country": "United States",
+    "matched_region": "Massachusetts",
+    "geocode_status": "matched"
+  },
+  "Taylor, Blair, Pennsylvania, United States": {
+    "latitude": 40.33356,
+    "longitude": -78.3648121,
+    "matched_place": "Taylor Township, Blair County, Pennsylvania, 16673, United States",
+    "matched_type": "city",
+    "matched_country": "United States",
+    "matched_region": "Pennsylvania",
+    "geocode_status": "matched"
+  },
+  "Somerset, Somerset, Pennsylvania, United States": {
+    "latitude": 40.008411,
+    "longitude": -79.0780831,
+    "matched_place": "Somerset, Somerset County, Pennsylvania, United States",
+    "matched_type": "town",
+    "matched_country": "United States",
+    "matched_region": "Pennsylvania",
+    "geocode_status": "matched"
+  },
+  "Solebury, Bucks, Pennsylvania, United States": {
+    "latitude": 40.3648096,
+    "longitude": -75.0139404,
+    "matched_place": "Solebury Township, Bucks County, Pennsylvania, United States",
+    "matched_type": "city",
+    "matched_country": "United States",
+    "matched_region": "Pennsylvania",
+    "geocode_status": "matched"
+  },
+  "Snow Hill, Franklin, Pennsylvania, United States": {
+    "geocode_status": "not_found"
+  },
+  "Smyth, Virginia, United States": {
+    "latitude": 36.8440149,
+    "longitude": -81.5418453,
+    "matched_place": "Smyth County, Virginia, United States",
+    "matched_type": "county",
+    "matched_country": "United States",
+    "matched_region": "Virginia",
+    "geocode_status": "matched"
+  },
+  "Sherrills Ford, Catawba, North Carolina, United States": {
+    "latitude": 35.6204121,
+    "longitude": -80.9864655,
+    "matched_place": "Sherrills Ford, Catawba County, North Carolina, United States",
+    "matched_type": "village",
+    "matched_country": "United States",
+    "matched_region": "North Carolina",
+    "geocode_status": "matched"
+  },
+  "Shelby, Jefferson, KY, United States": {
+    "latitude": 38.2327415,
+    "longitude": -85.7457038,
+    "matched_place": "Shelby Park, 600, Germantown, Louisville, Jefferson County, Kentucky, 40203, United States",
+    "matched_type": "park",
+    "matched_country": "United States",
+    "matched_region": "Kentucky",
+    "geocode_status": "matched"
+  },
+  "Shelby County, KY": {
+    "latitude": 38.2215625,
+    "longitude": -85.2111267,
+    "matched_place": "Shelby County, Kentucky, United States",
+    "matched_type": "county",
+    "matched_country": "United States",
+    "matched_region": "Kentucky",
+    "geocode_status": "matched"
+  },
+  "Shawswick, Lawrence, Indiana, United States": {
+    "latitude": 38.8682045,
+    "longitude": -86.3938936,
+    "matched_place": "Shawswick School Road, Lawrence County, Indiana, 47421, United States",
+    "matched_type": "residential",
+    "matched_country": "United States",
+    "matched_region": "Indiana",
+    "geocode_status": "matched"
+  },
+  "Shawswick, Lawrence County, Indiana United States": {
+    "latitude": 38.8682045,
+    "longitude": -86.3938936,
+    "matched_place": "Shawswick School Road, Lawrence County, Indiana, 47421, United States",
+    "matched_type": "residential",
+    "matched_country": "United States",
+    "matched_region": "Indiana",
+    "geocode_status": "matched"
+  },
+  "Shalford, Essex, England": {
+    "latitude": 51.9246466,
+    "longitude": 0.5003317,
+    "matched_place": "Shalford, Braintree, Essex, England, United Kingdom",
+    "matched_type": "suburb",
+    "matched_country": "United Kingdom",
+    "matched_region": "England",
+    "geocode_status": "matched"
+  },
+  "Severn, Anne Arundel, Maryland, United States": {
+    "latitude": 39.1354665,
+    "longitude": -76.7006238,
+    "matched_place": "Severn, Anne Arundel County, Maryland, United States",
+    "matched_type": "statistical",
+    "matched_country": "United States",
+    "matched_region": "Maryland",
+    "geocode_status": "matched"
+  },
+  "Seelbach, Limburg-Weilburg, Hessen, Germany": {
+    "latitude": 50.4172938,
+    "longitude": 8.2311912,
+    "matched_place": "Seelbach, Villmar, Landkreis Limburg-Weilburg, Hesse, Germany",
+    "matched_type": "village",
+    "matched_country": "Germany",
+    "matched_region": "Hesse",
+    "geocode_status": "matched"
+  },
+  "Scott County, Iowa, United States": {
+    "latitude": 41.6251843,
+    "longitude": -90.6164201,
+    "matched_place": "Scott County, Iowa, United States",
+    "matched_type": "county",
+    "matched_country": "United States",
+    "matched_region": "Iowa",
+    "geocode_status": "matched"
+  },
+  "Scituate, Plymouth, Massachusetts, United States": {
+    "latitude": 42.1924492,
+    "longitude": -70.7261966,
+    "matched_place": "Scituate, Plymouth County, Massachusetts, United States",
+    "matched_type": "town",
+    "matched_country": "United States",
+    "matched_region": "Massachusetts",
+    "geocode_status": "matched"
+  },
+  "Sarum, Wiltshire, England": {
+    "latitude": 51.0690613,
+    "longitude": -1.7954134,
+    "matched_place": "Salisbury, Wiltshire, England, United Kingdom",
+    "matched_type": "city",
+    "matched_country": "United Kingdom",
+    "matched_region": "England",
+    "geocode_status": "matched"
+  },
+  "Salisbury, Wiltshire, England": {
+    "latitude": 51.0690613,
+    "longitude": -1.7954134,
+    "matched_place": "Salisbury, Wiltshire, England, United Kingdom",
+    "matched_type": "city",
+    "matched_country": "United Kingdom",
+    "matched_region": "England",
+    "geocode_status": "matched"
+  },
+  "Salem, Essex, Massachusetts, United States": {
+    "latitude": 42.5214439,
+    "longitude": -70.8956743,
+    "matched_place": "Salem, Essex County, Massachusetts, 01970, United States",
+    "matched_type": "city",
+    "matched_country": "United States",
+    "matched_region": "Massachusetts",
+    "geocode_status": "matched"
+  },
+  "Saint Barnabas Church, Queen Anne Parish, Prince Georges, Maryland, United States": {
+    "geocode_status": "not_found"
+  },
+  "Råneå, Norrbotten, Sweden": {
+    "latitude": 65.8560881,
+    "longitude": 22.2899971,
+    "matched_place": "Råneå, Luleå kommun, Norrbotten County, 955 31, Sweden",
+    "matched_type": "village",
+    "matched_country": "Sweden",
+    "matched_region": "",
+    "geocode_status": "matched"
+  },
+  "Rye, Westchester, New York, United States": {
+    "latitude": 40.9821371,
+    "longitude": -73.6840902,
+    "matched_place": "City of Rye, Westchester County, New York, United States",
+    "matched_type": "town",
+    "matched_country": "United States",
+    "matched_region": "New York",
+    "geocode_status": "matched"
+  },
+  "Rye Valley, Smyth, Virginia, United States": {
+    "latitude": 36.7721307,
+    "longitude": -81.4722103,
+    "matched_place": "Rye Valley Lane, Smyth County, Virginia, 24375, United States",
+    "matched_type": "residential",
+    "matched_country": "United States",
+    "matched_region": "Virginia",
+    "geocode_status": "matched"
+  },
+  "South River Hundred, Anne Arundel, Maryland, United States": {
+    "geocode_status": "not_found"
+  },
+  "South Trundle, Somerset, England": {
+    "geocode_status": "not_found"
+  },
+  "Springfield Memorial Cemetery, Springfield, Sarpy County Nebraska, United States": {
+    "latitude": 41.0973017,
+    "longitude": -96.1374483,
+    "matched_place": "Springfield Memorial Cemetery, Springfield, Sarpy County, Nebraska, United States",
+    "matched_type": "cemetery",
+    "matched_country": "United States",
+    "matched_region": "Nebraska",
+    "geocode_status": "matched"
+  },
+  "Stepheney, Middlesex, England": {
+    "geocode_status": "not_found"
+  },
+  "Swansea, Bristol Co., MA": {
+    "latitude": 41.7481575,
+    "longitude": -71.1897684,
+    "matched_place": "Swansea, Bristol County, Massachusetts, 02777, United States",
+    "matched_type": "town",
+    "matched_country": "United States",
+    "matched_region": "Massachusetts",
+    "geocode_status": "matched"
+  },
+  "Suit, King and Queen, Virginia, United States": {
+    "geocode_status": "not_found"
+  },
+  "Stratfield, Fairfield, Connecticut, United States": {
+    "latitude": 41.2067631,
+    "longitude": -73.2359477,
+    "matched_place": "Stratfield, Fairfield, Greater Bridgeport Planning Region, Connecticut, 06432, United States",
+    "matched_type": "village",
+    "matched_country": "United States",
+    "matched_region": "Connecticut",
+    "geocode_status": "matched"
+  },
+  "Straffordshire, England": {
+    "latitude": 51.3351977,
+    "longitude": 1.4200408,
+    "matched_place": "Straffordshire Street Parking, Turner Street, East Cliff, Ramsgate, Pegwell, Thanet, Kent, England, CT11 8NJ, United Kingdom",
+    "matched_type": "amenity",
+    "matched_country": "United Kingdom",
+    "matched_region": "England",
+    "geocode_status": "matched"
+  },
+  "Stone, Hertfordshire, England": {
+    "latitude": 51.8585119,
+    "longitude": -0.1165373,
+    "matched_place": "Watton-at-Stone, East Hertfordshire, Hertfordshire, England, SG14 3TF, United Kingdom",
+    "matched_type": "village",
+    "matched_country": "United Kingdom",
+    "matched_region": "England",
+    "geocode_status": "matched"
+  },
+  "Stewkley, Buckinghamshire, England": {
+    "latitude": 51.9201041,
+    "longitude": -0.7658087,
+    "matched_place": "Stewkley, Buckinghamshire, England, United Kingdom",
+    "matched_type": "suburb",
+    "matched_country": "United Kingdom",
+    "matched_region": "England",
+    "geocode_status": "matched"
+  },
+  "Stanford, Berkshire, England": {
+    "latitude": 51.4391213,
+    "longitude": -1.1730352,
+    "matched_place": "Stanford Dingley, West Berkshire, England, United Kingdom",
+    "matched_type": "village",
+    "matched_country": "United Kingdom",
+    "matched_region": "England",
+    "geocode_status": "matched"
+  },
+  "Springfield Nebraska, United States": {
+    "latitude": 41.0818396,
+    "longitude": -96.1310942,
+    "matched_place": "Springfield, Sarpy County, Nebraska, 68059, United States",
+    "matched_type": "city",
+    "matched_country": "United States",
+    "matched_region": "Nebraska",
+    "geocode_status": "matched"
+  },
+  "Stamford, Fairfield, Connecticut, United States": {
+    "geocode_status": "not_found"
+  },
+  "Stafford, Staffordshire, England": {
+    "latitude": 52.8063157,
+    "longitude": -2.1163818,
+    "matched_place": "Stafford, Staffordshire, England, United Kingdom",
+    "matched_type": "town",
+    "matched_country": "United Kingdom",
+    "matched_region": "England",
+    "geocode_status": "matched"
+  },
+  "St Stephens Parish, Northumberland, Virginia, United States": {
+    "geocode_status": "not_found"
+  },
+  "St Marys, Kent, England": {
+    "latitude": 51.0117142,
+    "longitude": 0.9786398,
+    "matched_place": "St Marys Bay, Folkestone and Hythe District, Kent, England, TN29 0RY, United Kingdom",
+    "matched_type": "village",
+    "matched_country": "United Kingdom",
+    "matched_region": "England",
+    "geocode_status": "matched"
+  },
+  "St Mary Woolnoth, London, England": {
+    "latitude": 51.5127597,
+    "longitude": -0.0880229,
+    "matched_place": "St Mary Woolnoth, Lombard Street, Leadenhall Market, Bank, City of London, Greater London, England, EC3V 9AN, United Kingdom",
+    "matched_type": "amenity",
+    "matched_country": "United Kingdom",
+    "matched_region": "England",
+    "geocode_status": "matched"
+  },
+  "St Johns, London, England": {
+    "latitude": 51.4690905,
+    "longitude": -0.0221846,
+    "matched_place": "St Johns, Albyn Road, Deptford, London Borough of Lewisham, Greater London, England, SE8 4JE, United Kingdom",
+    "matched_type": "railway",
+    "matched_country": "United Kingdom",
+    "matched_region": "England",
+    "geocode_status": "matched"
+  },
+  "St Clement Danes, London, England": {
+    "latitude": 51.5131213,
+    "longitude": -0.1138282,
+    "matched_place": "St Clement Danes, Strand, St Clement Danes, Covent Garden, City of Westminster, Greater London, England, WC2R 1DH, United Kingdom",
+    "matched_type": "amenity",
+    "matched_country": "United Kingdom",
+    "matched_region": "England",
+    "geocode_status": "matched"
+  },
+  "St Bernard, Wiltshire, England": {
+    "latitude": 51.0756841,
+    "longitude": -1.8075547,
+    "matched_place": "St Bernard, Kingsland Road, St. Paul's, Stratford-sub-Castle, Salisbury, Wiltshire, England, SP2 7DJ, United Kingdom",
+    "matched_type": "building",
+    "matched_country": "United Kingdom",
+    "matched_region": "England",
+    "geocode_status": "matched"
+  },
+  "St Ann Blackfriars, London, England": {
+    "latitude": 51.5131547,
+    "longitude": -0.1023987,
+    "matched_place": "Churchyard of St. Ann Blackfriars, Blackfriars, City of London, Greater London, England, United Kingdom",
+    "matched_type": "park",
+    "matched_country": "United Kingdom",
+    "matched_region": "England",
+    "geocode_status": "matched"
+  },
+  "Springfield, Worcester, Massachusetts, United States": {
+    "latitude": 42.1533419,
+    "longitude": -72.5184437,
+    "matched_place": "US Postal Service Springfield Network Distribution Center, Worcester Street, Fiberloid, Springfield, Hampden County, Massachusetts, 01152, United States",
+    "matched_type": "amenity",
+    "matched_country": "United States",
+    "matched_region": "Massachusetts",
+    "geocode_status": "matched"
+  },
+  "Stockholm, Sweden": {
+    "latitude": 59.3251172,
+    "longitude": 18.0710935,
+    "matched_place": "Stockholm, Stockholm Municipality, Stockholm County, 111 29, Sweden",
+    "matched_type": "city",
+    "matched_country": "Sweden",
+    "matched_region": "",
+    "geocode_status": "matched"
+  },
+  "Martinsburg, Washington, Indiana, United States": {
+    "latitude": 38.4439506,
+    "longitude": -86.0260842,
+    "matched_place": "Martinsburg, Washington County, Indiana, United States",
+    "matched_type": "hamlet",
+    "matched_country": "United States",
+    "matched_region": "Indiana",
+    "geocode_status": "matched"
+  },
+  "Dry Gap, Taylor Township, Blair County, Pennsylvania, United States": {
+    "geocode_status": "not_found"
+  },
+  "Douglas County, NE": {
+    "latitude": 41.2954112,
+    "longitude": -96.1415672,
+    "matched_place": "Douglas County, Nebraska, United States",
+    "matched_type": "county",
+    "matched_country": "United States",
+    "matched_region": "Nebraska",
+    "geocode_status": "matched"
+  },
+  "Division 2, Barren, Kentucky, United States": {
+    "geocode_status": "not_found"
+  },
+  "Devon, England": {
+    "latitude": 50.7241405,
+    "longitude": -3.6607788,
+    "matched_place": "Devon, England, United Kingdom",
+    "matched_type": "ceremonial",
+    "matched_country": "United Kingdom",
+    "matched_region": "England",
+    "geocode_status": "matched"
+  },
+  "Deep Valley, Tyler, West Virginia, United States": {
+    "latitude": 39.3386925,
+    "longitude": -80.8437171,
+    "matched_place": "Deep Valley, Tyler County, West Virginia, 26320, United States",
+    "matched_type": "hamlet",
+    "matched_country": "United States",
+    "matched_region": "West Virginia",
+    "geocode_status": "matched"
+  },
+  "Darmstadt, Hessen, Germany": {
+    "latitude": 49.872775,
+    "longitude": 8.651177,
+    "matched_place": "Darmstadt, Hesse, Germany",
+    "matched_type": "city",
+    "matched_country": "Germany",
+    "matched_region": "Hesse",
+    "geocode_status": "matched"
+  },
+  "Darby, Chester, Pennsylvania, United States": {
+    "latitude": 39.9492849,
+    "longitude": -75.3285638,
+    "matched_place": "Darby Creek, Upper Darby, Delaware County, Pennsylvania, United States",
+    "matched_type": "stream",
+    "matched_country": "United States",
+    "matched_region": "Pennsylvania",
+    "geocode_status": "matched"
+  },
+  "Dallas, Dallas, Iowa, United States": {
+    "latitude": 41.6844045,
+    "longitude": -93.9622388,
+    "matched_place": "Dallas Center, Dallas County, Iowa, 50063, United States",
+    "matched_type": "village",
+    "matched_country": "United States",
+    "matched_region": "Iowa",
+    "geocode_status": "matched"
+  },
+  "Dallas County, IA": {
+    "latitude": 41.6744179,
+    "longitude": -94.0394437,
+    "matched_place": "Dallas County, Iowa, United States",
+    "matched_type": "county",
+    "matched_country": "United States",
+    "matched_region": "Iowa",
+    "geocode_status": "matched"
+  },
+  "Dallas Center, IA": {
+    "latitude": 41.6844045,
+    "longitude": -93.9622388,
+    "matched_place": "Dallas Center, Dallas County, Iowa, 50063, United States",
+    "matched_type": "village",
+    "matched_country": "United States",
+    "matched_region": "Iowa",
+    "geocode_status": "matched"
+  },
+  "Dallas Center, Dallas, Iowa, United States of America": {
+    "latitude": 41.6844045,
+    "longitude": -93.9622388,
+    "matched_place": "Dallas Center, Dallas County, Iowa, 50063, United States",
+    "matched_type": "village",
+    "matched_country": "United States",
+    "matched_region": "Iowa",
+    "geocode_status": "matched"
+  },
+  "Dallas Center town, Dallas, Iowa, United States": {
+    "geocode_status": "not_found"
+  },
+  "Council Bluffs, Pottawattamie, Iowa, United States": {
+    "latitude": 41.258841,
+    "longitude": -95.8519484,
+    "matched_place": "Council Bluffs, Kane Township, Pottawattamie County, Iowa, United States",
+    "matched_type": "city",
+    "matched_country": "United States",
+    "matched_region": "Iowa",
+    "geocode_status": "matched"
+  },
+  "Coshocton, Coshocton County, Ohio, United States of America": {
+    "latitude": 40.2720407,
+    "longitude": -81.8595199,
+    "matched_place": "Coshocton, Coshocton County, Ohio, 43812, United States",
+    "matched_type": "town",
+    "matched_country": "United States",
+    "matched_region": "Ohio",
+    "geocode_status": "matched"
+  },
+  "Confluence Dan Staunton Rivers, Virginia, United States": {
+    "geocode_status": "not_found"
+  },
+  "Colne, Huntingdonshire, England": {
+    "latitude": 52.3729278,
+    "longitude": 0.016277,
+    "matched_place": "Colne, Huntingdonshire, Cambridgeshire, Cambridgeshire and Peterborough, England, United Kingdom",
+    "matched_type": "suburb",
+    "matched_country": "United Kingdom",
+    "matched_region": "England",
+    "geocode_status": "matched"
+  },
+  "Colford, Glouchester Co, England": {
+    "geocode_status": "not_found"
+  },
+  "Clinton, Dutchess, New York, United States": {
+    "latitude": 41.85,
+    "longitude": -73.816667,
+    "matched_place": "Town of Clinton, Dutchess County, New York, United States",
+    "matched_type": "municipality",
+    "matched_country": "United States",
+    "matched_region": "New York",
+    "geocode_status": "matched"
+  },
+  "Clayvillage, Shelby Co, KY": {
+    "geocode_status": "not_found"
+  },
+  "Clay City, Shelby, Kentucky, United States": {
+    "geocode_status": "not_found"
+  },
+  "Clarksburg, Harrison, West Virginia, United States": {
+    "latitude": 39.2806451,
+    "longitude": -80.3445341,
+    "matched_place": "Clarksburg, Harrison County, West Virginia, United States",
+    "matched_type": "city",
+    "matched_country": "United States",
+    "matched_region": "West Virginia",
+    "geocode_status": "matched"
+  },
+  "Clare, Ireland": {
+    "latitude": 53.4546591,
+    "longitude": -8.8619412,
+    "matched_place": "Clare, Cummer ED, Tuam Municipal District, County Galway, Connacht, Ireland",
+    "matched_type": "river",
+    "matched_country": "Ireland",
+    "matched_region": "Tuam Municipal District",
+    "geocode_status": "matched"
+  },
+  "Down, Down, Ireland": {
+    "latitude": 54.6050093,
+    "longitude": -5.8314695,
+    "matched_place": "Parliament Buildings, Prince of Wales Avenue, Gilnahirk, Belfast City District, County Down, Northern Ireland, BT4 3XX, United Kingdom",
+    "matched_type": "office",
+    "matched_country": "United Kingdom",
+    "matched_region": "Northern Ireland",
+    "geocode_status": "matched"
+  },
+  "Durham, Durham, England": {
+    "latitude": 54.7770139,
+    "longitude": -1.5756205,
+    "matched_place": "Durham, County Durham, North East, England, DH1 3NG, United Kingdom",
+    "matched_type": "city",
+    "matched_country": "United Kingdom",
+    "matched_region": "England",
+    "geocode_status": "matched"
+  },
+  "Ohio County, VA now, West Virginia, United States": {
+    "geocode_status": "not_found"
+  },
+  "Dutchess, New York, United States": {
+    "latitude": 41.7194303,
+    "longitude": -73.7516205,
+    "matched_place": "Dutchess County, New York, United States",
+    "matched_type": "county",
+    "matched_country": "United States",
+    "matched_region": "New York",
+    "geocode_status": "matched"
+  },
+  "Glenn Forney, Franklin, Pennsylvania, United States": {
+    "geocode_status": "not_found"
+  },
+  "Glastonbury, Somerset, England": {
+    "latitude": 51.14804,
+    "longitude": -2.716577,
+    "matched_place": "Glastonbury, Somerset, England, United Kingdom",
+    "matched_type": "town",
+    "matched_country": "United Kingdom",
+    "matched_region": "England",
+    "geocode_status": "matched"
+  },
+  "Germanna, Fauquier, Virginia, United States": {
+    "geocode_status": "not_found"
+  },
+  "Geauga County, OH": {
+    "latitude": 41.4768249,
+    "longitude": -81.1850459,
+    "matched_place": "Geauga County, Ohio, United States",
+    "matched_type": "county",
+    "matched_country": "United States",
+    "matched_region": "Ohio",
+    "geocode_status": "matched"
+  },
+  "Fremont, Iowa, United States": {
+    "latitude": 40.7345943,
+    "longitude": -95.5924782,
+    "matched_place": "Fremont County, Iowa, United States",
+    "matched_type": "county",
+    "matched_country": "United States",
+    "matched_region": "Iowa",
+    "geocode_status": "matched"
+  },
+  "Frederick, Virginia, United States": {
+    "latitude": 39.2127031,
+    "longitude": -78.279166,
+    "matched_place": "Frederick County, Virginia, United States",
+    "matched_type": "county",
+    "matched_country": "United States",
+    "matched_region": "Virginia",
+    "geocode_status": "matched"
+  },
+  "Frederick (near Catoctin Creek), Maryland, United States": {
+    "geocode_status": "not_found"
+  },
+  "Franklin, Pennsylvania, United States": {
+    "latitude": 39.9259345,
+    "longitude": -77.7485516,
+    "matched_place": "Franklin County, Pennsylvania, United States",
+    "matched_type": "county",
+    "matched_country": "United States",
+    "matched_region": "Pennsylvania",
+    "geocode_status": "matched"
+  },
+  "Fort Kearny, Nebraska, United States": {
+    "latitude": 40.0185542,
+    "longitude": -95.9453026,
+    "matched_place": "Fort Kearny, Evan Reeder Road, Richardson County, Nebraska, United States",
+    "matched_type": "tourism",
+    "matched_country": "United States",
+    "matched_region": "Nebraska",
+    "geocode_status": "matched"
+  },
+  "Flushing, Queens, New York, United States": {
+    "latitude": 40.7654301,
+    "longitude": -73.8174291,
+    "matched_place": "Flushing, Queens, Queens County, New York, 11354, United States",
+    "matched_type": "quarter",
+    "matched_country": "United States",
+    "matched_region": "New York",
+    "geocode_status": "matched"
+  },
+  "Felsted, Essex, England": {
+    "latitude": 51.8543612,
+    "longitude": 0.4679279,
+    "matched_place": "Felsted, Uttlesford, Essex, England, United Kingdom",
+    "matched_type": "suburb",
+    "matched_country": "United Kingdom",
+    "matched_region": "England",
+    "geocode_status": "matched"
+  },
+  "Farmington, Hartford, Connecticut, United States": {
+    "latitude": 41.7198216,
+    "longitude": -72.8320435,
+    "matched_place": "Farmington, Capitol Planning Region, Connecticut, United States",
+    "matched_type": "town",
+    "matched_country": "United States",
+    "matched_region": "Connecticut",
+    "geocode_status": "matched"
+  },
+  "Exeter, Devon, England": {
+    "latitude": 50.7256138,
+    "longitude": -3.5269209,
+    "matched_place": "Exeter, Devon, Devon and Torbay, England, United Kingdom",
+    "matched_type": "city",
+    "matched_country": "United Kingdom",
+    "matched_region": "England",
+    "geocode_status": "matched"
+  },
+  "Europe, Fayette, Georgia, United States": {
+    "geocode_status": "not_found"
+  },
+  "Essex, Essex, Massachusetts, United States": {
+    "latitude": 42.6326501,
+    "longitude": -70.7803543,
+    "matched_place": "Essex, Essex County, Massachusetts, 01929, United States",
+    "matched_type": "village",
+    "matched_country": "United States",
+    "matched_region": "Massachusetts",
+    "geocode_status": "matched"
+  },
+  "Essex, England": {
+    "latitude": 51.7704679,
+    "longitude": 0.4646698,
+    "matched_place": "Essex, England, United Kingdom",
+    "matched_type": "county",
+    "matched_country": "United Kingdom",
+    "matched_region": "England",
+    "geocode_status": "matched"
+  },
+  "Ellerstadt, Durkheim, Bayern, Germany": {
+    "geocode_status": "not_found"
+  },
+  "Ellerstadt, Bad Durkheim, Baden-Wuerttemberg, Germany": {
+    "geocode_status": "not_found"
+  },
+  "Eichtersheim, Rhein-Neckar-Kreis, Baden-Wuerttemberg, Germany": {
+    "latitude": 49.2353448,
+    "longitude": 8.7747889,
+    "matched_place": "Eichtersheim, Angelbachtal, VVG der Stadt Sinsheim, Rhein-Neckar-Kreis, Baden-Württemberg, Germany",
+    "matched_type": "quarter",
+    "matched_country": "Germany",
+    "matched_region": "Baden-Württemberg",
+    "geocode_status": "matched"
+  },
+  "Eaton, Lorain, Ohio, United States": {
+    "latitude": 41.3139391,
+    "longitude": -82.0206982,
+    "matched_place": "Eaton, Eaton Township, Lorain County, Ohio, 44044, United States",
+    "matched_type": "village",
+    "matched_country": "United States",
+    "matched_region": "Ohio",
+    "geocode_status": "matched"
+  },
+  "Eastbury, Hartford, Connecticut, United States": {
+    "geocode_status": "not_found"
+  },
+  "East Sharpsburg, Blair County, Pennsylvania, United States": {
+    "latitude": 40.3342071,
+    "longitude": -78.3718999,
+    "matched_place": "East Sharpsburg, Taylor Township, Blair County, Pennsylvania, 16673, United States",
+    "matched_type": "hamlet",
+    "matched_country": "United States",
+    "matched_region": "Pennsylvania",
+    "geocode_status": "matched"
+  },
+  "Earls Colne, Essex, England": {
+    "latitude": 51.9180172,
+    "longitude": 0.6949329,
+    "matched_place": "Earls Colne, Braintree, Essex, England, United Kingdom",
+    "matched_type": "suburb",
+    "matched_country": "United Kingdom",
+    "matched_region": "England",
+    "geocode_status": "matched"
+  },
+  "Chicago, Cook, Illinois, United States": {
+    "latitude": 41.8755616,
+    "longitude": -87.6244212,
+    "matched_place": "Chicago, South Chicago Township, Cook County, Illinois, United States",
+    "matched_type": "city",
+    "matched_country": "United States",
+    "matched_region": "Illinois",
+    "geocode_status": "matched"
+  },
+  "Cheshire, New Haven, Connecticut, United States": {
+    "latitude": 41.4571275,
+    "longitude": -72.9772294,
+    "matched_place": "Cheshire Road, Bethany Wood, Bethany, South Central Connecticut Planning Region, Connecticut, 06524, United States",
+    "matched_type": "secondary",
+    "matched_country": "United States",
+    "matched_region": "Connecticut",
+    "geocode_status": "matched"
+  },
+  "Chatham County, North Carolina, United States": {
+    "latitude": 35.7151316,
+    "longitude": -79.2533035,
+    "matched_place": "Chatham County, North Carolina, United States",
+    "matched_type": "county",
+    "matched_country": "United States",
+    "matched_region": "North Carolina",
+    "geocode_status": "matched"
+  },
+  "Barton End, Gloucestershire, England": {
+    "latitude": 51.8563808,
+    "longitude": -2.2438543,
+    "matched_place": "Park End Road, Kings Barton, Linden, Gloucester, Gloucestershire, England, GL1 5AN, United Kingdom",
+    "matched_type": "secondary",
+    "matched_country": "United Kingdom",
+    "matched_region": "England",
+    "geocode_status": "matched"
+  },
+  "Barking, Essex, England": {
+    "latitude": 51.6585015,
+    "longitude": 0.3662414,
+    "matched_place": "Barking Place, Padham's Green, Mountnessing, Brentwood, Essex, England, CM4 9FR, United Kingdom",
+    "matched_type": "residential",
+    "matched_country": "United Kingdom",
+    "matched_region": "England",
+    "geocode_status": "matched"
+  },
+  "Banbury, St Mary, Oxfordshire, England": {
+    "geocode_status": "not_found"
+  },
+  "Banbury, Oxford, England": {
+    "latitude": 51.7874304,
+    "longitude": -1.2702519,
+    "matched_place": "Banbury Road, Summertown, Oxford, Oxfordshire, England, OX2 7RG, United Kingdom",
+    "matched_type": "primary",
+    "matched_country": "United Kingdom",
+    "matched_region": "England",
+    "geocode_status": "matched"
+  },
+  "Bakers Summit, Bedford, Pennsylvania, United States": {
+    "latitude": 40.2625772,
+    "longitude": -78.4214034,
+    "matched_place": "Bakers Summit, Bloomfield Township, Bedford County, Pennsylvania, 16614, United States",
+    "matched_type": "hamlet",
+    "matched_country": "United States",
+    "matched_region": "Pennsylvania",
+    "geocode_status": "matched"
+  },
+  "Aylesbury, Buckinghamshire, England": {
+    "latitude": 51.8161412,
+    "longitude": -0.8130383,
+    "matched_place": "Aylesbury, Buckinghamshire, England, United Kingdom",
+    "matched_type": "town",
+    "matched_country": "United Kingdom",
+    "matched_region": "England",
+    "geocode_status": "matched"
+  },
+  "Awlington, Devon, England": {
+    "geocode_status": "not_found"
+  },
+  "Aston Clinton, Buckinghamshire, England": {
+    "latitude": 51.8025136,
+    "longitude": -0.7274903,
+    "matched_place": "Aston Clinton, Buckinghamshire, England, United Kingdom",
+    "matched_type": "village",
+    "matched_country": "United Kingdom",
+    "matched_region": "England",
+    "geocode_status": "matched"
+  },
+  "Andover, Essex, Massachusetts, United States": {
+    "latitude": 42.65717,
+    "longitude": -71.1408776,
+    "matched_place": "Andover, Essex County, Massachusetts, United States",
+    "matched_type": "town",
+    "matched_country": "United States",
+    "matched_region": "Massachusetts",
+    "geocode_status": "matched"
+  },
+  "Ampthill, Bedfordshire, England": {
+    "latitude": 52.0318886,
+    "longitude": -0.4929079,
+    "matched_place": "Ampthill, Central Bedfordshire, England, United Kingdom",
+    "matched_type": "town",
+    "matched_country": "United Kingdom",
+    "matched_region": "England",
+    "geocode_status": "matched"
+  },
+  "Amelia, Virginia, United States": {
+    "latitude": 37.3319664,
+    "longitude": -78.008448,
+    "matched_place": "Amelia County, Virginia, United States",
+    "matched_type": "county",
+    "matched_country": "United States",
+    "matched_region": "Virginia",
+    "geocode_status": "matched"
+  },
+  "Ambler, Montgomery, Pennsylvania, United States": {
+    "latitude": 40.1544727,
+    "longitude": -75.2221643,
+    "matched_place": "Ambler, Montgomery County, Pennsylvania, United States",
+    "matched_type": "town",
+    "matched_country": "United States",
+    "matched_region": "Pennsylvania",
+    "geocode_status": "matched"
+  },
+  "Alma, Tyler, West Virginia, United States": {
+    "geocode_status": "not_found"
+  },
+  "Alderwaisaire, Staffordshire, England": {
+    "geocode_status": "not_found"
+  },
+  "Adams, Dallas, Iowa, United States": {
+    "latitude": 41.5509828,
+    "longitude": -94.0698102,
+    "matched_place": "Adams Township, Dallas County, Iowa, 50003, United States",
+    "matched_type": "municipality",
+    "matched_country": "United States",
+    "matched_region": "Iowa",
+    "geocode_status": "matched"
+  },
+  "Bath, Kentucky, United States": {
+    "latitude": 38.1245248,
+    "longitude": -83.7249243,
+    "matched_place": "Bath County, Kentucky, United States",
+    "matched_type": "county",
+    "matched_country": "United States",
+    "matched_region": "Kentucky",
+    "geocode_status": "matched"
+  },
+  "Beardstown, Cass, Illinois, United States": {
+    "latitude": 40.0167925,
+    "longitude": -90.4345418,
+    "matched_place": "Beardstown, Cass County, Illinois, United States",
+    "matched_type": "town",
+    "matched_country": "United States",
+    "matched_region": "Illinois",
+    "geocode_status": "matched"
+  },
+  "Broadword, Devon, England": {
+    "geocode_status": "not_found"
+  },
+  "Chatham Co./Granville Co., North Carolina, United States": {
+    "latitude": 36.0613817,
+    "longitude": -78.5612137,
+    "matched_place": "Chatham Court, Granville County, North Carolina, United States",
+    "matched_type": "residential",
+    "matched_country": "United States",
+    "matched_region": "North Carolina",
+    "geocode_status": "matched"
+  },
+  "Cedar County, Missouri, United States": {
+    "latitude": 37.7084225,
+    "longitude": -93.861222,
+    "matched_place": "Cedar County, Missouri, United States",
+    "matched_type": "county",
+    "matched_country": "United States",
+    "matched_region": "Missouri",
+    "geocode_status": "matched"
+  },
+  "Caroline, Virginia, United States": {
+    "latitude": 38.0320305,
+    "longitude": -77.362363,
+    "matched_place": "Caroline County, Virginia, United States",
+    "matched_type": "county",
+    "matched_country": "United States",
+    "matched_region": "Virginia",
+    "geocode_status": "matched"
+  },
+  "Calstone Wellington, Wiltshire, England": {
+    "latitude": 51.4154044,
+    "longitude": -1.9630771,
+    "matched_place": "Calstone Wellington, Lower Compton, Cherhill, Wiltshire, England, SN11 8PY, United Kingdom",
+    "matched_type": "hamlet",
+    "matched_country": "United Kingdom",
+    "matched_region": "England",
+    "geocode_status": "matched"
+  },
+  "Caernarvonshire, Wales": {
+    "latitude": 53.0602065,
+    "longitude": -4.053882,
+    "matched_place": "VC49 Caernarvonshire, Wales, United Kingdom",
+    "matched_type": "vice_county",
+    "matched_country": "United Kingdom",
+    "matched_region": "Wales",
+    "geocode_status": "matched"
+  },
+  "Burton Parish, York, Virginia, United States": {
+    "geocode_status": "not_found"
+  },
+  "Buckland, Berkshire, England": {
+    "latitude": 51.4195654,
+    "longitude": -1.5086137,
+    "matched_place": "Buckland House, 7, Oxford Street, Eddington, Hungerford, West Berkshire, England, RG17 0EU, United Kingdom",
+    "matched_type": "building",
+    "matched_country": "United Kingdom",
+    "matched_region": "England",
+    "geocode_status": "matched"
+  },
+  "Brookhaven, Suffolk, New York, United States": {
+    "latitude": 40.7792653,
+    "longitude": -72.9153827,
+    "matched_place": "Town of Brookhaven, Suffolk County, New York, United States",
+    "matched_type": "town",
+    "matched_country": "United States",
+    "matched_region": "New York",
+    "geocode_status": "matched"
+  },
+  "Brookfield Plantation, Prince George's, Maryland, United States": {
+    "geocode_status": "not_found"
+  },
+  "Brodwell Kelley, Devon, England": {
+    "geocode_status": "not_found"
+  },
+  "Bristol, Henrico, Virginia, United States": {
+    "latitude": 37.692215,
+    "longitude": -77.6128091,
+    "matched_place": "Bristol Lane, Wyndham, Henrico County, Virginia, 23059, United States",
+    "matched_type": "residential",
+    "matched_country": "United States",
+    "matched_region": "Virginia",
+    "geocode_status": "matched"
+  },
+  "Bellevue, Nebraska, United States": {
+    "latitude": 41.1365122,
+    "longitude": -95.8937398,
+    "matched_place": "Bellevue, Sarpy County, Nebraska, United States",
+    "matched_type": "city",
+    "matched_country": "United States",
+    "matched_region": "Nebraska",
+    "geocode_status": "matched"
+  },
+  "Bristol Parish, Henrico, Virginia, United States": {
+    "geocode_status": "not_found"
+  },
+  "Bridgeport, Dorset, England": {
+    "geocode_status": "not_found"
+  },
+  "Bremen, Germany": {
+    "latitude": 53.0758196,
+    "longitude": 8.8071646,
+    "matched_place": "Bremen, Germany",
+    "matched_type": "city",
+    "matched_country": "Germany",
+    "matched_region": "Bremen",
+    "geocode_status": "matched"
+  },
+  "Branford, New Haven, Connecticut, United States": {
+    "latitude": 41.2797657,
+    "longitude": -72.8148923,
+    "matched_place": "Branford, South Central Connecticut Planning Region, Connecticut, 06405, United States",
+    "matched_type": "town",
+    "matched_country": "United States",
+    "matched_region": "Connecticut",
+    "geocode_status": "matched"
+  },
+  "Bradford, Dorset, England": {
+    "latitude": 50.9342937,
+    "longitude": -2.5918593,
+    "matched_place": "Bradford Abbas, Dorset, England, United Kingdom",
+    "matched_type": "suburb",
+    "matched_country": "United Kingdom",
+    "matched_region": "England",
+    "geocode_status": "matched"
+  },
+  "Boxford, Essex, Massachusetts, United States": {
+    "latitude": 42.6605844,
+    "longitude": -70.9971204,
+    "matched_place": "Boxford, Essex County, Massachusetts, 01921, United States",
+    "matched_type": "village",
+    "matched_country": "United States",
+    "matched_region": "Massachusetts",
+    "geocode_status": "matched"
+  },
+  "Boone County, Iowa, United States": {
+    "latitude": 42.0171798,
+    "longitude": -93.9254114,
+    "matched_place": "Boone County, Iowa, United States",
+    "matched_type": "county",
+    "matched_country": "United States",
+    "matched_region": "Iowa",
+    "geocode_status": "matched"
+  },
+  "Blair, Blair, Pennsylvania, United States": {
+    "latitude": 40.397868,
+    "longitude": -78.4098838,
+    "matched_place": "Blair Township, Blair County, Pennsylvania, United States",
+    "matched_type": "city",
+    "matched_country": "United States",
+    "matched_region": "Pennsylvania",
+    "geocode_status": "matched"
+  },
+  "Blair County, Pennsylvania, United States": {
+    "latitude": 40.4870748,
+    "longitude": -78.3682329,
+    "matched_place": "Blair County, Pennsylvania, United States",
+    "matched_type": "county",
+    "matched_country": "United States",
+    "matched_region": "Pennsylvania",
+    "geocode_status": "matched"
+  },
+  "Bladen, North Carolina, United States": {
+    "latitude": 34.627971,
+    "longitude": -78.5627714,
+    "matched_place": "Bladen County, North Carolina, United States",
+    "matched_type": "county",
+    "matched_country": "United States",
+    "matched_region": "North Carolina",
+    "geocode_status": "matched"
+  },
+  "Gloucester, Gloucester, Virginia, United States": {
+    "latitude": 37.4148403,
+    "longitude": -76.529435,
+    "matched_place": "Gloucester, Gloucester County, Virginia, 23061, United States",
+    "matched_type": "town",
+    "matched_country": "United States",
+    "matched_region": "Virginia",
+    "geocode_status": "matched"
+  },
+  "Granville County, NC": {
+    "latitude": 36.3210127,
+    "longitude": -78.6593963,
+    "matched_place": "Granville County, North Carolina, United States",
+    "matched_type": "county",
+    "matched_country": "United States",
+    "matched_region": "North Carolina",
+    "geocode_status": "matched"
+  },
+  "Lynnhaven, Princess Anne, Virginia, United States": {
+    "latitude": 36.8345918,
+    "longitude": -76.084595,
+    "matched_place": "Lynnhaven Elementary School, Dillon Drive, Princess Anne Plaza, Lynnhaven, Virginia Beach, Virginia, 23452, United States",
+    "matched_type": "amenity",
+    "matched_country": "United States",
+    "matched_region": "Virginia",
+    "geocode_status": "matched"
+  },
+  "Muesen, Germany": {
+    "latitude": 50.9870173,
+    "longitude": 8.0417227,
+    "matched_place": "Müsen, Hilchenbach, Kreis Siegen-Wittgenstein, North Rhine-Westphalia, Germany",
+    "matched_type": "village",
+    "matched_country": "Germany",
+    "matched_region": "North Rhine-Westphalia",
+    "geocode_status": "matched"
+  },
+  "Moved to Ashtabula, Ohio, United States": {
+    "geocode_status": "not_found"
+  },
+  "Morrisons Cove, Bedford, Pennsylvania, United States": {
+    "geocode_status": "not_found"
+  },
+  "Monoquesy, Maryland, United States": {
+    "geocode_status": "not_found"
+  },
+  "Monkton, Devon, England": {
+    "latitude": 50.8215799,
+    "longitude": -3.1547332,
+    "matched_place": "Monkton, East Devon, Devon, Devon and Torbay, England, United Kingdom",
+    "matched_type": "village",
+    "matched_country": "United Kingdom",
+    "matched_region": "England",
+    "geocode_status": "matched"
+  },
+  "Mills County, Iowa, United States": {
+    "latitude": 41.0171392,
+    "longitude": -95.6087477,
+    "matched_place": "Mills County, Iowa, United States",
+    "matched_type": "county",
+    "matched_country": "United States",
+    "matched_region": "Iowa",
+    "geocode_status": "matched"
+  },
+  "Mills County, Ia": {
+    "latitude": 41.0171392,
+    "longitude": -95.6087477,
+    "matched_place": "Mills County, Iowa, United States",
+    "matched_type": "county",
+    "matched_country": "United States",
+    "matched_region": "Iowa",
+    "geocode_status": "matched"
+  },
+  "Millerstown, Perry, Pennsylvania, United States": {
+    "latitude": 40.5495484,
+    "longitude": -77.1548695,
+    "matched_place": "Millerstown, Perry County, Pennsylvania, United States",
+    "matched_type": "village",
+    "matched_country": "United States",
+    "matched_region": "Pennsylvania",
+    "geocode_status": "matched"
+  },
+  "Millerstown, Blair, Pennsylvania, United States": {
+    "latitude": 40.2789663,
+    "longitude": -78.298346,
+    "matched_place": "Millerstown, North Woodbury Township, Blair County, Pennsylvania, 16662, United States",
+    "matched_type": "hamlet",
+    "matched_country": "United States",
+    "matched_region": "Pennsylvania",
+    "geocode_status": "matched"
+  },
+  "Middletown Riverside Cemetery, Middlesex, Connecticut, United States": {
+    "geocode_status": "not_found"
+  },
+  "Middlesex, Virginia, United States": {
+    "latitude": 37.6221412,
+    "longitude": -76.5904374,
+    "matched_place": "Middlesex County, Virginia, United States",
+    "matched_type": "county",
+    "matched_country": "United States",
+    "matched_region": "Virginia",
+    "geocode_status": "matched"
+  },
+  "Midddleton, Connecticut, United States": {
+    "geocode_status": "not_found"
+  },
+  "Merion, Chester, Pennsylvania, United States": {
+    "latitude": 40.009898,
+    "longitude": -75.6228319,
+    "matched_place": "Merion Terrace, West Whiteland Township, Chester County, Pennsylvania, 19381, United States",
+    "matched_type": "residential",
+    "matched_country": "United States",
+    "matched_region": "Pennsylvania",
+    "geocode_status": "matched"
+  },
+  "Medford, Northamptonshire, , England": {
+    "geocode_status": "not_found"
+  },
+  "Marlbourgh, Wiltshire, England": {
+    "geocode_status": "not_found"
+  },
+  "Marlboro, Prince George's, Maryland, United States": {
+    "latitude": 38.8162451,
+    "longitude": -76.751708,
+    "matched_place": "Upper Marlboro, Prince George's County, Maryland, United States",
+    "matched_type": "town",
+    "matched_country": "United States",
+    "matched_region": "Maryland",
+    "geocode_status": "matched"
+  },
+  "Mariner, Merchant, Jurate": {
+    "geocode_status": "not_found"
+  },
+  "Mariner, Jurate": {
+    "geocode_status": "not_found"
+  },
+  "MARION, Chester, Pennsylvania, United States": {
+    "latitude": 40.0390733,
+    "longitude": -75.5129116,
+    "matched_place": "John and Marion Herzak Memorial Park, Malvern, Chester County, Pennsylvania, United States",
+    "matched_type": "park",
+    "matched_country": "United States",
+    "matched_region": "Pennsylvania",
+    "geocode_status": "matched"
+  },
+  "Nazing, Essex, England": {
+    "geocode_status": "not_found"
+  },
+  "Near, Elizabeth, Virginia, United States": {
+    "geocode_status": "not_found"
+  },
+  "Norberg, Sweden": {
+    "latitude": 60.0864052,
+    "longitude": 15.9533232,
+    "matched_place": "Norbergs kommun, Västmanland County, Sweden",
+    "matched_type": "municipality",
+    "matched_country": "Sweden",
+    "matched_region": "",
+    "geocode_status": "matched"
+  },
+  "Ohio Co now Tyler Co, Virginia now, West Virginia, United States": {
+    "geocode_status": "not_found"
+  },
+  "Ochlenberg, Bern, Switzerland": {
+    "latitude": 47.1501818,
+    "longitude": 7.7357217,
+    "matched_place": "Ochlenberg, Oberaargau administrative district, Emmental-Oberaargau administrative region, Bern, 3367, Switzerland",
+    "matched_type": "village",
+    "matched_country": "Switzerland",
+    "matched_region": "Bern",
+    "geocode_status": "matched"
+  },
+  "Nushton Manor, Wiltshire, England": {
+    "geocode_status": "not_found"
+  },
+  "Nr, Elizabeth, Virginia, United States": {
+    "latitude": 36.8404257,
+    "longitude": -76.2179935,
+    "matched_place": "Elizabeth Park, Poplar Hall, Norfolk, Virginia, 23502, United States",
+    "matched_type": "neighbourhood",
+    "matched_country": "United States",
+    "matched_region": "Virginia",
+    "geocode_status": "matched"
+  },
+  "Nottoway, Amelia, Virginia, United States": {
+    "latitude": 37.2476558,
+    "longitude": -78.015559,
+    "matched_place": "Nottoway Lane, Amelia County, Virginia, 23002, United States",
+    "matched_type": "road",
+    "matched_country": "United States",
+    "matched_region": "Virginia",
+    "geocode_status": "matched"
+  },
+  "Norwalk, Fairfield, Connecticut, United States": {
+    "latitude": 41.2111039,
+    "longitude": -73.4316566,
+    "matched_place": "Norwalk River, Wilton, Western Connecticut Planning Region, Connecticut, United States",
+    "matched_type": "river",
+    "matched_country": "United States",
+    "matched_region": "Connecticut",
+    "geocode_status": "matched"
+  },
+  "Northcumberland, Northcumberland, Virginia, United States": {
+    "geocode_status": "not_found"
+  },
+  "Norfolk, Norfolk, Virginia, United States": {
+    "latitude": 36.8434901,
+    "longitude": -76.2761014,
+    "matched_place": "Norfolk, 280, Park Avenue, Brambleton, Berkley, Norfolk, Virginia, 23510, United States",
+    "matched_type": "railway",
+    "matched_country": "United States",
+    "matched_region": "Virginia",
+    "geocode_status": "matched"
+  },
+  "Norberg, Västmanland, Sweden": {
+    "latitude": 60.0864052,
+    "longitude": 15.9533232,
+    "matched_place": "Norbergs kommun, Västmanland County, Sweden",
+    "matched_type": "municipality",
+    "matched_country": "Sweden",
+    "matched_region": "",
+    "geocode_status": "matched"
+  },
+  "Niederbieber, Fulda, Hessen, Germany": {
+    "latitude": 50.5806008,
+    "longitude": 9.8027669,
+    "matched_place": "Niederbieber, Hofbieber, Landkreis Fulda, Hesse, Germany",
+    "matched_type": "village",
+    "matched_country": "Germany",
+    "matched_region": "Hesse",
+    "geocode_status": "matched"
+  },
+  "Neithrop, Banbury, Oxfordshire, Eng": {
+    "latitude": 52.0623627,
+    "longitude": -1.3536887,
+    "matched_place": "Neithrop, Cherwell District, Oxfordshire, England, OX16 0QS, United Kingdom",
+    "matched_type": "suburb",
+    "matched_country": "United Kingdom",
+    "matched_region": "England",
+    "geocode_status": "matched"
+  },
+  "Nieder Linexweiler, Germany": {
+    "geocode_status": "not_found"
+  },
+  "Newton, Queens, New York, United States": {
+    "latitude": 40.7595663,
+    "longitude": -73.9142866,
+    "matched_place": "Citi Bike - Newton Rd & 44 St, Newtown Road, Queens, Queens County, New York, 11103, United States",
+    "matched_type": "amenity",
+    "matched_country": "United States",
+    "matched_region": "New York",
+    "geocode_status": "matched"
+  },
+  "Newbury, Essex, Massachusetts, United States": {
+    "latitude": 42.7664975,
+    "longitude": -70.8458022,
+    "matched_place": "Newbury, Essex County, Massachusetts, United States",
+    "matched_type": "village",
+    "matched_country": "United States",
+    "matched_region": "Massachusetts",
+    "geocode_status": "matched"
+  },
+  "Newbourn, Suffolk, England": {
+    "latitude": 52.02649,
+    "longitude": 1.3036465,
+    "matched_place": "Newbourn Road, Bucklesham, East Suffolk, Suffolk, England, IP10 0BX, United Kingdom",
+    "matched_type": "unclassified",
+    "matched_country": "United Kingdom",
+    "matched_region": "England",
+    "geocode_status": "matched"
+  },
+  "New York, New York, United States": {
+    "latitude": 40.7127281,
+    "longitude": -74.0060152,
+    "matched_place": "New York, United States",
+    "matched_type": "city",
+    "matched_country": "United States",
+    "matched_region": "New York",
+    "geocode_status": "matched"
+  },
+  "New Sarum, Wiltshire, England": {
+    "latitude": 51.0690613,
+    "longitude": -1.7954134,
+    "matched_place": "Salisbury, Wiltshire, England, United Kingdom",
+    "matched_type": "city",
+    "matched_country": "United Kingdom",
+    "matched_region": "England",
+    "geocode_status": "matched"
+  },
+  "New Orleans, Orleans, Louisiana, United States": {
+    "latitude": 29.9574657,
+    "longitude": -90.0629493,
+    "matched_place": "New Orleans, Orleans Parish, Louisiana, United States",
+    "matched_type": "city",
+    "matched_country": "United States",
+    "matched_region": "Louisiana",
+    "geocode_status": "matched"
+  },
+  "New Haven, Connecticut, United States": {
+    "latitude": 41.3082138,
+    "longitude": -72.9250518,
+    "matched_place": "New Haven, South Central Connecticut Planning Region, Connecticut, United States",
+    "matched_type": "city",
+    "matched_country": "United States",
+    "matched_region": "Connecticut",
+    "geocode_status": "matched"
+  },
+  "New Haven County, CT": {
+    "latitude": 41.4068579,
+    "longitude": -72.907891,
+    "matched_place": "New Haven County, South Central Connecticut Planning Region, Connecticut, United States",
+    "matched_type": "historic",
+    "matched_country": "United States",
+    "matched_region": "Connecticut",
+    "geocode_status": "matched"
+  },
+  "Lunenburg, Lunenburg, Virginia, United States": {
+    "latitude": 36.958328,
+    "longitude": -78.2670462,
+    "matched_place": "Lunenburg, Lunenburg County, Virginia, United States",
+    "matched_type": "census",
+    "matched_country": "United States",
+    "matched_region": "Virginia",
+    "geocode_status": "matched"
+  },
+  "Gravesend, LI, New York, United States": {
+    "latitude": 40.5961338,
+    "longitude": -73.9739426,
+    "matched_place": "Gravesend, Brooklyn, Kings County, New York, 11223, United States",
+    "matched_type": "neighbourhood",
+    "matched_country": "United States",
+    "matched_region": "New York",
+    "geocode_status": "matched"
+  },
+  "Lunenberg County, Virgina, United States": {
+    "geocode_status": "not_found"
+  },
+  "Ipswich, Suffolk, England": {
+    "latitude": 52.0579324,
+    "longitude": 1.1528095,
+    "matched_place": "Ipswich, Suffolk, England, IP1 1DD, United Kingdom",
+    "matched_type": "town",
+    "matched_country": "United Kingdom",
+    "matched_region": "England",
+    "geocode_status": "matched"
+  },
+  "Hopkinsville, Christian, Kentucky, United States": {
+    "latitude": 36.8657852,
+    "longitude": -87.489412,
+    "matched_place": "Hopkinsville, Christian County, Kentucky, 42240, United States",
+    "matched_type": "city",
+    "matched_country": "United States",
+    "matched_region": "Kentucky",
+    "geocode_status": "matched"
+  },
+  "Hopewell and Woodberry, Bedford, Pennsylvania, United States": {
+    "geocode_status": "not_found"
+  },
+  "Hillsborough, Wake, North Carolina, United States": {
+    "latitude": 35.7915708,
+    "longitude": -78.6810031,
+    "matched_place": "Hillsborough Street, West Raleigh, Raleigh, Wake County, North Carolina, 27695, United States",
+    "matched_type": "primary",
+    "matched_country": "United States",
+    "matched_region": "North Carolina",
+    "geocode_status": "matched"
+  },
+  "Hillsborough, Chatham, North Carolina, United States": {
+    "geocode_status": "not_found"
+  },
+  "Hethersett, Norfolk, England": {
+    "latitude": 52.5996582,
+    "longitude": 1.1771333,
+    "matched_place": "Hethersett, South Norfolk, Norfolk, England, United Kingdom",
+    "matched_type": "village",
+    "matched_country": "United Kingdom",
+    "matched_region": "England",
+    "geocode_status": "matched"
+  },
+  "Herring Creek Hundred in Queen Annes Parish, Prince George's, Maryland, United States": {
+    "geocode_status": "not_found"
+  },
+  "Henrietta, Blair County, Pennsylvania, United States": {
+    "latitude": 40.2648001,
+    "longitude": -78.2972349,
+    "matched_place": "Henrietta, North Woodbury Township, Blair County, Pennsylvania, 16662, United States",
+    "matched_type": "hamlet",
+    "matched_country": "United States",
+    "matched_region": "Pennsylvania",
+    "geocode_status": "matched"
+  },
+  "Henrico, Virginia, United States": {
+    "latitude": 37.5131191,
+    "longitude": -77.3465081,
+    "matched_place": "Henrico County, Virginia, United States",
+    "matched_type": "county",
+    "matched_country": "United States",
+    "matched_region": "Virginia",
+    "geocode_status": "matched"
+  },
+  "Hempstead, Nassau, New York, United States": {
+    "latitude": 40.6736812,
+    "longitude": -73.6190736,
+    "matched_place": "Town of Hempstead, Nassau County, New York, United States",
+    "matched_type": "municipality",
+    "matched_country": "United States",
+    "matched_region": "New York",
+    "geocode_status": "matched"
+  },
+  "Head Wicomico River, Charles, Maryland, United States": {
+    "geocode_status": "not_found"
+  },
+  "Haßloch, Bad Durkheim, Rheinland-Pfalz, Germany": {
+    "latitude": 49.362976,
+    "longitude": 8.2565755,
+    "matched_place": "Haßloch, Landkreis Bad Dürkheim, Rhineland-Palatinate, 67454, Germany",
+    "matched_type": "town",
+    "matched_country": "Germany",
+    "matched_region": "Rhineland-Palatinate",
+    "geocode_status": "matched"
+  },
+  "Haverhill, Essex, Massachusetts, United States": {
+    "latitude": 42.7777829,
+    "longitude": -71.0767724,
+    "matched_place": "Haverhill, Essex County, Massachusetts, United States",
+    "matched_type": "city",
+    "matched_country": "United States",
+    "matched_region": "Massachusetts",
+    "geocode_status": "matched"
+  },
+  "Harrison, Charles, Virginia, United States": {
+    "latitude": 37.3168228,
+    "longitude": -77.223649,
+    "matched_place": "Benjamin Harrison Memorial Bridge, Roxbury Road, Jordan Point, Prince George County, Virginia, 23030, United States",
+    "matched_type": "man_made",
+    "matched_country": "United States",
+    "matched_region": "Virginia",
+    "geocode_status": "matched"
+  },
+  "Gwynedd, Montgomery, Pennsylvania, United States": {
+    "latitude": 40.2017745,
+    "longitude": -75.2551759,
+    "matched_place": "Gwynedd, Lower Gwynedd Township, Montgomery County, Pennsylvania, 19436, United States",
+    "matched_type": "hamlet",
+    "matched_country": "United States",
+    "matched_region": "Pennsylvania",
+    "geocode_status": "matched"
+  },
+  "Groton, Middlesex, Massachusetts, United States": {
+    "latitude": 42.6112242,
+    "longitude": -71.5745402,
+    "matched_place": "Groton, Middlesex County, Massachusetts, 01450, United States",
+    "matched_type": "town",
+    "matched_country": "United States",
+    "matched_region": "Massachusetts",
+    "geocode_status": "matched"
+  },
+  "Grimes, Polk, Iowa, United States": {
+    "latitude": 41.6883214,
+    "longitude": -93.7910575,
+    "matched_place": "Grimes, Webster Township, Polk County, Iowa, 50111, United States",
+    "matched_type": "town",
+    "matched_country": "United States",
+    "matched_region": "Iowa",
+    "geocode_status": "matched"
+  },
+  "Green County, Tennessee, United States": {
+    "latitude": 35.1303321,
+    "longitude": -85.2367372,
+    "matched_place": "United States Postal Service, Executive Drive, Northgate Mall, Green Hills, Chattanooga, Hamilton County, East Tennessee, Tennessee, 37343, United States",
+    "matched_type": "amenity",
+    "matched_country": "United States",
+    "matched_region": "Tennessee",
+    "geocode_status": "matched"
+  },
+  "Great Britain, Plymouth, Wales": {
+    "geocode_status": "not_found"
+  },
+  "Gravia Race Trk, Caswell, North Carolina, United States": {
+    "geocode_status": "not_found"
+  },
+  "Jackson, Indiana, United States": {
+    "latitude": 38.9023184,
+    "longitude": -86.0650856,
+    "matched_place": "Jackson County, Indiana, United States",
+    "matched_type": "county",
+    "matched_country": "United States",
+    "matched_region": "Indiana",
+    "geocode_status": "matched"
+  },
+  "Jackson, Missouri, United States": {
+    "latitude": 39.0355211,
+    "longitude": -94.3583509,
+    "matched_place": "Jackson County, Missouri, United States",
+    "matched_type": "county",
+    "matched_country": "United States",
+    "matched_region": "Missouri",
+    "geocode_status": "matched"
+  },
+  "Jackson, Washington, Indiana, United States": {
+    "latitude": 38.5974888,
+    "longitude": -86.0959835,
+    "matched_place": "South Jackson Street, Fair Acres, Salem, Washington County, Indiana, 47167, United States",
+    "matched_type": "secondary",
+    "matched_country": "United States",
+    "matched_region": "Indiana",
+    "geocode_status": "matched"
+  },
+  "Lorraine, Germany, Rheinland-Pfalz, Germany": {
+    "geocode_status": "not_found"
+  },
+  "London, St Gregory, By St Paul, England": {
+    "geocode_status": "not_found"
+  },
+  "London, Middlesex, England": {
+    "latitude": 51.5155075,
+    "longitude": -0.0747648,
+    "matched_place": "Travelodge London City, 20, Middlesex Street, Spitalfields, Whitechapel, London Borough of Tower Hamlets, Greater London, England, E1 7EZ, United Kingdom",
+    "matched_type": "tourism",
+    "matched_country": "United Kingdom",
+    "matched_region": "England",
+    "geocode_status": "matched"
+  },
+  "Liverpool, England": {
+    "latitude": 53.3933411,
+    "longitude": -2.9166389,
+    "matched_place": "Liverpool, Liverpool City Region, England, United Kingdom",
+    "matched_type": "city",
+    "matched_country": "United Kingdom",
+    "matched_region": "England",
+    "geocode_status": "matched"
+  },
+  "Little, Suffolk, England": {
+    "latitude": 52.2294057,
+    "longitude": 1.1803582,
+    "matched_place": "Sir Robert Hitcham Church of England Voluntary Aided Primary School, Little London Hill, Debenham, Mid Suffolk, Suffolk, England, IP14 6PL, United Kingdom",
+    "matched_type": "amenity",
+    "matched_country": "United Kingdom",
+    "matched_region": "England",
+    "geocode_status": "matched"
+  },
+  "Little Munden, Hertfordshire, England": {
+    "latitude": 51.8800631,
+    "longitude": -0.0596932,
+    "matched_place": "Little Munden, Dane End, East Hertfordshire, Hertfordshire, England, United Kingdom",
+    "matched_type": "suburb",
+    "matched_country": "United Kingdom",
+    "matched_region": "England",
+    "geocode_status": "matched"
+  },
+  "Lincoln County, North Carolina, United States": {
+    "latitude": 35.4866424,
+    "longitude": -81.2062724,
+    "matched_place": "Lincoln County, North Carolina, United States",
+    "matched_type": "county",
+    "matched_country": "United States",
+    "matched_region": "North Carolina",
+    "geocode_status": "matched"
+  },
+  "Lenzburg, Aargau, Switzerland": {
+    "latitude": 47.3873136,
+    "longitude": 8.1821873,
+    "matched_place": "Lenzburg, Bezirk Lenzburg, Aargau, 5600, Switzerland",
+    "matched_type": "town",
+    "matched_country": "Switzerland",
+    "matched_region": "Aargau",
+    "geocode_status": "matched"
+  },
+  "Leiterburg, Maryland, United States": {
+    "geocode_status": "not_found"
+  },
+  "Leicestershire, England": {
+    "latitude": 52.666667,
+    "longitude": -1.0,
+    "matched_place": "Leicestershire, England, United Kingdom",
+    "matched_type": "county",
+    "matched_country": "United Kingdom",
+    "matched_region": "England",
+    "geocode_status": "matched"
+  },
+  "Lebanon, New London, Connecticut, United States": {
+    "latitude": 41.5901093,
+    "longitude": -72.1590588,
+    "matched_place": "Lebanon Road, Franklin, Southeastern Connecticut Planning Region, Connecticut, 06254, United States",
+    "matched_type": "secondary",
+    "matched_country": "United States",
+    "matched_region": "Connecticut",
+    "geocode_status": "matched"
+  },
+  "Lansium, Hants, England": {
+    "geocode_status": "not_found"
+  },
+  "Lancashire, England": {
+    "latitude": 53.8611712,
+    "longitude": -2.5650945,
+    "matched_place": "Lancashire, England, United Kingdom",
+    "matched_type": "ceremonial",
+    "matched_country": "United Kingdom",
+    "matched_region": "England",
+    "geocode_status": "matched"
+  },
+  "Killingworth, Middlesex, Massachusetts, United States": {
+    "geocode_status": "not_found"
+  },
+  "Killingsworth, Middlesex, Connecticut, United States": {
+    "geocode_status": "not_found"
+  },
+  "Kibworth Harcourt, Leicestershire, England": {
+    "latitude": 52.5442128,
+    "longitude": -0.9931032,
+    "matched_place": "Kibworth Harcourt, Harborough, Leicestershire, England, LE8 0LX, United Kingdom",
+    "matched_type": "village",
+    "matched_country": "United Kingdom",
+    "matched_region": "England",
+    "geocode_status": "matched"
+  },
+  "Kent, England": {
+    "latitude": 51.2070749,
+    "longitude": 0.7210362,
+    "matched_place": "Kent, England, United Kingdom",
+    "matched_type": "ceremonial",
+    "matched_country": "United Kingdom",
+    "matched_region": "England",
+    "geocode_status": "matched"
+  },
+  "Kensington, Middlesex, England": {
+    "geocode_status": "not_found"
+  },
+  "Kelso, Roxburghshire, Scotland": {
+    "geocode_status": "not_found"
+  },
+  "Kegoughtan Parish, Elizabeth City, Virginia, United States": {
+    "geocode_status": "not_found"
+  },
+  "Kecoughtan, Elizabeth, Virginia, United States": {
+    "latitude": 37.0550954,
+    "longitude": -76.3176734,
+    "matched_place": "Kecoughtan High School, 522, Woodland Road, Elizabeth Lake Estates, Fordham, East Hampton, Hampton, Virginia, 23663, United States",
+    "matched_type": "amenity",
+    "matched_country": "United States",
+    "matched_region": "Virginia",
+    "geocode_status": "matched"
+  },
+  "Jefferson, Montgomery, Pennsylvania, United States": {
+    "latitude": 40.1196538,
+    "longitude": -75.120194,
+    "matched_place": "Abington Hospital, 1200, Old York Road, Mount Vernon Gardens, Weldon, Abington Township, Montgomery County, Pennsylvania, 19001, United States",
+    "matched_type": "amenity",
+    "matched_country": "United States",
+    "matched_region": "Pennsylvania",
+    "geocode_status": "matched"
+  },
+  "Jamestown, Virginia, United States": {
+    "latitude": 37.2089184,
+    "longitude": -76.7783003,
+    "matched_place": "Jamestown, James City County, Virginia, 23081, United States",
+    "matched_type": "locality",
+    "matched_country": "United States",
+    "matched_region": "Virginia",
+    "geocode_status": "matched"
+  },
+  "prob Lynnhaven Parish, Princess Ann, Virginia, United States": {
+    "geocode_status": "not_found"
+  }
+}

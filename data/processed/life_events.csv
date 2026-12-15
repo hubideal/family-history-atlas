@@ -1,0 +1,1707 @@
+person_id,family_id,event_type,date_raw,place_raw,source_ids,name,generation,year
+@I12023713273@,,Birth,1590,"Newbourn, Suffolk, England",,Thomas Ufford,12,1590
+@I12023713273@,@F136@,Marriage,1615,"Suffolk, England",,Thomas Ufford,12,1615
+@I12023713273@,,Death,20 Aug 1660,"Milford, New Haven, Connecticut, United States",,Thomas Ufford,12,1660
+@I12023713283@,,Birth,1594,"Aylesbury, Buckinghamshire, England",,Isabel Camp Bryan,12,1594
+@I12023713283@,@F136@,Marriage,1615,"Suffolk, England",,Isabel Camp Bryan,12,1615
+@I12023713283@,,Death,27 Dec 1660,"Milford, New Haven, Connecticut, United States",,Isabel Camp Bryan,12,1660
+@I12023722979@,,Birth,1586,"Reading, Berkshire, England",,Robert Terrell,12,1586
+@I12023722979@,@F293@,Marriage,29 Jun 1617,"Reading, Berkshire, England",,Robert Terrell,12,1617
+@I12023722979@,,Death,12 Jun 1643,"Reading, Berkshire, England",,Robert Terrell,12,1643
+@I12023722985@,,Birth,1598,"Reading, Berkshire, England",@S_2078659515@,Jane Baldwin M,12,1598
+@I12023722985@,@F293@,Marriage,29 Jun 1617,"Reading, Berkshire, England",,Jane Baldwin M,12,1617
+@I12023722985@,,Death,30 Jan 1662,"Reading, Berkshire, England",@S_2078659515@,Jane Baldwin M,12,1662
+@I12024387231@,,Birth,1575,"Reading, Berkshire, England",,Robert Baldwin,13,1575
+@I12024387231@,@F201@,Marriage,5 Oct 1590,"Reading, Berkshire, England",,Robert Baldwin,13,1590
+@I12024387231@,,Death,10 Jun 1675,"Reading, Berkshire, England",,Robert Baldwin,13,1675
+@I12024387235@,,Birth,1575,"Reading, Berkshire, England",,Jane Pegione,13,1575
+@I12024387235@,@F201@,Marriage,5 Oct 1590,"Reading, Berkshire, England",,Jane Pegione,13,1590
+@I12024387235@,,Death,1622,"Reading, Berkshire, England",,Jane Pegione,13,1622
+@I12024393115@,,Birth,1529,"Clinton, Buckinghamshire, England",,Henry Baldwin,14,1529
+@I12024393115@,,Death,1 Jun 1602,"Aston Clinton, Buckinghamshire, England",,Henry Baldwin,14,1602
+@I12024393123@,,Birth,1533,"Clinton, Buckinghamshire, England",,Alice KING,14,1533
+@I12024393123@,,Death,23 Nov 1626,"Clinton, Buckinghamshire, England",,Alice KING,14,1626
+@I12042429545@,,Death,1700,"Virginia, United States",,Timothy Redding,9,1700
+@I12042429545@,,Birth,,Wales,,Timothy Redding,9,
+@I12048623660@,,Birth,9 Nov 1679,"Oberschelden, Siegen-Wittgenstein, Nordrhein-Westfalen, Germany",,John Spilman,9,1679
+@I12048623660@,@F198@,Marriage,1714,"Rappahannock, Virginia, United States",,John Spilman,9,1714
+@I12048623660@,,Death,1727,"Germantown, Fauquier, Virginia, United States",,John Spilman,9,1727
+@I12048623671@,,Birth,1687,"Siegen, Siegen-Wittgenstein, Nordrhein-Westfalen, Germany",,Mary Elizabeth Fischbach,9,1687
+@I12048623671@,@F198@,Marriage,1714,"Rappahannock, Virginia, United States",,Mary Elizabeth Fischbach,9,1714
+@I12048623671@,,Death,1731,"Prince William, Virginia, United States",,Mary Elizabeth Fischbach,9,1731
+@I12048637857@,,Birth,1646,"Siegen, Siegen-Wittgenstein, Nordrhein-Westfalen, Germany",,Henrich Spielmann,10,1646
+@I12048637857@,,Death,3 Mar 1706,"Oberschelden, Siegen-Wittgenstein, Nordrhein-Westfalen, Germany",,Henrich Spielmann,10,1706
+@I12048637872@,,Birth,1646,"Seelbach, Limburg-Weilburg, Hessen, Germany",,Agnes Risserodt,10,1646
+@I12048637872@,,Death,11 Sep 1690,"Oberschelden, Siegen-Wittgenstein, Nordrhein-Westfalen, Germany",,Agnes Risserodt,10,1690
+@I12049257080@,,Birth,7 Jun 1635,"Hartford, Hartford, Connecticut, United States",,Samuel Wakeman,11,1635
+@I12049257080@,@F34@,Marriage,29 Oct 1656,"New Haven, New Haven, Connecticut, United States",,Samuel Wakeman,11,1656
+@I12049257080@,,Death,8 Mar 1692,"Fairfield, Fairfield, Connecticut, United States",,Samuel Wakeman,11,1692
+@I12049257109@,,Birth,1637,"St Mary Woolnoth, London, England",,Hannah Goodyear,11,1637
+@I12049257109@,@F34@,Marriage,29 Oct 1656,"New Haven, New Haven, Connecticut, United States",,Hannah Goodyear,11,1656
+@I12049257109@,,Death,8 Mar 1692,"Fairfield, Fairfield, Connecticut, United States",,Hannah Goodyear,11,1692
+@I12049263686@,,Birth,1627,"Great Britain, Plymouth, Wales",@S_1618654184@,Richard Hubbell,11,1627
+@I12049263686@,@F245@,Marriage,1651,"Fairfield, Fairfield, Connecticut, United States",,Richard Hubbell,11,1651
+@I12049263686@,,Death,23 Oct 1699,"Pequonnock, Fairfiled, Connecticut, United States",@S_1618654184@,Richard Hubbell,11,1699
+@I12049263692@,,Birth,1631,"Weymouth, Dorset, England",,Elizabeth Meigs,11,1631
+@I12049263692@,@F245@,Marriage,1651,"Fairfield, Fairfield, Connecticut, United States",,Elizabeth Meigs,11,1651
+@I12049263692@,,Death,23 Oct 1664,"Fairfield, Fairfield, Connecticut, United States",,Elizabeth Meigs,11,1664
+@I12049282680@,,Birth,29 Mar 1601,"Ribbesford, Worcestershire, England",,John Wakeman,12,1601
+@I12049282680@,,Death,1661,"Hartford, Hartford, Connecticut, United States",,John Wakeman,12,1661
+@I12049282689@,,Birth,7 Oct 1610,England,,Elizabeth Hopkins,12,1610
+@I12049282689@,,Death,1658,"New Haven, New Haven, Connecticut, United States",,Elizabeth Hopkins,12,1658
+@I12049297472@,,Birth,1598,"London, St Gregory, By St Paul, England",,Stephen GOODYEAR,12,1598
+@I12049297472@,,Death,1658,,,Stephen GOODYEAR,12,1658
+@I12049297492@,,Birth,1603,"London, Middlesex, England",,Mary Lewen,12,1603
+@I12049297492@,,Death,1646,,,Mary Lewen,12,1646
+@I12049303811@,,Birth,Jun 1598,"Bewdley, Worcestershire, England",,Richard Hubbell,12,1598
+@I12049303811@,,Death,1662,"Worcester, Worcestershire, England",,Richard Hubbell,12,1662
+@I12049303848@,,Birth,23 Apr 1593,"Bewdley, Worcestershire, England",,Sarah Wakeman,12,1593
+@I12049303848@,,Death,1662,"Worcester, Worcestershire, England",,Sarah Wakeman,12,1662
+@I12055498542@,,Birth,6 Jul 1668,"Oberkulm, Aargau, Switzerland",@S_2078659515@,Gregor Jonas Huber,10,1668
+@I12055498542@,@F168@,Marriage,1698,"Ellerstadt, Bad Durkheim, Rheinland-Pfalz, Germany",,Gregor Jonas Huber,10,1698
+@I12055498542@,,Death,23 Apr 1741,"Ellerstadt, Bad Durkheim, Rheinland-Pfalz, Germany",@S_2078659515@,Gregor Jonas Huber,10,1741
+@I12055498567@,,Birth,16 Jun 1675,"Ellerstadt, Bad Durkheim, Rheinland-Pfalz, Germany",@S_2078659515@;@S_2078659651@,Anna Maria Kruetzer,10,1675
+@I12055498567@,@F168@,Marriage,1698,"Ellerstadt, Bad Durkheim, Rheinland-Pfalz, Germany",,Anna Maria Kruetzer,10,1698
+@I12055498567@,,Death,12 Apr 1756,"Ellerstadt, Bad Durkheim, Rheinland-Pfalz, Germany",@S_2078659515@,Anna Maria Kruetzer,10,1756
+@I12055621859@,,Birth,1669,"Mainzweiler, Neunkirchen, Saarland, Germany",,Johann Phillip Metzger,9,1669
+@I12055621859@,,Death,24 Dec 1738,"Mainzweiler, Neunkirchen, Saarland, Germany",,Johann Phillip Metzger,9,1738
+@I12055621866@,,Birth,1679,"Welshbach, Saarland, Germany",,Anna Katharina Dhom,9,1679
+@I12055621866@,,Death,1707,"Nieder Linexweiler, Germany",,Anna Katharina Dhom,9,1707
+@I12096280043@,,Birth,1624,"Essex, England",,Robert Porter,12,1624
+@I12096280043@,,Death,17 Sep 1689,"Farmington, Hartford, Connecticut, United States",,Robert Porter,12,1689
+@I12096289554@,,Birth,21 Jun 1594,"Felsted, Essex, England",,John Porter,13,1594
+@I12096289554@,,Death,22 Apr 1648,"Windsor, Hartford, Connecticut, United States",,John Porter,13,1648
+@I12096289560@,,Birth,1600,"Shalford, Essex, England",,Anna White,13,1600
+@I12096289560@,,Death,11 May 1647,"Windsor, Hartford, Connecticut, United States",,Anna White,13,1647
+@I12111802381@,,Birth,1680,"Lower, Norfolk, Virginia, United States",,Dennis Capps,9,1680
+@I12111802381@,@F185@,Marriage,1703,,,Dennis Capps,9,1703
+@I12111802381@,,Death,4 Apr 1749,"Currituck, Currituck, North Carolina, United States",,Dennis Capps,9,1749
+@I12111802392@,,Birth,1684,"Virginia, United States",,Millborough LEWIS,9,1684
+@I12111802392@,@F185@,Marriage,1703,,,Millborough LEWIS,9,1703
+@I12111802392@,,Death,1732,"Currituck, Currituck, North Carolina, United States",,Millborough LEWIS,9,1732
+@I12311833311@,@F68@,Marriage,25 Feb 1800,"Priors Hardwick, Warwickshire, England",@S1612828814@,Thomas Gunn,6,1800
+@I12311859580@,@F68@,Marriage,25 Feb 1800,"Priors Hardwick, Warwickshire, England",@S1612828814@,Charlotta Bolton,6,1800
+@I12468419244@,,Birth,,"Kentucky, United States",,Smith,5,
+@I12488397434@,,Birth,5 Jan 1789,"Lincoln County, North Carolina, USA",@S_2078728354@,Charles N Edwards,6,1789
+@I12488397434@,@F211@,Marriage,1812,"Lincoln County, NC",,Charles N Edwards,6,1812
+@I12488397434@,,Residence,1814,"Lincoln County, NC",@S_1617139960@,Charles N Edwards,6,1814
+@I12488397434@,,Residence,1820,"Lincoln, North Carolina, United States",@S_2078820532@,Charles N Edwards,6,1820
+@I12488397434@,,Residence,1840,"Lawrence, Indiana, United States",@S_2079153475@,Charles N Edwards,6,1840
+@I12488397434@,,Residence,1850,"Shawswick, Lawrence, Indiana",@S_2078728354@,Charles N Edwards,6,1850
+@I12488397434@,,Death,31 May 1865,"Shawswick, Lawrence County, Indiana USA",,Charles N Edwards,6,1865
+@I12488397747@,,Birth,about 1790,"Lincoln County, NC",,Ruth Litten,6,1790
+@I12488397747@,@F211@,Marriage,1812,"Lincoln County, NC",,Ruth Litten,6,1812
+@I12488397747@,,Death,June 1829,"Sherrills Ford, Catawba, North Carolina, USA",,Ruth Litten,6,1829
+@I12511064096@,,Birth,1770,North Carolina,,William Brewer,7,1770
+@I12511064096@,@F155@,Marriage,1795,"North Carolina, United States",,William Brewer,7,1795
+@I12511064096@,,Death,1827,"Christian County, Kentucky, USA",,William Brewer,7,1827
+@I12511065098@,,Birth,1776,"Chatham County, North Carolina, USA",,Millie West,7,1776
+@I12511065098@,@F155@,Marriage,1795,"North Carolina, United States",,Millie West,7,1795
+@I12511065098@,,Death,1827,"Christian County, Kentucky, USA",,Millie West,7,1827
+@I12511065906@,,Birth,1736,"Virginia, USA",,James Brewer,8,1736
+@I12511065906@,,Death,1816,,,James Brewer,8,1816
+@I12511067503@,,Birth,1735,"Chatham Co./Granville Co., North Carolina",,Thomas West III,8,1735
+@I12511067503@,,Residence,1755,"Granville County, NC",@S_1617139960@,Thomas West III,8,1755
+@I12511067503@,@F87@,Marriage,Aug 1774,"Chatham, North Carolina, United States",,Thomas West III,8,1774
+@I12511067503@,,Residence,1800,"Hillsborough, Chatham, North Carolina",@S_2078829948@,Thomas West III,8,1800
+@I12511067503@,,Residence,1810,"Hopkinsville, Christian, Kentucky, United States",@S_1617695056@,Thomas West III,8,1810
+@I12511067503@,,Residence,1820,"Christian, Kentucky, United States",@S_2078820532@,Thomas West III,8,1820
+@I12511067503@,,Death,26 Nov 1821,"Christian County, Kentucky",,Thomas West III,8,1821
+@I12511067503@,,Residence,,"VA, United States",@S_2078728276@,Thomas West III,8,
+@I12511069247@,,Birth,1739,"North Carolina, United States",,Lucy Hall,8,1739
+@I12511069247@,@F87@,Marriage,Aug 1774,"Chatham, North Carolina, United States",,Lucy Hall,8,1774
+@I12511069247@,,Death,1821,"Kentucky, United States",,Lucy Hall,8,1821
+@I12763301404@,,Birth,3 Jun 1664,"Rowley, Essex, Massachusetts, United States",@S_1618653122@,George Phillips,11,1664
+@I12763301404@,@F270@,Marriage,1697,"Newtown, Queens, New York, United States",,George Phillips,11,1697
+@I12763301404@,,Death,3 Apr 1739,"Long Island City, Queens, New York, United States",@S_1618653122@,George Phillips,11,1739
+@I12763301409@,,Birth,19 Mar 1673,"Queens, Queens, New York, United States",,Sarah Hallett,11,1673
+@I12763301409@,@F270@,Marriage,1697,"Newtown, Queens, New York, United States",,Sarah Hallett,11,1697
+@I12763301409@,,Death,12 Apr 1730,"Brookhaven, Suffolk, New York, United States",,Sarah Hallett,11,1730
+@I12763303796@,,Birth,22 Dec 1624,"Boxford, Essex, Massachusetts, United States",@S_1618653122@,Samuel Phillips,12,1624
+@I12763303796@,@F323@,Marriage,Oct 1651,"Rowley, Essex, Massachusetts, United States",,Samuel Phillips,12,1651
+@I12763303796@,,Death,22 Apr 1696,"Rowley, Essex, Massachusetts, United States",@S_1618653122@,Samuel Phillips,12,1696
+@I12763303798@,,Birth,1629,"Reydon, Suffolk, England",@S_1618653122@,Sarah Appleton,12,1629
+@I12763303798@,@F323@,Marriage,Oct 1651,"Rowley, Essex, Massachusetts, United States",,Sarah Appleton,12,1651
+@I12763303798@,,Death,15 Jul 1714,"Rowley, Essex, Massachusetts, United States",@S_1618653122@,Sarah Appleton,12,1714
+@I12763307374@,,Birth,4 May 1593,"St Martins, Norfolk, England",@S_1618653122@,George Phillips,13,1593
+@I12763307374@,@F166@,Marriage,1624,"Watertown, Middlesex, Massachusetts, United States",,George Phillips,13,1624
+@I12763307374@,,Death,1 Jul 1644,"Watertown, Middlesex, Massachusetts, United States",@S_1618653122@,George Phillips,13,1644
+@I12763307376@,,Birth,28 Oct 1603,"1652399, Somerset, England",,Elizabeth Sargent,13,1603
+@I12763307376@,@F166@,Marriage,1624,"Watertown, Middlesex, Massachusetts, United States",,Elizabeth Sargent,13,1624
+@I12763307376@,,Death,21 Jun 1630,"Haverhill, Essex, Massachusetts, United States",,Elizabeth Sargent,13,1630
+@I12763309360@,,Birth,17 Jun 1565,"Teignhead, Devon, England",,Christopher Phillips,14,1565
+@I12763309360@,,Death,3 Feb 1621,"St Martins, Norfolk, England",,Christopher Phillips,14,1621
+@I12763309363@,,Birth,17 May 1568,"Earls Colne, Essex, England",,Agnes Abram,14,1568
+@I12763309363@,,Death,1613,"1670198, Lincolnshire, England",,Agnes Abram,14,1613
+@I12763315517@,,Birth,6 May 1666,"Middletown, Middlesex, Connecticut, United States",,Thomas Miller,10,1666
+@I12763315517@,,Death,24 Sep 1727,"Middletown, Middlesex, Connecticut, United States",,Thomas Miller,10,1727
+@I12763315519@,,Birth,5 Feb 1671,"Amesbury, Essex, Massachusetts, United States",,Mary Rowell,10,1671
+@I12763315519@,,Death,3 Apr 1735,"Amesbury, Essex, Massachusetts, United States",,Mary Rowell,10,1735
+@I12763323225@,,Birth,1681,"Clinton, Dutchess, New York, United States",,John Green,11,1681
+@I12763323225@,,Death,1757,"prob Crum Elbow, Dutchess, New York, United States",,John Green,11,1757
+@I12763323228@,,Birth,1670,,,Elizabeth Tobias,11,1670
+@I12763323228@,,Death,,"Dutchess, New York, United States",,Elizabeth Tobias,11,
+@I12763325096@,,Birth,1575,"1652399, Somerset, England",,Richard Sargent,14,1575
+@I12763325096@,,Death,Mar 1675,"1652399, Somerset, England",,Richard Sargent,14,1675
+@I12763325098@,,Birth,1580,"1652399, Somerset, England",,Katherine Stevens,14,1580
+@I12763325098@,,Death,26 Mar 1609,"1652399, Somerset, England",,Katherine Stevens,14,1609
+@I12763332890@,,Birth,13 Aug 1586,"Little, Suffolk, England",,Samuel APPLETON,13,1586
+@I12763332890@,,Death,10 Jun 1670,"Rowley, Essex, Massachusetts, United States",,Samuel APPLETON,13,1670
+@I12763332892@,,Birth,1587,"Preston, Suffolk, England, England",,Judith EVERARD,13,1587
+@I12763332892@,,Death,1630,"Rowley, Essex, Massachusetts, United States",,Judith EVERARD,13,1630
+@I12763335463@,,Birth,Oct 1648,"Long Island City, Queens, New York, United States",,William Hallett,12,1648
+@I12763335463@,@F336@,Marriage,Dec 1669,"Queens, Queens, New York, United States",,William Hallett,12,1669
+@I12763335463@,,Death,18 Aug 1729,"Long Island City, Queens, New York, United States",,William Hallett,12,1729
+@I12763335464@,,Birth,3 Aug 1650,"Flushing, Queens, New York, United States",,Sarah Woolsey,12,1650
+@I12763335464@,@F336@,Marriage,Dec 1669,"Queens, Queens, New York, United States",,Sarah Woolsey,12,1669
+@I12763335464@,,Death,18 Aug 1727,"Long Island City, Queens, New York, United States",,Sarah Woolsey,12,1727
+@I12763336853@,,Birth,1616,"Bridgeport, Dorset, England",,William HALLETT,13,1616
+@I12763336853@,,Death,1706,"Newton, Queens, New York, United States",,William HALLETT,13,1706
+@I12763336854@,,Birth,21 Jan 1610,"1677057, Suffolk, England",,ELIZABETH Fones,13,1610
+@I12763336854@,,Death,1673,"Newtown, Queens, New York, United States",,ELIZABETH Fones,13,1673
+@I12763345354@,,Birth,1662,"Niederbieber, Fulda, Hessen, Germany",,Hans Wilm Puderbach,9,1662
+@I12763345354@,,Death,,Germany,,Hans Wilm Puderbach,9,
+@I12763345357@,,Birth,1664,"Niederaden, Unna, Nordrhein-Westfalen, Germany",,Catharina Ditz,9,1664
+@I12763345357@,,Death,1734,"Niederaden, Unna, Nordrhein-Westfalen, Germany",,Catharina Ditz,9,1734
+@I12763357306@,,Birth,1552,"Reading, Berkshire, England",,William Tyrell,13,1552
+@I12763357306@,,Death,1595,"Reading, Berkshire, England",,William Tyrell,13,1595
+@I12763357308@,,Birth,1560,"Stewkley, Buckinghamshire, England",,Margaret Richmond,13,1560
+@I12763357308@,,Death,Aug 1595,"Reading, Berkshire, England",,Margaret Richmond,13,1595
+@I12763366663@,,Birth,1560,"Suffolk, England",,Thomas Ufford,13,1560
+@I12763366663@,,Death,1593,"Milford, New Haven, Connecticut, United States",,Thomas Ufford,13,1593
+@I12763366664@,,Birth,1560,"Milford, New Haven, Connecticut, United States",,Elizabeth Ufford,13,1560
+@I12763381901@,,Birth,1544,"Shrewsbury, Shropshire, England",,William Tyler,13,1544
+@I12763381901@,@F38@,Marriage,Apr 1571,"Shrewsbury, Shropshire, England",,William Tyler,13,1571
+@I12763381901@,,Death,1614,"Munslow, Shropshire, England",,William Tyler,13,1614
+@I12763381902@,,Birth,1545,"Shrewsbury, Shropshire, England",,Margaret Braine,13,1545
+@I12763381902@,@F38@,Marriage,Apr 1571,"Shrewsbury, Shropshire, England",,Margaret Braine,13,1571
+@I12763381902@,,Death,,"Munslow, Shropshire, England",,Margaret Braine,13,
+@I12763385860@,,Birth,1522,"St Clement Danes, London, England",,Thomas Tyler,14,1522
+@I12763385860@,@F80@,Marriage,1541,"1679886, Wiltshire, England",,Thomas Tyler,14,1541
+@I12763385860@,,Death,1592,"Shropshire, England",,Thomas Tyler,14,1592
+@I12763385863@,,Birth,1524,"1679886, Wiltshire, England",,Alyce Hulbert,14,1524
+@I12763385863@,@F80@,Marriage,1541,"1679886, Wiltshire, England",,Alyce Hulbert,14,1541
+@I12763385863@,,Death,1566,"St Ann Blackfriars, London, England",,Alyce Hulbert,14,1566
+@I12763386919@,,Birth,1490,"1679886, Wiltshire, England",,William Hulbert,15,1490
+@I12763386919@,@F90@,Marriage,1543,"Bratton, Wiltshire, England",,William Hulbert,15,1543
+@I12763386919@,,Death,1549,"1679886, Wiltshire, England",,William Hulbert,15,1549
+@I12763386923@,,Birth,1510,"1679886, Wiltshire, England",,Burleigh,15,1510
+@I12763386923@,@F90@,Marriage,1543,"Bratton, Wiltshire, England",,Burleigh,15,1543
+@I12763386923@,,Death,,England,,Burleigh,15,
+@I12763387998@,,Birth,1501,"Fletching, Sussex, England",,Davy Tyler,15,1501
+@I12763387998@,,Death,1543,"Cranbrook, Kent, England",,Davy Tyler,15,1543
+@I12763389055@,,Birth,1483,"Fletching, Sussex, England",,Nicholas Tyler,16,1483
+@I12763389055@,,Death,7 Mar 1557,"Fletching, Sussex, England",,Nicholas Tyler,16,1557
+@I12763390450@,,Birth,1450,"Surrey, England",,John Hurlbatt,16,1450
+@I12763390450@,,Death,1506,"West, Wiltshire, England",,John Hurlbatt,16,1506
+@I12763390451@,,Birth,1460,"1677527, Surrey, England",,Hurlbatte,16,1460
+@I12763390451@,,Death,1545,,,Hurlbatte,16,1545
+@I12763449506@,,Birth,,"Tennessee, USA",,Rachel Berger,6,
+@I12763987155@,,Birth,1728,"Surry, Surry, Virginia, United States",,Daniel Duncan,8,1728
+@I12763987155@,,Death,Mar or Dec 1781,"Caswell, North Carolina, United States",,Daniel Duncan,8,1781
+@I12763987155@,,Residence,,"VA, United States",@S_2078728276@,Daniel Duncan,8,
+@I12763987160@,,Birth,1735,"Virginia, United States",,Mary Capehart Anderson,8,1735
+@I12763987160@,,Death,Sep 1796,"Person, North Carolina, United States",,Mary Capehart Anderson,8,1796
+@I12763988959@,,Birth,1700,"Albemarle Parrish, Surry, Virginia, United States",,David Duncan,9,1700
+@I12763988959@,@F279@,Marriage,1720,"Surry, Surry, Virginia, United States",,David Duncan,9,1720
+@I12763988959@,,Death,9 Apr 1745,"Albemarle Parrish, Surry, Virginia, United States",,David Duncan,9,1745
+@I12763988960@,,Birth,1690,,,Elizabeth,9,1690
+@I12763988960@,@F279@,Marriage,1720,"Surry, Surry, Virginia, United States",,Elizabeth,9,1720
+@I12763988960@,,Death,1744,,,Elizabeth,9,1744
+@I12768575927@,,Birth,1675,"London, London, England",,Richard Duckett,10,1675
+@I12768575927@,@F66@,Marriage,26 Jan 1699,"All Hallows Parish, Anne Arundel, Maryland, United States",,Richard Duckett,10,1699
+@I12768575927@,,Death,29 Oct 1733,"Prince George's, Maryland, United States",@S_2081284718@,Richard Duckett,10,1733
+@I12768575931@,,Birth,5 Jan 1681,"South River, Anne Arundel, Maryland, United States",@S_2080784115@;@S_2080784115@,Charity Jacob,10,1681
+@I12768575931@,@F66@,Marriage,26 Jan 1699,"All Hallows Parish, Anne Arundel, Maryland, United States",,Charity Jacob,10,1699
+@I12768575931@,,Death,7 May 1741,"Prince George's, Maryland, United States",,Charity Jacob,10,1741
+@I12768580035@,,Birth,23 May 1624,"Corsham, Wiltshire, England",,William Duckett,11,1624
+@I12768580035@,@F82@,Marriage,1670,England,,William Duckett,11,1670
+@I12768580035@,,Death,1 Nov 1686,"Corsham, Wiltshire, England",,William Duckett,11,1686
+@I12768580036@,,Birth,1655,"Kensington, Middlesex, England",,Elizabeth Henshaw,11,1655
+@I12768580036@,@F82@,Marriage,1670,England,,Elizabeth Henshaw,11,1670
+@I12768580036@,,Death,1680,England,,Elizabeth Henshaw,11,1680
+@I12768582354@,,Birth,28 Dec 1628,"Dover, Kent, England",@S_1618061894@,John JACOB,11,1628
+@I12768582354@,,Arrival,1665,Maryland,@S_2091941883@,John JACOB,11,1665
+@I12768582354@,@F325@,Marriage,1 Mar 1674,"Anne Arundel, Maryland, United States",,John JACOB,11,1674
+@I12768582354@,,Death,29 Oct 1726,"All Hallows, Anne Arundel, Maryland, United States",@S_1618061894@,John JACOB,11,1726
+@I12768582357@,,Birth,1661,"Anne Arundel, Maryland, United States",,Anne Cheney,11,1661
+@I12768582357@,@F325@,Marriage,1 Mar 1674,"Anne Arundel, Maryland, United States",,Anne Cheney,11,1674
+@I12768582357@,,Death,29 Apr 1730,"South River Hundred, Anne Arundel, Maryland, United States",,Anne Cheney,11,1730
+@I12768585314@,,Birth,14 Jun 1616,"St Johns, London, England",,Richard Cheney,12,1616
+@I12768585314@,,Death,6 Mar 1685,"Anne Arundel, Maryland, United States",,Richard Cheney,12,1685
+@I12768585317@,,Birth,1630,"Exeter, Devon, England",,Mary Charity WOOD,12,1630
+@I12768585317@,,Death,1668,"Anne Arundel, Maryland, United States",,Mary Charity WOOD,12,1668
+@I12768587987@,,Birth,1603,"Dover, Kent, England",,Richard Jacob,12,1603
+@I12768587987@,@F169@,Marriage,13 Apr 1626,"Dover, Kent, England",,Richard Jacob,12,1626
+@I12768587987@,,Death,1653,"Dover, Kent, England",,Richard Jacob,12,1653
+@I12768587990@,,Birth,1604,"Dover, Kent, England",,Catherine Jarret,12,1604
+@I12768587990@,@F169@,Marriage,13 Apr 1626,"Dover, Kent, England",,Catherine Jarret,12,1626
+@I12768587990@,,Death,1653,"Dover, Kent, England",,Catherine Jarret,12,1653
+@I12768597653@,,Birth,1580,"Calstone Wellington, Wiltshire, England",,John DUCKETT,12,1580
+@I12768597653@,,Death,Oct 1648,"Colne, Huntingdonshire, England",,John DUCKETT,12,1648
+@I12768597654@,,Birth,1587,"Colford, Glouchester Co, England",,Jane WINTER,12,1587
+@I12768597654@,,Death,1627,England,,Jane WINTER,12,1627
+@I12768600104@,,Birth,1529,"County, Wiltshire, England",,Stephen DUCKETT,13,1529
+@I12768600104@,@F126@,Marriage,12 Jul 1575,"Flintham, Nottinghamshire, England",,Stephen DUCKETT,13,1575
+@I12768600104@,,Death,8 May 1591,"Calston, Wiltshire, England",,Stephen DUCKETT,13,1591
+@I12768600106@,,Birth,1557,"County, Wiltshire, England",,Anne Baskerville,13,1557
+@I12768600106@,@F126@,Marriage,12 Jul 1575,"Flintham, Nottinghamshire, England",,Anne Baskerville,13,1575
+@I12768600106@,,Death,1620,"Calston, Wiltshire, England",,Anne Baskerville,13,1620
+@I12768602739@,,Birth,12 Mar 1560,"Dover, Kent, England",,John Jacob,13,1560
+@I12768602739@,@F302@,Marriage,22 Jan 1586,"Canterbury, Kent, England",,John Jacob,13,1586
+@I12768602739@,,Death,12 Mar 1627,"Dover, Kent, England",,John Jacob,13,1627
+@I12768602740@,,Birth,1570,"Dover, Kent, England",,Joan Lucas,13,1570
+@I12768602740@,@F302@,Marriage,22 Jan 1586,"Canterbury, Kent, England",,Joan Lucas,13,1586
+@I12768602740@,,Death,1591,"Kent, England",,Joan Lucas,13,1591
+@I12768604390@,,Birth,1544,"Mariner, Merchant, Jurate",,Robert Jacobs,14,1544
+@I12768604390@,@F192@,Marriage,1560,,,Robert Jacobs,14,1560
+@I12768604390@,,Death,1628,"Mariner, Jurate",,Robert Jacobs,14,1628
+@I12768604392@,,Birth,1545,,,Alice Jacobs,14,1545
+@I12768604392@,@F192@,Marriage,1560,,,Alice Jacobs,14,1560
+@I12768604392@,,Death,,England,,Alice Jacobs,14,
+@I12768628166@,,Birth,1696,"Maryland, United States",,Abraham Lakin,9,1696
+@I12768628166@,@F85@,Marriage,10 Oct 1717,"St Barnabas, Prince George's, Maryland, United States",,Abraham Lakin,9,1717
+@I12768628166@,,Death,28 Aug 1745,"Prince George, Maryland, United States",,Abraham Lakin,9,1745
+@I12768628167@,,Birth,10 Jun 1699,"Prince George's, Maryland, United States",,Martha Lee,9,1699
+@I12768628167@,@F85@,Marriage,10 Oct 1717,"St Barnabas, Prince George's, Maryland, United States",,Martha Lee,9,1717
+@I12768628167@,,Death,26 Nov 1744,"Prince George's, Maryland, United States",,Martha Lee,9,1744
+@I12768633167@,,Birth,1669,"Massachusetts, United States",,Joseph Lakin,10,1669
+@I12768633167@,,Death,1 Apr 1747,"Groton, Middlesex, Massachusetts, United States",,Joseph Lakin,10,1747
+@I12768633169@,,Birth,29 Jan 1657,"Alderwaisaire, Staffordshire, England",,Hannah Lakin,10,1657
+@I12768633169@,,Death,1739,"Solebury, Bucks, Pennsylvania, United States",,Hannah Lakin,10,1739
+@I12768634659@,,Birth,1680,"Marlboro, Prince George's, Maryland, United States",,James Hook,9,1680
+@I12768634659@,,Death,1738,"Prince George's, Maryland, United States",,James Hook,9,1738
+@I12768634661@,,Birth,1680,"Jefferson, Frederick, Maryland, United States",,margaret thrasher,9,1680
+@I12768634661@,,Death,1738,"Prince George's, Maryland, United States",,margaret thrasher,9,1738
+@I12768639178@,,Birth,1651,,,Richard Ashman,9,1651
+@I12768639178@,,Death,11 May 1698,"Charles, Maryland, United States",,Richard Ashman,9,1698
+@I12768639180@,,Birth,1650,,,Ann,9,1650
+@I12768639180@,,Death,1717,"Charles, Maryland, United States",,Ann,9,1717
+@I12768652081@,,Birth,23 Sep 1660,"Muessen, Hassensieger, Nordrhein-Westfalen, Germany",,Hans Jacob Merten,9,1660
+@I12768652081@,@F208@,Marriage,22 Oct 1687,"Siegen, Siegen-Wittgenstein, Nordrhein-Westfalen, Germany",,Hans Jacob Merten,9,1687
+@I12768652081@,,Death,26 Aug 1693,"Muessen, Hassensieger, Nordrhein-Westfalen, Germany",,Hans Jacob Merten,9,1693
+@I12768652082@,,Birth,21 May 1667,"Siegen, Siegen-Wittgenstein, Nordrhein-Westfalen, Germany",,Anna Barbara Wurmbach,9,1667
+@I12768652082@,@F208@,Marriage,22 Oct 1687,"Siegen, Siegen-Wittgenstein, Nordrhein-Westfalen, Germany",,Anna Barbara Wurmbach,9,1687
+@I12768652082@,,Death,10 Mar 1741,"Siegen, Siegen-Wittgenstein, Nordrhein-Westfalen, Germany",,Anna Barbara Wurmbach,9,1741
+@I12768653558@,,Birth,1634,"Notzingen, Esslingen, Baden-Wuerttemberg, Germany",,Jacob Merten,10,1634
+@I12768653558@,,Death,19 Oct 1669,"Notzingen, Esslingen, Baden-Wuerttemberg, Germany",,Jacob Merten,10,1669
+@I12768653559@,,Birth,1638,"Siegen, Siegen-Wittgenstein, Nordrhein-Westfalen, Germany",,Margrethe Eichen,10,1638
+@I12768653559@,,Death,1 Sep 1693,"Muesen, Germany",,Margrethe Eichen,10,1693
+@I12768664469@,,Birth,8 March 1699,"Piscataway, Prince George's, Maryland, United States",@S_2080784115@;@S_2078659651@,William Nathan Prather,9,1699
+@I12768664469@,@F247@,Marriage,1724,"Prince George's, Maryland, United States",,William Nathan Prather,9,1724
+@I12768664469@,,Death,20 Sep 1780,"Prince George's, Maryland, United States",,William Nathan Prather,9,1780
+@I12768664470@,,Birth,1707,"Prince George's, Maryland, United States",@S_2078659651@,Martha Prather,9,1707
+@I12768664470@,@F247@,Marriage,1724,"Prince George's, Maryland, United States",,Martha Prather,9,1724
+@I12768664470@,,Death,1780,"Prince George, Maryland, United States",,Martha Prather,9,1780
+@I12768666652@,,Birth,28 Mar 1712,"South River, Anne Arundel, Maryland, United States",,John Aldridge,9,1712
+@I12768666652@,@F106@,Marriage,1739,"Prince George's, Maryland, United States",,John Aldridge,9,1739
+@I12768666652@,,Death,1752,"Prince George's, Maryland, United States",,John Aldridge,9,1752
+@I12768666653@,,Birth,1714,"South River, Anne Arundel, Maryland, United States",,Eleanor,9,1714
+@I12768666653@,@F106@,Marriage,1739,"Prince George's, Maryland, United States",,Eleanor,9,1739
+@I12768666653@,,Death,1760,"Prince George's, Maryland, United States",,Eleanor,9,1760
+@I12768668022@,,Birth,5 Nov 1680,"All Hallows Parish, Anne Arundel, Maryland, United States",,Thomas Aldridge,10,1680
+@I12768668022@,@F48@,Marriage,15 Jul 1702,"All Hallows Parish, Anne Arundel, Maryland, United States",,Thomas Aldridge,10,1702
+@I12768668022@,,Death,15 Jul 1703,"All Hollows Parish, Anne Arundel, Maryland, United States",,Thomas Aldridge,10,1703
+@I12768668025@,,Birth,5 Nov 1680,"South River, Anne Arundel, Maryland, United States",,Elizabeth Purdy,10,1680
+@I12768668025@,@F48@,Marriage,15 Jul 1702,"All Hallows Parish, Anne Arundel, Maryland, United States",,Elizabeth Purdy,10,1702
+@I12768668025@,,Death,10 Feb 1723,"All Hallows Parish, Anne Arundel, Maryland, United States",,Elizabeth Purdy,10,1723
+@I12769486259@,,Birth,1718,"Chatham, North Carolina, United States",,Thomas Oliphant West,9,1718
+@I12769486259@,@F69@,Marriage,1734,"North Carolina, United States",,Thomas Oliphant West,9,1734
+@I12769486259@,,Death,11 Feb 1808,"Chatham, North Carolina, United States",,Thomas Oliphant West,9,1808
+@I12769486262@,,Birth,1722,"Virginia, United States",,Catherine Katy Easting,9,1722
+@I12769486262@,@F69@,Marriage,1734,"North Carolina, United States",,Catherine Katy Easting,9,1734
+@I12769486262@,,Death,,"Chatham, North Carolina, United States",,Catherine Katy Easting,9,
+@I12769487809@,,Birth,1669,"West Point, King William, Virginia, United States",,Thomas Oliphant West,10,1669
+@I12769487809@,@F269@,Marriage,20 Aug 1703,"King William, King William, Virginia, United States",,Thomas Oliphant West,10,1703
+@I12769487809@,,Death,23 Dec 1740,"New Kent, New Kent, Virginia, United States",,Thomas Oliphant West,10,1740
+@I12769487810@,,Birth,1670,"King William, King William, Virginia, United States",,Agnes Ester Burton,10,1670
+@I12769487810@,@F269@,Marriage,20 Aug 1703,"King William, King William, Virginia, United States",,Agnes Ester Burton,10,1703
+@I12769487810@,,Death,1720,"King William, King William, Virginia, United States",,Agnes Ester Burton,10,1720
+@I12769491137@,,Birth,6 Jun 1632,"York River, New Kent, Virginia, United States",@S_2091755359@;@S_2091755359@;@S_2080784115@;@S_2078659651@;@S_2078659651@,John West,11,1632
+@I12769491137@,@F178@,Marriage,4 Nov 1664,"Accomack, Virginia, United States",,John West,11,1664
+@I12769491137@,,Death,15 Nov 1689,"West Point, Gloucester, Virginia, United States",@S_2091755359@,John West,11,1689
+@I12769491140@,,Birth,8 Feb 1636,"West Point, King William, Virginia, United States",,Ursula Unity Croshaw,11,1636
+@I12769491140@,@F178@,Marriage,4 Nov 1664,"Accomack, Virginia, United States",,Ursula Unity Croshaw,11,1664
+@I12769491140@,,Death,20 Apr 1669,"New Kent, New Kent, Virginia, United States",,Ursula Unity Croshaw,11,1669
+@I12769493043@,,Birth,14 Dec 1590,"Testwood, Wiltshire, England",@S_2078659515@;@S_2078659651@;@S_1617139590@,John West,12,1590
+@I12769493043@,,Residence,1607,"Virginia Colony, VA",@S_1617139350@,John West,12,1607
+@I12769493043@,@F115@,Marriage,1613,"Hants, England",,John West,12,1613
+@I12769493043@,,Residence,1623,"Virginia Colony, VA",@S_1617139350@,John West,12,1623
+@I12769493043@,,Arrival,1624,"Jamestown, Virginia",@S_2091941883@,John West,12,1624
+@I12769493043@,,Death,1659,"West Point, King William, Virginia, United States",@S_2078659515@;@S_1617139590@,John West,12,1659
+@I12769493043@,,Residence,,USA,@S_1617139365@,John West,12,
+@I12769493045@,,Birth,1600,"Westover, Pittsylvania, Virginia, United States",,Anne Claiborne,12,1600
+@I12769493045@,@F115@,Marriage,1613,"Hants, England",,Anne Claiborne,12,1613
+@I12769493045@,,Death,10 Apr 1667,"Williamsberg, James City, Virginia, United States",,Anne Claiborne,12,1667
+@I12769494747@,,Birth,1555,"Sussex, England",@S_2078659515@,Thomas West,13,1555
+@I12769494747@,,Death,24 Mar 1602,"Wherwell, Hampshire, England",@S_2078659515@,Thomas West,13,1602
+@I12769494748@,,Birth,1555,"Stanford, Berkshire, England",,Anne Knollys,13,1555
+@I12769494748@,,Death,30 Aug 1608,"Lansium, Hants, England",,Anne Knollys,13,1608
+@I12772057883@,,Birth,1750,"Caroline, Virginia, United States",,Jared James,8,1750
+@I12772057883@,,Death,1815,"Rye Valley, Smyth, Virginia, United States",,Jared James,8,1815
+@I12772057884@,,Birth,1751,"Montgomery, Virginia, United States",,Nancy Walker,8,1751
+@I12772057884@,,Death,1850,"Smyth, Virginia, United States",,Nancy Walker,8,1850
+@I12772077393@,,Birth,1569,"Salisbury, Wiltshire, England",,Robert Eyre,13,1569
+@I12772077393@,,Death,8 Aug 1638,"Sarum, Wiltshire, England",,Robert Eyre,13,1638
+@I12772077396@,,Birth,19 Aug 1576,"1652399, Somerset, England",,Anne Still,13,1576
+@I12772077396@,,Death,26 Feb 1607,England,,Anne Still,13,1607
+@I12772082011@,,Birth,29 Feb 1612,"Bradford, Dorset, England",,John Meigs,12,1612
+@I12772082011@,,Death,4 Jan 1671,"Killingsworth, Middlesex, Connecticut, United States",,John Meigs,12,1671
+@I12772082015@,,Birth,29 Feb 1612,"Weymouth, Dorset, England",,Tomasine Fry,12,1612
+@I12772082015@,,Death,4 Jan 1672,"Killingworth, Middlesex, Massachusetts, United States",,Tomasine Fry,12,1672
+@I12772611511@,,Birth,1620,"Fairfield, Fairfield, Connecticut, United States",,Isaac Nichols,12,1620
+@I12772611511@,@F94@,Marriage,25 Feb 1646,"Stratford, Fairfield, Connecticut, United States",,Isaac Nichols,12,1646
+@I12772611511@,,Death,1695,"Stratford, Fairfield, Connecticut, United States",,Isaac Nichols,12,1695
+@I12772611517@,,Birth,1646,"Stratford, Fairfield, Connecticut, United States",,Marjorie Margaret Washburn,12,1646
+@I12772611517@,@F94@,Marriage,25 Feb 1646,"Stratford, Fairfield, Connecticut, United States",,Marjorie Margaret Washburn,12,1646
+@I12772611517@,,Death,1675,"Stratford, Fairfield, Connecticut, United States",,Marjorie Margaret Washburn,12,1675
+@I12772618471@,,Birth,15 Dec 1678,"Norwich, New London, Connecticut, United States",,John Armstrong,10,1678
+@I12772618471@,@F161@,Marriage,18 Jan 1710,"Norwich, New London, Connecticut, United States",,John Armstrong,10,1710
+@I12772618471@,,Death,31 Mar 1757,"Norwich, New London, Connecticut, United States",,John Armstrong,10,1757
+@I12772618475@,,Birth,16 Oct 1691,"Norwich, New London, Connecticut, United States",,Ann Worth,10,1691
+@I12772618475@,@F161@,Marriage,18 Jan 1710,"Norwich, New London, Connecticut, United States",,Ann Worth,10,1710
+@I12772618475@,,Death,3 Mar 1757,"Norwich, New London, Connecticut, United States",,Ann Worth,10,1757
+@I12772619715@,,Birth,1648,"Norwich, New London, Connecticut, United States",,Benjamin ARMSTRONG,11,1648
+@I12772619715@,@F58@,Marriage,1674,"Norwich, New London, Connecticut, United States",,Benjamin ARMSTRONG,11,1674
+@I12772619715@,,Death,10 Jan 1717,"Norwich, New London, Connecticut, United States",,Benjamin ARMSTRONG,11,1717
+@I12772619716@,,Birth,1652,"Norwich, New London, Connecticut, United States",,Rachel BLANCHE,11,1652
+@I12772619716@,@F58@,Marriage,1674,"Norwich, New London, Connecticut, United States",,Rachel BLANCHE,11,1674
+@I12772619716@,,Death,1686,"Norwich, New London, Connecticut, United States",,Rachel BLANCHE,11,1686
+@I12772621076@,,Birth,1622,"Westerly, Washington, Rhode Island, United States",,Jonathan ARMSTRONG,12,1622
+@I12772621076@,,Death,1701,"Roxbury, Suffolk, Massachusetts, United States",,Jonathan ARMSTRONG,12,1701
+@I12772621078@,,Birth,1626,"Westerly, Washington, Rhode Island, United States",,Martha Armstrong,12,1626
+@I12772621078@,,Death,Dec 1709,"Roxbury, Suffolk, Massachusetts, United States",,Martha Armstrong,12,1709
+@I12772626325@,,Birth,1660,"Boston, Suffolk, Massachusetts, United States",,James Worth,11,1660
+@I12772626325@,@F268@,Marriage,17 Mar 1686,"Boston, Suffolk, Massachusetts, United States",,James Worth,11,1686
+@I12772626325@,,Death,1725,"Boston, Suffolk, Massachusetts, United States",,James Worth,11,1725
+@I12772626326@,,Birth,1664,"Boston, Suffolk, Massachusetts, United States",,Elizabeth Worth,11,1664
+@I12772626326@,@F268@,Marriage,17 Mar 1686,"Boston, Suffolk, Massachusetts, United States",,Elizabeth Worth,11,1686
+@I12772626326@,,Death,1725,"Lebanon, New London, Connecticut, United States",,Elizabeth Worth,11,1725
+@I12772627497@,,Birth,1627,"Washfield, Devon, England",,Lionel Worth,12,1627
+@I12772627497@,@F144@,Marriage,1647,"Salisbury, Essex, Massachusetts, United States",,Lionel Worth,12,1647
+@I12772627497@,,Death,29 Jun 1667,"Newbury, Essex, Massachusetts, United States",,Lionel Worth,12,1667
+@I12772627501@,,Birth,1 Sep 1622,"Bocking, Essex, England",,Susannah Whipple,12,1622
+@I12772627501@,@F144@,Marriage,1647,"Salisbury, Essex, Massachusetts, United States",,Susannah Whipple,12,1647
+@I12772627501@,,Death,10 Aug 1692,"Salisbury, Essex, Massachusetts, United States",,Susannah Whipple,12,1692
+@I12774679675@,,Birth,1594,"Ampthill, Bedfordshire, England",,Francis Nichols,13,1594
+@I12774679675@,,Death,16 Jan 1650,"Stratford, Fairfield, Connecticut, United States",,Francis Nichols,13,1650
+@I12774679682@,,Birth,1597,"London, London, England",,Margaret Ward,13,1597
+@I12774679682@,,Death,1634,England,,Margaret Ward,13,1634
+@I12775349600@,,Birth,1670,"Calvert, Maryland, United States",,William Nathan Prather,10,1670
+@I12775349600@,@F11@,Marriage,1695,"St Barnalas, Queen Anne's, Maryland, United States",,William Nathan Prather,10,1695
+@I12775349600@,,Death,1747,"Calvert, Maryland, United States",,William Nathan Prather,10,1747
+@I12775349602@,,Birth,1672,"Calvert, Maryland, United States",,Ann Yates,10,1672
+@I12775349602@,@F11@,Marriage,1695,"St Barnalas, Queen Anne's, Maryland, United States",,Ann Yates,10,1695
+@I12775349602@,,Death,1735,"Maryland, United States",,Ann Yates,10,1735
+@I12775351545@,,Birth,1630,"Norfolk, Independent Cities, Virginia, United States",,Jonathan Prather,11,1630
+@I12775351545@,@F151@,Marriage,12 Apr 1666,"Calvert, Maryland, United States",,Jonathan Prather,11,1666
+@I12775351545@,,Death,21 Aug 1680,"Calvert, Maryland, United States",,Jonathan Prather,11,1680
+@I12775351549@,,Birth,1635,"Norfolk, Independent Cities, Virginia, United States",,Lyle Jane Mckay,11,1635
+@I12775351549@,@F151@,Marriage,12 Apr 1666,"Calvert, Maryland, United States",,Lyle Jane Mckay,11,1666
+@I12775351549@,,Death,7 Dec 1713,"Brookfield Plantation, Prince George's, Maryland, United States",,Lyle Jane Mckay,11,1713
+@I12775353049@,,Birth,26 Dec 1604,"Eaton, Wiltshire, England",,Thomas Prather,12,1604
+@I12775353049@,@F276@,Marriage,1627,"Virginia, United States",,Thomas Prather,12,1627
+@I12775353049@,,Death,1666,"Nr, Elizabeth, Virginia, United States",,Thomas Prather,12,1666
+@I12775353051@,,Birth,1608,England,,Mary Mckay,12,1608
+@I12775353051@,,Death,1680,"Norfolk, Norfolk, Virginia, United States",,Mary Mckay,12,1680
+@I12775358066@,,Birth,1577,"St Bernard, Wiltshire, England",,THOMAS Prater,13,1577
+@I12775358066@,,Death,1628,"Eaton, Wiltshire, England",,THOMAS Prater,13,1628
+@I12775358067@,,Birth,1578,"Nushton Manor, Wiltshire, England",,MARGARET Quintyne,13,1578
+@I12775358067@,,Death,1628,"Wiltshire, England",,MARGARET Quintyne,13,1628
+@I12775358070@,,Birth,1606,"Marlbourgh, Wiltshire, England",,Mary Powell McKay,12,1606
+@I12775358070@,@F276@,Marriage,1627,"Virginia, United States",,Mary Powell McKay,12,1627
+@I12775358070@,,Death,1630,"Near, Elizabeth, Virginia, United States",,Mary Powell McKay,12,1630
+@I12775371065@,,Birth,1611,"Monkton, Devon, England",,John Gatchell,12,1611
+@I12775371065@,,Death,6 Oct 1697,"Salisbury, Essex, Massachusetts, United States",,John Gatchell,12,1697
+@I12775371066@,,Birth,1618,"1675676, Somerset, England",,Wilbra Wilborough,12,1618
+@I12775371066@,,Death,11 Oct 1684,"Salem, Essex, Massachusetts, United States",,Wilbra Wilborough,12,1684
+@I12776556107@,,Birth,8 Feb 1727,"Stafford, Staffordshire, England",,John Edwards,7,1727
+@I12776556107@,@F72@,Marriage,1760,"Isle, Virginia, United States",,John Edwards,7,1760
+@I12776556107@,,Death,16 Mar 1830,"Bladen, North Carolina, United States",,John Edwards,7,1830
+@I12777082250@,,Birth,1610,"Brurton Parish, York, Virginia, United States",,Joseph Croshaw,12,1610
+@I12777082250@,@F12@,Marriage,1631,"Williamsburg, Independent Cities, Virginia, United States",,Joseph Croshaw,12,1631
+@I12777082250@,,Death,10 Apr 1667,"Burton Parish, York, Virginia, United States",,Joseph Croshaw,12,1667
+@I12777082251@,,Birth,1619,"Jamestown, James, Virginia, United States",,Elizabeth Yeardley,12,1619
+@I12777082251@,@F12@,Marriage,1631,"Williamsburg, Independent Cities, Virginia, United States",,Elizabeth Yeardley,12,1631
+@I12777082251@,,Death,1666,"Brurton Parish, York, Virginia, United States",,Elizabeth Yeardley,12,1666
+@I12777089832@,,Birth,1570,"Lancashire, England",,Raleigh Crowshaw,13,1570
+@I12777089832@,@F260@,Marriage,1603,"York, Virginia, United States",,Raleigh Crowshaw,13,1603
+@I12777089832@,,Death,1628,"Elizabeth City, Virginia, United States",,Raleigh Crowshaw,13,1628
+@I12777089836@,,Birth,1576,"York, Virginia, United States",,Ursula Croshaw,13,1576
+@I12777089836@,@F260@,Marriage,1603,"York, Virginia, United States",,Ursula Croshaw,13,1603
+@I12777089836@,,Death,1624,"Virginia, United States",,Ursula Croshaw,13,1624
+@I12777092055@,,Birth,28 Jul 1588,"Weston, Cheshire, England",@S_1617139590@,George Yeardley,13,1588
+@I12777092055@,@F222@,Marriage,1618,"Jamestowne, Virginia, United States",,George Yeardley,13,1618
+@I12777092055@,,Death,13 Nov 1627,"Jamestown, James, Virginia, United States",@S_1617139590@,George Yeardley,13,1627
+@I12777092056@,,Birth,1576,"Norfolk, England",,Temperance Flowerdew,13,1576
+@I12777092056@,@F222@,Marriage,1618,"Jamestowne, Virginia, United States",,Temperance Flowerdew,13,1618
+@I12777092056@,,Death,Dec 1628,"Jamestown, James, Virginia, United States",,Temperance Flowerdew,13,1628
+@I12777284678@,,Death,1787,,,Nancy,7,1787
+@I12777321828@,,Birth,1670,"Cannstatt, Stuttgart, Baden-Wuerttemberg, Germany",,Johannes Philip Schweickhardt,9,1670
+@I12777321828@,,Death,,"Baden, Baden-Baden, Baden-Wuerttemberg, Germany",,Johannes Philip Schweickhardt,9,
+@I12777321829@,,Birth,1672,Germany,,Anna Maria Stambach,9,1672
+@I12777321829@,,Death,7 Feb 1735,"Cannstatt, Stuttgart, Baden-Wuerttemberg, Germany",,Anna Maria Stambach,9,1735
+@I12777706285@,,Birth,05 AUG 1778,"Quincy, Franklin, Pennsylvania, United States",@S_1617114472@,John Miley Snowberger,6,1778
+@I12777706285@,@F255@,Marriage,1797,"Woodbury Twp, Huntingdon, Pennsylvania, United States",,John Miley Snowberger,6,1797
+@I12777706285@,,Residence,1800,"Woodberry, Huntingdon, Pennsylvania",@S_2078829948@,John Miley Snowberger,6,1800
+@I12777706285@,,Death,24 MAR 1836,"Taylor Twp., Bedford Co., Pennsylvania",@S_1617114472@,John Miley Snowberger,6,1836
+@I12777706294@,,Birth,03 JAN 1777,"Leiterburg, Maryland, USA",@S_1617114472@,Susan Hartle,6,1777
+@I12777706294@,@F255@,Marriage,1797,"Woodbury Twp, Huntingdon, Pennsylvania, United States",,Susan Hartle,6,1797
+@I12777706294@,,Death,09 NOV 1843,"Taylor Twp., Bedford Co., Pennsylvania",@S_1617114472@,Susan Hartle,6,1843
+@I12777706294@,,Burial,,"East Sharpsburg, Blair County, Pennsylvania, USA",@S_1617114472@,Susan Hartle,6,
+@I12777713010@,,Birth,1746,"Ochlenberg, Bern, Switzerland",,Jacob Schneeberger,7,1746
+@I12777713010@,,Death,11 Jul 1819,"Snow Hill, Franklin, Pennsylvania, United States",,Jacob Schneeberger,7,1819
+@I12777713012@,,Birth,1753,"Glenn Forney, Franklin, Pennsylvania, United States",,CATHERINE MILEY,7,1753
+@I12777713012@,,Death,6 Dec 1825,"Bakers Summit, Bedford, Pennsylvania, United States",,CATHERINE MILEY,7,1825
+@I12781780819@,,Birth,1644,"Oberkulm, Aargau, Switzerland",,Johann Heinrich Huber,11,1644
+@I12781780819@,,Death,1706,"Oberkulm, Aargau, Switzerland",,Johann Heinrich Huber,11,1706
+@I12781780821@,,Birth,1646,"Lenzburg, Aargau, Switzerland",,Maria Margaretta Hoffman,11,1646
+@I12781780821@,,Death,1740,"Ellerstadt, Bad Durkheim, Rheinland-Pfalz, Germany",,Maria Margaretta Hoffman,11,1740
+@I12781787019@,,Birth,1722,"Lancaster, Lancaster, Pennsylvania, United States",,Jacob Good,9,1722
+@I12781787019@,,Death,19 Aug 1797,"Washington, Maryland, United States",,Jacob Good,9,1797
+@I12781787020@,,Birth,1722,Switzerland,,Elizabeth Garber,9,1722
+@I12781787020@,,Death,1761,"Pennsylvania, Somerset, Pennsylvania, United States",,Elizabeth Garber,9,1761
+@I12781789482@,,Birth,1680,"Dörrenbach, Oberbergischer Kreis, Nordrhein-Westfalen, Germany",,Johann Kasper Scherer,9,1680
+@I12781789482@,,Death,1713,,,Johann Kasper Scherer,9,1713
+@I12781789483@,,Birth,1685,"Dörrenbach, Oberbergischer Kreis, Nordrhein-Westfalen, Germany",,Anna Catharina Mueller,9,1685
+@I12781789483@,,Death,4 Jul 1756,"Haßloch, Bad Durkheim, Rheinland-Pfalz, Germany",,Anna Catharina Mueller,9,1756
+@I12781803618@,,Birth,1680,"Eichtersheim, Rhein-Neckar-Kreis, Baden-Wuerttemberg, Germany",,William Adams,9,1680
+@I12781803623@,,Birth,1660,"Baden-Wuerttemberg, Germany",,Sarah ADAMS,9,1660
+@I12781803623@,,Death,1695,"Baden-Wuerttemberg, Germany",,Sarah ADAMS,9,1695
+@I12782875626@,,Birth,1617,"Kecoughtan, Elizabeth, Virginia, United States",,William Capps,10,1617
+@I12782875626@,,Death,6 May 1666,"Lower, Norfolk, Virginia, United States",,William Capps,10,1666
+@I12782875628@,,Birth,1615,"Lynnhaven, Princess Anne, Virginia, United States",,Margaret Woodhouse,10,1615
+@I12782875628@,,Death,1666,"prob Lynnhaven Parish, Princess Ann, Virginia, United States",,Margaret Woodhouse,10,1666
+@I12782877607@,,Birth,1660,"Spotsylvania, Spotsylvania, Virginia, United States",,John Lewis,10,1660
+@I12782877607@,,Death,29 Apr 1689,"Virginia, United States",,John Lewis,10,1689
+@I12782877610@,,Birth,1660,"Spotsylvania, Spotsylvania, Virginia, United States",,Mary Garner,10,1660
+@I12782877610@,,Death,20 Apr 1726,"St Stephens Parish, Northumberland, Virginia, United States",,Mary Garner,10,1726
+@I12782880308@,,Birth,1575,"Norwich, Norfolk, England",,William Capps,11,1575
+@I12782880308@,,Death,1629,"Kegoughtan Parish, Elizabeth City, Virginia, United States",,William Capps,11,1629
+@I12782880310@,,Birth,1595,"Norwich, Norfolk, England",,Catherine Jernegan,11,1595
+@I12782880310@,,Death,1629,"Elizabeth City, Virginia, United States",,Catherine Jernegan,11,1629
+@I12782891531@,,Birth,12 Sep 1666,"Calvert, Maryland, United States",,John Prather,10,1666
+@I12782891531@,,Death,20 Mar 1736,"Prince George's, Maryland, United States",,John Prather,10,1736
+@I12782891533@,,Birth,1670,"Prince George, Maryland, United States",,Elizabeth Biggers,10,1670
+@I12782891533@,,Death,21 Apr 1737,"Prince George, Maryland, United States",,Elizabeth Biggers,10,1737
+@I12782894778@,,Birth,1640,"Buckland, Berkshire, England",,George Yate,11,1640
+@I12782894778@,,Death,6 Jun 1691,"Anne Arundel, Maryland, United States",,George Yate,11,1691
+@I12782894779@,,Birth,1631,"Norfolk, Independent Cities, Virginia, United States",,Mary Wells,11,1631
+@I12782894779@,,Death,21 Jan 1698,"All Hallows Parish, Anne Arundel, Maryland, United States",,Mary Wells,11,1698
+@I12782900570@,,Birth,1730,"Virginia, United States",,Ruth Turbyfill,7,1730
+@I12782900570@,@F72@,Marriage,1760,"Isle, Virginia, United States",,Ruth Turbyfill,7,1760
+@I12782900570@,,Death,,"Lincoln, North Carolina, United States",,Ruth Turbyfill,7,
+@I12782904266@,,Birth,28 Dec 1653,"Wiltshire, Hampshire, England",,Nicholas Aldridge,11,1653
+@I12782904266@,,Death,21 Nov 1708,"Severn, Anne Arundel, Maryland, United States",,Nicholas Aldridge,11,1708
+@I12782904267@,,Birth,1662,"All Hallows, Anne Arundel, Maryland, United States",,Martha Besson,11,1662
+@I12782904267@,,Death,19 Oct 1719,"All Hollows Parish, Anne Arundel, Maryland, United States",,Martha Besson,11,1719
+@I12782905934@,,Birth,1654,"South River, Anne Arundel, Maryland, United States",,John Purdy,11,1654
+@I12782905934@,,Death,16 Nov 1712,"Anne Arundel, Maryland, United States",,John Purdy,11,1712
+@I12782905937@,,Birth,1658,"South River, Anne Arundel, Maryland, United States",,Purdy,11,1658
+@I12784560159@,,Birth,1587,"St Edmonds, Suffolk, England",,John Goodrich,13,1587
+@I12784560159@,,Death,19 Apr 1632,"St Edmonds, Suffolk, England",,John Goodrich,13,1632
+@I12784560164@,,Birth,1 Sep 1588,"St Edmonds, Suffolk, England",,Margaret Howe,13,1588
+@I12784560164@,,Death,21 Apr 1632,"St Edmonds, Suffolk, England",,Margaret Howe,13,1632
+@I12784561744@,,Birth,Apr 1513,"Flintham, Nottinghamshire, England",,John Duckett,14,1513
+@I12784561744@,,Death,23 Jan 1546,"Flintham, Nottinghamshire, England",,John Duckett,14,1546
+@I12784561746@,,Birth,Apr 1517,"Suffolk, England",,Thomasyne Coppinger,14,1517
+@I12784561746@,,Death,1545,,,Thomasyne Coppinger,14,1545
+@I12784604939@,,Birth,1647,"Kelso, Roxburghshire, Scotland",,John Ankrom,9,1647
+@I12784604939@,,Death,1730,"Maryland, United States",,John Ankrom,9,1730
+@I12784604940@,,Birth,1651,,,Ann Spencer Chapman,9,1651
+@I12784604940@,,Death,1717,"Westmoreland, Virginia, United States",,Ann Spencer Chapman,9,1717
+@I12784606382@,,Birth,1651,"Northcumberland, Northcumberland, Virginia, United States",,William Lee,10,1651
+@I12784606382@,,Death,1696,"Suit, King and Queen, Virginia, United States",,William Lee,10,1696
+@I12784606384@,,Birth,1654,"Europe, Fayette, Georgia, United States",,Ann Didsbury,10,1654
+@I12784606384@,,Death,1694,"Maryland, United States",,Ann Didsbury,10,1694
+@I12784632655@,,Birth,1520,"Sussex, England",,William WEST,14,1520
+@I12784632655@,,Death,30 Dec 1595,"Wherwell, Northamptonshire, England",,William WEST,14,1595
+@I12784632656@,,Birth,1534,"Sussex, England",,Elizabeth STRANGE,14,1534
+@I12784632656@,,Death,1575,"Wherwell, Northamptonshire, England",,Elizabeth STRANGE,14,1575
+@I12784634047@,,Birth,1549,"Southwark, Surrey, England",,Ralph Yardley,14,1549
+@I12784634047@,@F261@,Marriage,15 Nov 1575,"Southwark, Surrey, England",,Ralph Yardley,14,1575
+@I12784634047@,,Death,Jan 1603,"Southwark, Surrey, England",,Ralph Yardley,14,1603
+@I12784634048@,,Birth,1568,"Southwark, Surrey, England",,Rhoda Marston,14,1568
+@I12784634048@,@F261@,Marriage,15 Nov 1575,"Southwark, Surrey, England",,Rhoda Marston,14,1575
+@I12784634048@,,Death,3 Jan 1603,"Southwark, Surrey, England",,Rhoda Marston,14,1603
+@I12784634652@,,Birth,1565,"Norfolk, England",,Anthony Flowerdew,14,1565
+@I12784634652@,,Death,1610,"Hethersett, Norfolk, England",,Anthony Flowerdew,14,1610
+@I12784634653@,,Birth,1570,"Norfolk, England",,Martha Stanley,14,1570
+@I12784634653@,,Death,2 Dec 1626,"Norfolk, England",,Martha Stanley,14,1626
+@I12784635985@,,Birth,1517,,,Raliegh Crowshaw,14,1517
+@I12784635985@,,Death,,"Virginia, United States",,Raliegh Crowshaw,14,
+@I12784635987@,,Birth,3 Jun 1517,"Confluence Dan Staunton Rivers, Virginia, United States",,Morning Scent Flower,14,1517
+@I12784635987@,,Death,1600,"Virginia, United States",,Morning Scent Flower,14,1600
+@I12785077188@,,Birth,1523,"Straffordshire, England",,William Yardley,15,1523
+@I12785077188@,,Death,,England,,William Yardley,15,
+@I12785077299@,,Birth,1527,"Chester, Cheshire, England",,Elizabeth Maston Moreton,15,1527
+@I12785077299@,,Death,1594,,,Elizabeth Maston Moreton,15,1594
+@I12788739332@,,Birth,1597,"1652399, Somerset, England",,Daniel Bristol,12,1597
+@I12788739332@,,Death,,"Landwit Major, Glamorgan, Wales",,Daniel Bristol,12,
+@I12788739335@,,Birth,1599,"1652399, Somerset, England",,Hester Sperry,12,1599
+@I12788739335@,,Death,,"Landwit Major, Glamorgan, Wales",,Hester Sperry,12,
+@I12788744655@,,Birth,1698,"Charles City, Charles, Virginia, United States",,James Anderson,9,1698
+@I12788744655@,,Death,14 Jun 1773,"Nottoway, Amelia, Virginia, United States",,James Anderson,9,1773
+@I12788744656@,,Birth,1701,"Henrico, Virginia, United States",,Elizabeth Ligon,9,1701
+@I12788744656@,,Death,1781,"Amelia, Virginia, United States",,Elizabeth Ligon,9,1781
+@I12788746354@,,Birth,1663,"Charles City, Charles, Virginia, United States",,James Anderson,10,1663
+@I12788746354@,,Death,1711,"Bristol Parish, Henrico, Virginia, United States",,James Anderson,10,1711
+@I12788746355@,,Birth,1670,"Charles City, Charles, Virginia, United States",,Elizabeth Thweatt,10,1670
+@I12788746355@,,Death,1712,"Prince George, Prince George, Virginia, United States",,Elizabeth Thweatt,10,1712
+@I12788748142@,,Birth,1640,"Charles City, Charles, Virginia, United States",,Reynard Anderson,11,1640
+@I12788748142@,,Arrival,1654,Virginia,@S_2091941883@,Reynard Anderson,11,1654
+@I12788748142@,@F116@,Marriage,1662,"Charles City, Charles, Virginia, United States",,Reynard Anderson,11,1662
+@I12788748142@,,Death,1690,"Charles City, Charles, Virginia, United States",,Reynard Anderson,11,1690
+@I12788748143@,,Birth,1640,"Virginia, United States",,Elizabeth Skiffen,11,1640
+@I12788748143@,@F116@,Marriage,1662,"Charles City, Charles, Virginia, United States",,Elizabeth Skiffen,11,1662
+@I12788748143@,,Death,1694,"Charles City, Charles, Virginia, United States",,Elizabeth Skiffen,11,1694
+@I12790492826@,,Birth,1675,,,Nathaniel Duncan,10,1675
+@I12790492826@,,Death,1699,"Albemarle Parrish, Surry, Virginia, United States",,Nathaniel Duncan,10,1699
+@I12790492829@,,Birth,1678,"Albemarle Parrish, Surry, Virginia, United States",,Grace,10,1678
+@I12797874430@,,Birth,11 Apr 1606,"Washfield, Devon, England",,John Worth,13,1606
+@I12797874430@,,Death,1643,"Plymouth, Plymouth, Massachusetts, United States",,John Worth,13,1643
+@I12797874440@,,Birth,1610,"Plymouth, Devon, England",,Barbara Strong,13,1610
+@I12797874440@,,Death,1643,"Plymouth, Plymouth, Massachusetts, United States",,Barbara Strong,13,1643
+@I12813500909@,,Birth,1648,"Thornbury, Chester, Pennsylvania, United States",,Henry Nayle,11,1648
+@I12813500909@,@F226@,Marriage,1687,"Cheshire, England",,Henry Nayle,11,1687
+@I12813500909@,,Death,11 Jun 1726,"Thornbury, Chester, Pennsylvania, United States",,Henry Nayle,11,1726
+@I12813500912@,,Birth,30 Apr 1666,"Chester, Cheshire, England",,Deborah Maddox,11,1666
+@I12813500912@,@F226@,Marriage,1687,"Cheshire, England",,Deborah Maddox,11,1687
+@I12813500912@,,Death,5 Oct 1750,"Thornbury, Chester, Pennsylvania, United States",,Deborah Maddox,11,1750
+@I12813501870@,,Birth,1622,"Thornbury, Chester, Pennsylvania, United States",,Nayle,12,1622
+@I12813647828@,,Birth,1616,"London, London, England",,Thomas Anderson,12,1616
+@I12813647828@,,Death,1650,"Gloucester, Gloucester, Virginia, United States",,Thomas Anderson,12,1650
+@I12813647829@,,Birth,1617,"Durham, Durham, England",,Frances Jones,12,1617
+@I12813647829@,,Death,1640,England,,Frances Jones,12,1640
+@I13850718399@,,Birth,1675,Wales,,Humphrey Eaton,10,1675
+@I13850718399@,,Death,21 Jan 1684,"Darby, Chester, Pennsylvania, United States",,Humphrey Eaton,10,1684
+@I13850718406@,,Birth,2 Jul 1672,"Bristol, Henrico, Virginia, United States",,Martha Batte,10,1672
+@I13850718406@,,Death,9 Jul 1717,"Charles City, Charles, Virginia, United States",,Martha Batte,10,1717
+@I1710951173@,,Birth,abt 1937,"Springfield Nebraska, USA",@S_1618655297@;@S_2078632202@,Hubbard,1,1937
+@I1710951173@,,Residence,1 Apr 1940,"Midland, Boone, Nebraska, United States",@S_1618655297@,Hubbard,1,1940
+@I1710952884@,,Birth,20 Oct 1902,"Springfield, Sarpy, Nebraska, United States",@S_1618655297@;@S_2078644030@;@S_2078632202@;@S_2078625900@;@S_979100472@,Willis James Hubbard,2,1902
+@I1710952884@,,Residence,1910,"Springfield, Sarpy, Nebraska",@S_2078625900@,Willis James Hubbard,2,1910
+@I1710952884@,,Residence,1920,"Springfield, Sarpy, Nebraska",@S_2078644030@,Willis James Hubbard,2,1920
+@I1710952884@,@F40@,Marriage,1926,,,Willis James Hubbard,2,1926
+@I1710952884@,,Residence,1930,"Boone, Boone, Nebraska",@S_2078632202@,Willis James Hubbard,2,1930
+@I1710952884@,,Residence,1 Apr 1940,"Midland, Boone, Nebraska, United States",@S_1618655297@,Willis James Hubbard,2,1940
+@I1710952884@,,Death,22 Dec 1956,"Omaha, Douglas, Nebraska, United States",@S_979100472@,Willis James Hubbard,2,1956
+@I1710952884@,,Burial,,"Papillion, Sarpy County, Nebraska, USA",@S_979100472@,Willis James Hubbard,2,
+@I1711116486@,,Birth,3 Oct 1881,"Glenwood, Mills, Iowa",@S_1618655297@;@S_2078655729@;@S_2080784115@;@S_2078644030@;@S_2078632202@;@S_2078662932@;@S_2078644382@;@S_2078625900@;@S_1618067156@,Willis Ira Hubbard,3,1881
+@I1711116486@,,Residence,1900,"Springfield Precinct (Incl. Sarpy County Alms House), Sarpy, Nebraska",@S_2078644382@,Willis Ira Hubbard,3,1900
+@I1711116486@,@F127@,Marriage,"January 22, 1902","Springfeild  Sarpy County, Ne",,Willis Ira Hubbard,3,1902
+@I1711116486@,,Residence,1910,"Springfield, Sarpy, Nebraska",@S_2078625900@,Willis Ira Hubbard,3,1910
+@I1711116486@,,Residence,1920,"Springfield, Sarpy, Nebraska",@S_2078644030@,Willis Ira Hubbard,3,1920
+@I1711116486@,,Residence,1930,"Omaha, Douglas, Nebraska",@S_2078632202@,Willis Ira Hubbard,3,1930
+@I1711116486@,,Residence,1935,"Omaha, Douglas, Nebraska",@S_1618655297@,Willis Ira Hubbard,3,1935
+@I1711116486@,,Residence,1 Apr 1940,"Springfield, Sarpy, Nebraska, United States",@S_1618655297@,Willis Ira Hubbard,3,1940
+@I1711116486@,,Death,23 Jun 1951,1951,@S_1618067156@,Willis Ira Hubbard,3,1951
+@I1711116486@,,Residence,,"Sarpy, Nebraska",@S_2078662932@,Willis Ira Hubbard,3,
+@I1711119031@,,Residence,1880,"Bellevue, Sarpy, Nebraska, United States",@S_2078661936@,Henrietta Emma Martin,3,1880
+@I1711119031@,,Birth,15 Mar 1881,"Richfield, Sarpy, Nebraska, USA",@S_1618655297@;@S_2078644030@;@S_2078632202@;@S_2078661936@;@S_2078644382@;@S_2078625900@;@S_1618067156@,Henrietta Emma Martin,3,1881
+@I1711119031@,,Residence,1900,"Springfield Precinct (Incl. Sarpy County Alms House), Sarpy, Nebraska",@S_2078644382@,Henrietta Emma Martin,3,1900
+@I1711119031@,@F127@,Marriage,"January 22, 1902","Springfeild  Sarpy County, Ne",,Henrietta Emma Martin,3,1902
+@I1711119031@,,Residence,1910,"Springfield, Sarpy, Nebraska",@S_2078625900@,Henrietta Emma Martin,3,1910
+@I1711119031@,,Residence,1920,"Springfield, Sarpy, Nebraska",@S_2078644030@,Henrietta Emma Martin,3,1920
+@I1711119031@,,Residence,1930,"Omaha, Douglas, Nebraska",@S_2078632202@,Henrietta Emma Martin,3,1930
+@I1711119031@,,Residence,1935,"Omaha, Douglas, Nebraska",@S_1618655297@,Henrietta Emma Martin,3,1935
+@I1711119031@,,Residence,1 Apr 1940,"Springfield, Sarpy, Nebraska, United States",@S_1618655297@,Henrietta Emma Martin,3,1940
+@I1711119031@,,Death,24 Oct 1941,"Omaha, Douglas, Nebraska, USA",@S_1618067156@,Henrietta Emma Martin,3,1941
+@I1711119031@,,Burial,,"Papillion, Sarpy County, Nebraska, USA",@S_1618067156@,Henrietta Emma Martin,3,
+@I1711237661@,,Birth,30 SEP 1850,"Stockton, Cedar, Missouri, USA",@S_2078661293@;@S_2078661293@;@S_2078644030@;@S_2078661936@;@S_2078649743@;@S_2078661961@;@S_2078644382@;@S_2078747660@;@S_2078625900@;@S_1618067156@,Sheldon Revere Hubbard,4,1850
+@I1711237661@,,Residence,1856,Scott,@S_2078661293@,Sheldon Revere Hubbard,4,1856
+@I1711237661@,,Residence,1856,"Scott County, Iowa",@S_2078661293@,Sheldon Revere Hubbard,4,1856
+@I1711237661@,,Residence,1860,"Lyons, Mills, Iowa, United States",@S_2078747660@,Sheldon Revere Hubbard,4,1860
+@I1711237661@,,Residence,1870,"Rawles, Mills, Iowa, United States",@S_2078649743@,Sheldon Revere Hubbard,4,1870
+@I1711237661@,,Residence,1880,"Lyons, Mills, Iowa, United States",@S_2078661936@,Sheldon Revere Hubbard,4,1880
+@I1711237661@,@F307@,Marriage,27 Feb 1880,"Mills, Iowa, United States",,Sheldon Revere Hubbard,4,1880
+@I1711237661@,,Residence,1895,"Lyanes, Mills, Iowa",@S_2078661961@,Sheldon Revere Hubbard,4,1895
+@I1711237661@,,Residence,1900,"Springfield Precinct (Incl. Sarpy County Alms House), Sarpy, Nebraska",@S_2078644382@,Sheldon Revere Hubbard,4,1900
+@I1711237661@,,Residence,1910,"Springfield, Sarpy, Nebraska",@S_2078625900@,Sheldon Revere Hubbard,4,1910
+@I1711237661@,,Residence,1920,"Springfield, Sarpy, Nebraska",@S_2078644030@,Sheldon Revere Hubbard,4,1920
+@I1711237661@,,Death,19 Jan 1926,"Springfield Memorial Cemetery, Springfield, Sarpy County Nebraska, USA",@S_1618067156@,Sheldon Revere Hubbard,4,1926
+@I1711237755@,,Birth,29 Mar 1855,"Lyons, Mills, Iowa, United States",@S_2078661293@;@S_2078644030@;@S_2078632202@;@S_2078661936@;@S_2078649743@;@S_2078661961@;@S_2078644382@;@S_2078625900@;@S_1618067156@,Edna Bertha Merritt,4,1855
+@I1711237755@,,Residence,1856,"Rawles, Mills, Iowa, United States",@S_2078661293@,Edna Bertha Merritt,4,1856
+@I1711237755@,,Residence,1870,"Lyons, Mills, Iowa, United States",@S_2078649743@,Edna Bertha Merritt,4,1870
+@I1711237755@,,Residence,1880,"Lyons, Mills, Iowa, United States",@S_2078661936@,Edna Bertha Merritt,4,1880
+@I1711237755@,@F307@,Marriage,27 Feb 1880,"Mills, Iowa, United States",,Edna Bertha Merritt,4,1880
+@I1711237755@,,Residence,1895,"Lyons, Mills, Iowa, United States",@S_2078661961@,Edna Bertha Merritt,4,1895
+@I1711237755@,,Residence,1900,"Springfield Precinct (Incl. Sarpy County Alms House), Sarpy, Nebraska",@S_2078644382@,Edna Bertha Merritt,4,1900
+@I1711237755@,,Residence,1910,"Springfield, Sarpy, Nebraska",@S_2078625900@,Edna Bertha Merritt,4,1910
+@I1711237755@,,Residence,1920,"Springfield, Sarpy, Nebraska",@S_2078644030@,Edna Bertha Merritt,4,1920
+@I1711237755@,,Residence,1930,"Springfield, Sarpy, Nebraska",@S_2078632202@,Edna Bertha Merritt,4,1930
+@I1711237755@,,Death,"May 09, 1933","Mills, Iowa, United States",@S_1618067156@,Edna Bertha Merritt,4,1933
+@I1711272620@,,Birth,15 Dec 1832,"Martinsburg, Washington, Indiana, United States",@S_2079616205@;@S_2078661936@;@S_2078644382@;@S_2078625900@,James Marion Martin,4,1832
+@I1711272620@,@F241@,Marriage,23 Sep 1857,"Sarpy, Nebraska",@S_2081108937@,James Marion Martin,4,1857
+@I1711272620@,,Residence,Jul 1859,"Fort Kearny, Nebraska",@S_2081111132@,James Marion Martin,4,1859
+@I1711272620@,,Residence,1880,"Bellevue, Sarpy, Nebraska, United States",@S_2078661936@,James Marion Martin,4,1880
+@I1711272620@,,Residence,1900,"Springfield Precinct (Incl. Sarpy County Alms House), Sarpy, Nebraska",@S_2078644382@,James Marion Martin,4,1900
+@I1711272620@,,Residence,1910,"Springfield, Sarpy, Nebraska",@S_2078625900@,James Marion Martin,4,1910
+@I1711272620@,,Death,3 May 1911,"Springfield, Sarpy, Nebraska, United States",,James Marion Martin,4,1911
+@I1711272620@,,Residence,,"Bellevue, Nebraska, USA",@S_2079616205@,James Marion Martin,4,
+@I1711306947@,,Birth,15 Feb 1835,"North Carolina, United States",@S_2078661293@;@S_2088289761@;@S_2078661936@;@S_2078649743@;@S_2078747660@;@S_2078625900@;@S_2078728354@,Rufus L Merritt,5,1835
+@I1711306947@,,Residence,1850,"District 22, Fremont, Iowa",@S_2078728354@,Rufus L Merritt,5,1850
+@I1711306947@,@F262@,Marriage,15 Jun 1854,"Mills, Iowa, United States",,Rufus L Merritt,5,1854
+@I1711306947@,,Residence,1856,Rawles,@S_2078661293@,Rufus L Merritt,5,1856
+@I1711306947@,,Residence,1860,"Lyons, Mills, Iowa, United States",@S_2078747660@,Rufus L Merritt,5,1860
+@I1711306947@,,Residence,1 July 1863,"Lyons, Mills, Iowa, United States",@S_2088289761@,Rufus L Merritt,5,1863
+@I1711306947@,,Residence,1870,"Lyons, Mills, Iowa, United States",@S_2078649743@,Rufus L Merritt,5,1870
+@I1711306947@,,Residence,1880,"Lyons, Mills, Iowa, United States",@S_2078661936@,Rufus L Merritt,5,1880
+@I1711306947@,,Residence,1910,"Glenwood, Mills, Iowa",@S_2078625900@,Rufus L Merritt,5,1910
+@I1711306947@,,Death,26 Jan 1913,"Iowa, United States",,Rufus L Merritt,5,1913
+@I1711307040@,,Birth,Mar 1836,"Missouri, United States",@S_2078661293@;@S_2078661293@;@S_2078661936@;@S_2078649743@;@S_2078644382@;@S_2078747660@;@S_2078625900@,Nancy Jane Grizzle,5,1836
+@I1711307040@,@F262@,Marriage,15 Jun 1854,"Mills, Iowa, United States",,Nancy Jane Grizzle,5,1854
+@I1711307040@,,Residence,1856,Rawles,@S_2078661293@,Nancy Jane Grizzle,5,1856
+@I1711307040@,,Residence,1860,"Lyons, Mills, Iowa, United States",@S_2078747660@,Nancy Jane Grizzle,5,1860
+@I1711307040@,,Residence,1870,"Lyons, Mills, Iowa, United States",@S_2078649743@,Nancy Jane Grizzle,5,1870
+@I1711307040@,,Residence,1880,"Lyons, Mills, Iowa, United States",@S_2078661936@,Nancy Jane Grizzle,5,1880
+@I1711307040@,,Residence,1900,"Lyons Township, Mills, Iowa",@S_2078644382@,Nancy Jane Grizzle,5,1900
+@I1711307040@,,Residence,1910,"Glenwood, Mills, Iowa",@S_2078625900@,Nancy Jane Grizzle,5,1910
+@I1711307040@,,Residence,1915,Glenwood,@S_2078661293@,Nancy Jane Grizzle,5,1915
+@I1711331475@,,Birth,17 Sep 1804,"Caswell, North Carolina, United States",@S_2078728354@,Benjamin Franklin Merritt,6,1804
+@I1711331475@,@F250@,Marriage,1832,,,Benjamin Franklin Merritt,6,1832
+@I1711331475@,,Residence,1850,"District 22, Fremont, Iowa",@S_2078728354@,Benjamin Franklin Merritt,6,1850
+@I1711331475@,,Death,14 Nov 1853,"Fremont, Iowa, United States",,Benjamin Franklin Merritt,6,1853
+@I1711331475@,,Residence,,United States,@S_2078811275@,Benjamin Franklin Merritt,6,
+@I1711331728@,,Birth,13 May 1807,"North Carolina, United States",@S_2078661936@;@S_2078649743@;@S_2078661961@;@S_2078644382@;@S_2078747660@,Edna Combs,6,1807
+@I1711331728@,@F250@,Marriage,1832,,,Edna Combs,6,1832
+@I1711331728@,,Residence,1860,"Lyons, Mills, Iowa, United States",@S_2078747660@,Edna Combs,6,1860
+@I1711331728@,,Residence,1870,"Lyons, Mills, Iowa, United States",@S_2078649743@,Edna Combs,6,1870
+@I1711331728@,,Residence,1880,"Lyons, Mills, Iowa, United States",@S_2078661936@,Edna Combs,6,1880
+@I1711331728@,,Residence,1895,"Lyanes, Mills, Iowa",@S_2078661961@,Edna Combs,6,1895
+@I1711331728@,,Residence,1900,"Lyons Township, Mills, Iowa",@S_2078644382@,Edna Combs,6,1900
+@I1711331728@,,Residence,1905,Glenwood,@S_2078661293@,Edna Combs,6,1905
+@I1711331728@,,Death,6 Nov 1905,"Glenwood, Mills, Iowa, United States",,Edna Combs,6,1905
+@I1711391674@,,Birth,"September 28, 1905","Nebraska, USA",@S_1618655297@;@S_2078643682@;@S_2078644030@;@S_2078632202@;@S_2078632202@;@S_2078625900@;@S_979100472@,Clara Alexander,2,1905
+@I1711391674@,,Residence,1910,"Omaha Ward 1, Douglas, Nebraska",@S_2078625900@,Clara Alexander,2,1910
+@I1711391674@,,Residence,1920,"Omaha Ward 8, Douglas, Nebraska",@S_2078644030@,Clara Alexander,2,1920
+@I1711391674@,@F40@,Marriage,1926,,,Clara Alexander,2,1926
+@I1711391674@,,Residence,1930,"Boone, Boone, Nebraska",@S_2078632202@,Clara Alexander,2,1930
+@I1711391674@,,Residence,1 Apr 1940,"Midland, Boone, Nebraska, United States",@S_1618655297@,Clara Alexander,2,1940
+@I1711391674@,,Death,"December 08, 1982","Papillion, Sarpy, Nebraska, USA",@S_2078643682@;@S_979100472@,Clara Alexander,2,1982
+@I1711391674@,,Burial,,"Papillion, Sarpy County, Nebraska, USA",@S_979100472@,Clara Alexander,2,
+@I1711757421@,,Birth,"October 20, 1868","Norberg, Sweden",@S_2078661293@;@S_2078661293@;@S_2089971174@;@S_2078644030@;@S_2078632202@;@S_2078661961@;@S_2078644382@;@S_2078625900@,Albert A. Alexander,3,1868
+@I1711757421@,,Arrival,1887,,@S_2078644382@,Albert A. Alexander,3,1887
+@I1711757421@,,Residence,1895,Sioux City,@S_2078661293@,Albert A. Alexander,3,1895
+@I1711757421@,,Residence,1895,"Tifth Ward, Iowa",@S_2078661961@,Albert A. Alexander,3,1895
+@I1711757421@,@F240@,Marriage,July 1899,"Omaha, Douglas, Nebraska, USA",@S_2078644382@;@S_2078644382@,Albert A. Alexander,3,1899
+@I1711757421@,,Residence,1900,"Omaha City, Douglas, Nebraska",@S_2078644382@,Albert A. Alexander,3,1900
+@I1711757421@,,Residence,1910,"Omaha Ward 1, Douglas, Nebraska",@S_2078625900@,Albert A. Alexander,3,1910
+@I1711757421@,,Residence,1920,"Omaha Ward 8, Douglas, Nebraska",@S_2078644030@,Albert A. Alexander,3,1920
+@I1711757421@,,Residence,1930,"Omaha, Douglas, Nebraska",@S_2078632202@,Albert A. Alexander,3,1930
+@I1711757421@,,Death,"January 20, 1937","Douglas County, Nebraska, United States",@S_1618067156@,Albert A. Alexander,3,1937
+@I1711757421@,,Burial,,"Omaha, Douglas County, Nebraska, USA",@S_1618067156@,Albert A. Alexander,3,
+@I1711757428@,,Birth,4 Dec 1873,"Råneå, Norrbotten, Sweden",@S_2078661293@;@S_1511427439@;@S_979256031@;@S_2078644030@;@S_2078632202@;@S_2078632202@;@S_2078661961@;@S_2079446718@;@S_2078644382@;@S_2078625900@;@S_2078625900@;@S_979178719@,Augusta Lofgren,3,1873
+@I1711757428@,,Arrival,1892,,@S_2078625900@,Augusta Lofgren,3,1892
+@I1711757428@,,Arrival,1 Sep 1892,"New York, New York",@S_2079446718@,Augusta Lofgren,3,1892
+@I1711757428@,,Arrival,5 June 1893,Chicago,@S_1511427439@,Augusta Lofgren,3,1893
+@I1711757428@,,Residence,1895,Sioux City,@S_2078661293@,Augusta Lofgren,3,1895
+@I1711757428@,,Residence,1895,"Sioux City;Sioux City;Third Ward, Woodbury, Iowa",@S_2078661961@,Augusta Lofgren,3,1895
+@I1711757428@,@F240@,Marriage,July 1899,"Omaha, Douglas, Nebraska, USA",@S_2078644382@;@S_2078644382@,Augusta Lofgren,3,1899
+@I1711757428@,,Residence,1900,"Omaha City, Douglas, Nebraska",@S_2078644382@,Augusta Lofgren,3,1900
+@I1711757428@,,Residence,1910,"Omaha Ward 1, Douglas, Nebraska",@S_2078625900@,Augusta Lofgren,3,1910
+@I1711757428@,,Residence,1920,"Omaha Ward 8, Douglas, Nebraska",@S_2078644030@,Augusta Lofgren,3,1920
+@I1711757428@,,Residence,1930,"Omaha, Douglas, Nebraska",@S_2078632202@,Augusta Lofgren,3,1930
+@I1711757428@,,Death,17 Sept 1933,"Douglas County, Nebraska, United States",@S_1618067156@,Augusta Lofgren,3,1933
+@I1711757428@,,Departure,,"Liverpool, England",@S_2079446718@,Augusta Lofgren,3,
+@I1711757428@,,Residence,,Stockholm,@S_2079446718@,Augusta Lofgren,3,
+@I1711757428@,,Residence,,Sweden,@S_1511427439@,Augusta Lofgren,3,
+@I1711757428@,,Burial,,"Omaha, Douglas County, Nebraska, USA",@S_1618067156@,Augusta Lofgren,3,
+@I1711879143@,,Birth,12 Oct 1761,"Westchester, New York, United States",@S_2091944472@,Daniel Merritt,7,1761
+@I1711879143@,,Residence,1783-1932,"North Carolina, USA",@S_2091944954@,Daniel Merritt,7,1783
+@I1711879143@,@F188@,Marriage,27 Jan 1784,"Caswell, North Carolina, United States",@S_2084074389@;@S_2079064070@;@S_2079064070@,Daniel Merritt,7,1784
+@I1711879143@,,Death,22 Dec 1833,"Gravia Race Trk, Caswell, North Carolina, United States",,Daniel Merritt,7,1833
+@I1711879206@,,Birth,28 Oct 1761,"Caswell, North Carolina, United States",,Nancy Duncan,7,1761
+@I1711879206@,@F188@,Marriage,27 Jan 1784,"Caswell, North Carolina, United States",@S_2084074389@;@S_2079064070@;@S_2079064070@,Nancy Duncan,7,1784
+@I1711879206@,,Death,17 Nov 1843,"Caswell, North Carolina, United States",,Nancy Duncan,7,1843
+@I1711896537@,,Birth,1725,"Westchester, New York, United States",,Benjamin Merritt,8,1725
+@I1711896537@,@F173@,Marriage,26 Nov 1757,"Rutland, Worcester, Massachusetts, United States",@S_2078807868@;@S_2078807881@,Benjamin Merritt,8,1757
+@I1711896537@,,Residence,1790,"Caswell, North Carolina, United States",@S_2081132957@,Benjamin Merritt,8,1790
+@I1711896537@,,Residence,1800,"Hillsborough, Wake, North Carolina",@S_2078829948@,Benjamin Merritt,8,1800
+@I1711896537@,,Death,1809,"Caswell, North Carolina, United States",,Benjamin Merritt,8,1809
+@I1711896617@,,Birth,1725,,,Sarah Blanchard,8,1725
+@I1711896617@,@F173@,Marriage,26 Nov 1757,"Rutland, Worcester, Massachusetts, United States",@S_2078807868@;@S_2078807881@,Sarah Blanchard,8,1757
+@I1711896617@,,Death,1796,"Caswell, North Carolina, United States",,Sarah Blanchard,8,1796
+@I1711925162@,,Birth,20 Sep 1825,"Ashtabula, Ashtabula, Ohio, United States",@S_2078661293@;@S_2088289761@;@S_2078820050@;@S_2078661936@;@S_2078649743@;@S_2078661961@;@S_2078644382@;@S_2078747660@;@S_2078625900@;@S_2078728354@,James Hubbard,5,1825
+@I1711925162@,,Arrival,1838,"Cedar County, Missouri, USA",,James Hubbard,5,1838
+@I1711925162@,@F159@,Marriage,29 JUL 1847,"Stockton, Cedar, Missouri, USA",@S_2078819923@;@S_2078819923@;@S_2088277568@;@S_2078644382@;@S_2078644382@,James Hubbard,5,1847
+@I1711925162@,,Residence,1850,"Cedar District, Cedar, Missouri",@S_2078728354@,James Hubbard,5,1850
+@I1711925162@,,Arrival,1854,"Mills County, Iowa, USA",,James Hubbard,5,1854
+@I1711925162@,,Residence,1860,"Lyons, Mills, Iowa, United States",@S_2078747660@,James Hubbard,5,1860
+@I1711925162@,,Residence,1 July 1863,"Lyons, Mills, Iowa, United States",@S_2088289761@,James Hubbard,5,1863
+@I1711925162@,,Residence,1870,"Lyons, Mills, Iowa, United States",@S_2078649743@,James Hubbard,5,1870
+@I1711925162@,,Ordination,"September 26, 1875","Mills County, Ia",,James Hubbard,5,1875
+@I1711925162@,,Residence,1880,"Lyons, Mills, Iowa, United States",@S_2078661936@,James Hubbard,5,1880
+@I1711925162@,,Residence,1895,"Lyanes, Mills, Iowa",@S_2078661961@,James Hubbard,5,1895
+@I1711925162@,,Residence,1900,"Lyons Township, Mills, Iowa",@S_2078644382@,James Hubbard,5,1900
+@I1711925162@,,Residence,1910,"Council Bluffs Ward 5, Pottawattamie, Iowa",@S_2078625900@,James Hubbard,5,1910
+@I1711925162@,,Death,16 May 1914,"Waubonsie Cemetery, Lyons Township, Mills County, Iowa, United S",@S_2078820050@,James Hubbard,5,1914
+@I1711925203@,,Birth,22 May 1827,"Christian, Kentucky, United States",@S_2078661293@;@S_2078661936@;@S_2078649743@;@S_2078661961@;@S_2078644382@;@S_2078747660@;@S_2078625900@;@S_2078728354@;@S_1618654996@,Nancy Annis Williams,5,1827
+@I1711925203@,@F159@,Marriage,29 JUL 1847,"Stockton, Cedar, Missouri, USA",@S_2078819923@;@S_2078819923@;@S_2088277568@;@S_2078644382@;@S_2078644382@,Nancy Annis Williams,5,1847
+@I1711925203@,,Residence,1850,"Cedar District, Cedar, Missouri",@S_2078728354@,Nancy Annis Williams,5,1850
+@I1711925203@,,Residence,1856,Scott,@S_2078661293@,Nancy Annis Williams,5,1856
+@I1711925203@,,Residence,1860,"Lyons, Mills, Iowa, United States",@S_2078747660@,Nancy Annis Williams,5,1860
+@I1711925203@,,Residence,1870,"Lyons, Mills, Iowa, United States",@S_2078649743@,Nancy Annis Williams,5,1870
+@I1711925203@,,Residence,1880,"Lyons, Mills, Iowa, United States",@S_2078661936@,Nancy Annis Williams,5,1880
+@I1711925203@,,Residence,1895,"Lyons, Mills, Iowa",@S_2078661961@,Nancy Annis Williams,5,1895
+@I1711925203@,,Residence,1900,"Lyons Township, Mills, Iowa",@S_2078644382@,Nancy Annis Williams,5,1900
+@I1711925203@,,Residence,1910,"Council Bluffs Ward 5, Pottawattamie, Iowa",@S_2078625900@,Nancy Annis Williams,5,1910
+@I1711925203@,,Death,21 Jul 1911,"Council Bluffs, Pottawattamie, Iowa, United States",@S_1618654996@,Nancy Annis Williams,5,1911
+@I1711937887@,,Birth,3 MAR 1795,"Middleton, Middlesex, Connecticut, USA",@S_2078661936@,Oliver Hubbard,6,1795
+@I1711937887@,,Birth,3 Mar 1795,"Middleton, Middlesex, Connecticut, United States",@S_2078728354@,Oliver Hubbard,6,1795
+@I1711937887@,@F301@,Marriage,16 APR 1815,"Ashtabula, Ashtabula, Ohio, United States",,Oliver Hubbard,6,1815
+@I1711937887@,,Residence,1820,"Ashtabula, Ohio, United States",@S_2078820532@,Oliver Hubbard,6,1820
+@I1711937887@,,Residence,1830,"Ashtabula, Ohio, United States",@S_2080322629@,Oliver Hubbard,6,1830
+@I1711937887@,,Residence,1840,"Polk, Missouri, United States",@S_2079153475@,Oliver Hubbard,6,1840
+@I1711937887@,,Residence,1850,"District 17, Cedar, Missouri",@S_2078728354@,Oliver Hubbard,6,1850
+@I1711937887@,,Death,18 JAN 1852,"Stockton, Cedar, Missouri, USA",,Oliver Hubbard,6,1852
+@I1711937887@,,Residence,,United States,@S_2078811275@,Oliver Hubbard,6,
+@I1711937976@,,Birth,11 OCT 1798,"Prospect, New Haven, Connecticut, United States",@S_2078728354@;@S_1618654996@,Lotia Tyler,6,1798
+@I1711937976@,@F301@,Marriage,16 APR 1815,"Ashtabula, Ashtabula, Ohio, United States",,Lotia Tyler,6,1815
+@I1711937976@,,Residence,1850,"District 17, Cedar, Missouri",@S_2078728354@,Lotia Tyler,6,1850
+@I1711937976@,,Death,14 APR 1863,"Mills, Iowa, USA",@S_1618654996@,Lotia Tyler,6,1863
+@I1711948532@,,Birth,22 NOV 1762,"Middleton, Middlesex, Connecticut, USA",@S_2078652499@;@S_2081449005@,Manoah Hubbard Jr.,7,1762
+@I1711948532@,@F97@,Marriage,"July 13, 1784","Middleton, Middlesex, Connecticut, United States",,Manoah Hubbard Jr.,7,1784
+@I1711948532@,,Residence,1790,"Middleton, Middlesex, Connecticut, United States",@S_2081132957@,Manoah Hubbard Jr.,7,1790
+@I1711948532@,,Residence,1800,"Middletown, Middlesex, Connecticut",@S_2078829948@,Manoah Hubbard Jr.,7,1800
+@I1711948532@,,Arrival,1808,"Moved to Ashtabula, Ohio",,Manoah Hubbard Jr.,7,1808
+@I1711948532@,,Residence,1810,"Geauga County, OH",@S_2078912258@,Manoah Hubbard Jr.,7,1810
+@I1711948532@,,Death,15 NOV 1815,"Ashtabula, Ashtabula, Ohio, USA",,Manoah Hubbard Jr.,7,1815
+@I1711948532@,,Residence,,"Ohio, USA",@S_2086297688@,Manoah Hubbard Jr.,7,
+@I1711948600@,,Birth,abt 1769,"Middletown, Middlesex, Connecticut, United States",@S_2081449005@,Thankful Miller,7,1769
+@I1711948600@,@F97@,Marriage,"July 13, 1784","Middleton, Middlesex, Connecticut, United States",,Thankful Miller,7,1784
+@I1711948600@,,Death,June 1813,,,Thankful Miller,7,1813
+@I1711962940@,,Birth,14 Aug 1739,"Middleton, Middlesex, Connecticut, United States",@S_2078652499@;@S_2091755359@;@S_2091755359@;@S_2081449005@;@S_2081449005@;@S_2081449005@;@S_2080784115@,Manoah Hubbard,8,1739
+@I1711962940@,@F123@,Marriage,22 APR 1762,"Middletown, Middlesex, Connecticut, USA",@S_2078914072@;@S_2078914072@,Manoah Hubbard,8,1762
+@I1711962940@,,Residence,1790,"Middleton, Middlesex, Connecticut, United States",@S_2081132957@,Manoah Hubbard,8,1790
+@I1711962940@,,Residence,1800,"Middletown, Middlesex, Connecticut",@S_2078829948@,Manoah Hubbard,8,1800
+@I1711962940@,,Death,7 Sep 1801,"Midddleton, Connecticut, United States",@S_2091755359@;@S_2091755359@;@S_1618654201@;@S_1618654184@,Manoah Hubbard,8,1801
+@I1711962940@,,Residence,,United States,@S_2091755359@,Manoah Hubbard,8,
+@I1711963053@,,Birth,29 NOV 1739,"Middletown, Middlesex, Connecticut, USA",,Hannah Woodward,8,1739
+@I1711963053@,@F123@,Marriage,22 APR 1762,"Middletown, Middlesex, Connecticut, USA",@S_2078914072@;@S_2078914072@,Hannah Woodward,8,1762
+@I1711963053@,,Residence,,United States,@S_2091755359@,Hannah Woodward,8,
+@I1711963053@,,Death,UNKNOWN,,,Hannah Woodward,8,
+@I1712003611@,,Birth,21 MAR 1702,"Middletown, Middlesex, Connecticut, USA",@S_2078652499@;@S_2091755359@;@S_2078655729@;@S_2080784115@,Joseph Hubbard,9,1702
+@I1712003611@,@F7@,Marriage,29 Aug 1728,"Middletown, Middlesex, Connecticut, United States",@S_2078914072@;@S_2078914072@;@S_2078655729@,Joseph Hubbard,9,1728
+@I1712003611@,,Death,02 JAN 1789,"Middletown, Middlesex, Connecticut, USA",@S_2091755359@;@S_2078655729@;@S_2081284718@,Joseph Hubbard,9,1789
+@I1712003611@,,Residence,,Glastonbury,@S_2078914072@,Joseph Hubbard,9,
+@I1712003611@,,Residence,,Middletown,@S_2078914072@,Joseph Hubbard,9,
+@I1712003611@,,Residence,,United States,@S_2091755359@,Joseph Hubbard,9,
+@I1712003663@,,Birth,23 FEB 1710,"Eastbury, Hartford, Connecticut, USA",,Elizabeth Hollister,9,1710
+@I1712003663@,@F7@,Marriage,29 Aug 1728,"Middletown, Middlesex, Connecticut, United States",@S_2078914072@;@S_2078914072@;@S_2078655729@,Elizabeth Hollister,9,1728
+@I1712003663@,,Death,01 FEB 1785,"Middletown, Middlesex, Connecticut, USA",@S_2091755359@,Elizabeth Hollister,9,1785
+@I1712003663@,,Residence,,United States,@S_2091755359@,Elizabeth Hollister,9,
+@I1712023863@,,Birth,30 Jul 1678,"Middletown, Middlesex, Connecticut, United States",@S_2091755359@,John J Hubbard,10,1678
+@I1712023863@,@F291@,Marriage,07 FEB 1703,"Middletown, Middlesex, Connecticut, USA",@S_2078914072@;@S_2078659651@,John J Hubbard,10,1703
+@I1712023863@,,Death,2 Jan 1727,"Middletown, Middlesex, Connecticut, United States",@S_2091755359@,John J Hubbard,10,1727
+@I1712023943@,,Birth,15 Nov 1685,"Middletown, Middlesex, Connecticut, United States",@S_2078659651@,Mary Phillips,10,1685
+@I1712023943@,@F291@,Marriage,07 FEB 1703,"Middletown, Middlesex, Connecticut, USA",@S_2078914072@;@S_2078659651@,Mary Phillips,10,1703
+@I1712023943@,,Death,21 Oct 1736,"Middletown, Middlesex, Connecticut, United States",@S_2078658901@;@S_1618654201@,Mary Phillips,10,1736
+@I1712042053@,,Birth,10 DEC 1643,"Hartford, Hartford, Connecticut, USA",,"Joseph Sr, Hubbard",11,1643
+@I1712042053@,@F227@,Marriage,29 Dec 1670,"Middletown, Middlesex, Connecticut, United States",,"Joseph Sr, Hubbard",11,1670
+@I1712042053@,,Death,26 DEC 1686,Middletown Middlesex CT USA,,"Joseph Sr, Hubbard",11,1686
+@I1712042107@,,Birth,24 FEB 1646,"Farmington, Hartford, Connecticut, USA",@S_2078652499@,Mary Porter,11,1646
+@I1712042107@,@F227@,Marriage,29 Dec 1670,"Middletown, Middlesex, Connecticut, United States",,Mary Porter,11,1670
+@I1712042107@,,Death,10 JUN 1707,"Middletown, Middlesex, Connecticut, USA",,Mary Porter,11,1707
+@I1712042107@,,Residence,,USA,@S_2094218464@,Mary Porter,11,
+@I1712052236@,,Birth,14 MAR 1601,"Glastonbury, Somerset, England",@S_2078655729@;@S_2078655729@,George Hubbard Sr.,12,1601
+@I1712052236@,@F196@,Marriage,1639,"Hartford, Middlesex, CT",@S_2078655729@,George Hubbard Sr.,12,1639
+@I1712052236@,,Marriage,1640,"Hartford, Middlesex, CT",@S_2078655729@,George Hubbard Sr.,12,1640
+@I1712052236@,,Death,18 Mar 1684,"Middletown Riverside Cemetery, Middlesex, Connecticut, United States",@S_2078658901@;@S_2078655729@;@S_2078655729@,George Hubbard Sr.,12,1684
+@I1712052289@,,Birth,1618,"Hartford, Hartford, Connecticut, United States",,Elizabeth Watts,12,1618
+@I1712052289@,@F196@,Marriage,1639,"Hartford, Middlesex, CT",@S_2078655729@,Elizabeth Watts,12,1639
+@I1712052289@,,Death,6 Dec 1702,"Middletown, Middlesex, Connecticut, United States",,Elizabeth Watts,12,1702
+@I1712100739@,,Birth,25 Jan 1595,"St Marys, Kent, England",,Richard Watts,13,1595
+@I1712100739@,,Death,20 Mar 1654,"Hartford, Hartford, Connecticut, United States",,Richard Watts,13,1654
+@I1712100817@,,Birth,1594,"Banbury, Oxfordshire, England",,Elizabeth Duck,13,1594
+@I1712100817@,,Death,28 Feb 1666,"Hartford, Hartford, Connecticut, United States",,Elizabeth Duck,13,1666
+@I1712406317@,,Birth,,"Minburn, Dallas, Iowa, USA",,Hubbard,1,
+@I1712407964@,,Birth,17 Jun 1901,"Minburn, Dallas, Iowa, USA",@S_2078661293@;@S_2078643682@;@S_2078644030@;@S_2078632202@;@S_2078625900@;@S_1618654996@,Floyd M Burket,2,1901
+@I1712407964@,,Residence,1910,"Beaver, Dallas, Iowa",@S_2078625900@,Floyd M Burket,2,1910
+@I1712407964@,,Residence,1915,Beaver,@S_2078661293@,Floyd M Burket,2,1915
+@I1712407964@,,Residence,1920,"Beaver, Dallas, Iowa",@S_2078644030@,Floyd M Burket,2,1920
+@I1712407964@,,Residence,1930,"Beaver, Dallas, Iowa",@S_2078632202@,Floyd M Burket,2,1930
+@I1712407964@,,Death,Feb 1981,"Minburn, Dallas, Iowa, United States of America",@S_2078643682@;@S_1618654996@,Floyd M Burket,2,1981
+@I1712410646@,,Birth,Dec 1870,"Pennsylvania, USA",@S_2078661293@;@S_1618655297@;@S_2078644030@;@S_2078632202@;@S_2078661936@;@S_2078661961@;@S_2078644382@;@S_2078625900@;@S_1618654996@,John M Burket,3,1870
+@I1712410646@,,Residence,1880,"Sugar Grove, Dallas, Iowa, United States",@S_2078661936@,John M Burket,3,1880
+@I1712410646@,,Residence,1895,"Adel, Dallas, Iowa",@S_2078661961@,John M Burket,3,1895
+@I1712410646@,@F197@,Marriage,1897,,@S_2078644382@;@S_2078644382@,John M Burket,3,1897
+@I1712410646@,,Residence,1900,"Beaver Township, Dallas, Iowa",@S_2078644382@,John M Burket,3,1900
+@I1712410646@,,Residence,1910,"Beaver, Dallas, Iowa",@S_2078625900@,John M Burket,3,1910
+@I1712410646@,,Residence,1915,Beaver,@S_2078661293@,John M Burket,3,1915
+@I1712410646@,,Residence,1920,"Beaver, Dallas, Iowa",@S_2078644030@,John M Burket,3,1920
+@I1712410646@,,Residence,1930,"Sugar Grove, Dallas, Iowa",@S_2078632202@,John M Burket,3,1930
+@I1712410646@,,Residence,1 Apr 1940,"Minburn, Dallas, Iowa, United States",@S_1618655297@,John M Burket,3,1940
+@I1712410646@,,Death,1961,"Minburn, Dallas, Iowa, United States of America",@S_1618654996@,John M Burket,3,1961
+@I1712410672@,,Birth,1878,"Dallas County, IA",@S_2078661293@;@S_1618655297@;@S_2078644030@;@S_2078632202@;@S_2078661936@;@S_2078661961@;@S_2078644382@;@S_2078625900@,Mary Jane Flinn,3,1878
+@I1712410672@,,Residence,1880,"Boone, Dallas, Iowa, United States",@S_2078661936@,Mary Jane Flinn,3,1880
+@I1712410672@,,Residence,1895,"Adel, Dallas, Iowa",@S_2078661961@,Mary Jane Flinn,3,1895
+@I1712410672@,@F197@,Marriage,1897,,@S_2078644382@;@S_2078644382@,Mary Jane Flinn,3,1897
+@I1712410672@,,Residence,1900,"Beaver Township, Dallas, Iowa",@S_2078644382@,Mary Jane Flinn,3,1900
+@I1712410672@,,Residence,1910,"Beaver, Dallas, Iowa",@S_2078625900@,Mary Jane Flinn,3,1910
+@I1712410672@,,Residence,1915,Beaver,@S_2078661293@,Mary Jane Flinn,3,1915
+@I1712410672@,,Residence,1920,"Beaver, Dallas, Iowa",@S_2078644030@,Mary Jane Flinn,3,1920
+@I1712410672@,,Residence,1930,"Sugar Grove, Dallas, Iowa",@S_2078632202@,Mary Jane Flinn,3,1930
+@I1712410672@,,Residence,1 Apr 1940,"Minburn, Dallas, Iowa, United States",@S_1618655297@,Mary Jane Flinn,3,1940
+@I1712410672@,,Death,1948,"Minburn, Dallas, Iowa, United States of America",,Mary Jane Flinn,3,1948
+@I1712447248@,,Birth,15 Dec 1902,Iowa,@S_2078661293@;@S_2078643682@;@S_2078644030@;@S_2078632202@;@S_2078625900@;@S_2078625900@,Lucille J Ellerman,2,1902
+@I1712447248@,,Residence,1910,"Grant, Dallas, Iowa",@S_2078625900@,Lucille J Ellerman,2,1910
+@I1712447248@,,Residence,1920,"Grant, Dallas, Iowa",@S_2078644030@,Lucille J Ellerman,2,1920
+@I1712447248@,,Residence,1 Jan 1925,Grant,@S_2078661293@,Lucille J Ellerman,2,1925
+@I1712447248@,,Residence,1930,"Beaver, Dallas, Iowa",@S_2078632202@,Lucille J Ellerman,2,1930
+@I1712447248@,,Death,Mar 1970,"Minburn, Dallas, Iowa, United States of America",@S_2078643682@,Lucille J Ellerman,2,1970
+@I1712449518@,,Birth,15 Dec 1873,Iowa,@S_2078661293@;@S_2078661293@;@S_1618655297@;@S_2078644030@;@S_2078632202@;@S_2078662932@;@S_2078661936@;@S_2078644382@;@S_2078625900@,William H Ellerman,3,1873
+@I1712449518@,,Residence,1880,"Grant, Dallas, Iowa, United States",@S_2078661936@,William H Ellerman,3,1880
+@I1712449518@,,Residence,1900,"Grant Township, Dallas, Iowa",@S_2078644382@,William H Ellerman,3,1900
+@I1712449518@,@F184@,Marriage,1900,,@S_2078644382@;@S_2078644382@,William H Ellerman,3,1900
+@I1712449518@,,Residence,1910,"Grant, Dallas, Iowa",@S_2078625900@,William H Ellerman,3,1910
+@I1712449518@,,Residence,1915,Grant,@S_2078661293@,William H Ellerman,3,1915
+@I1712449518@,,Residence,1920,"Grant, Dallas, Iowa",@S_2078644030@,William H Ellerman,3,1920
+@I1712449518@,,Residence,1 Jan 1925,Grant,@S_2078661293@,William H Ellerman,3,1925
+@I1712449518@,,Residence,1930,"Grant, Dallas, Iowa",@S_2078632202@,William H Ellerman,3,1930
+@I1712449518@,,Residence,1935-1993,"Dallas Center, IA",@S_2078663049@,William H Ellerman,3,1935
+@I1712449518@,,Residence,1 Apr 1940,"Dallas Center, Dallas, Iowa, United States",@S_1618655297@,William H Ellerman,3,1940
+@I1712449518@,,Death,1959,"Dallas County, Iowa, USA",,William H Ellerman,3,1959
+@I1712449518@,,Residence,,"Dallas, Iowa",@S_2078662932@,William H Ellerman,3,
+@I1712449520@,,Birth,11 Sep 1881,Iowa,@S_2078661293@;@S_1618655297@;@S_2078643682@;@S_2078644030@;@S_2078632202@;@S_2078644382@;@S_2078625900@,Maude Worster,3,1881
+@I1712449520@,,Residence,1900,"Grant Township, Dallas, Iowa",@S_2078644382@,Maude Worster,3,1900
+@I1712449520@,@F184@,Marriage,1900,,@S_2078644382@;@S_2078644382@,Maude Worster,3,1900
+@I1712449520@,,Residence,1910,"Grant, Dallas, Iowa",@S_2078625900@,Maude Worster,3,1910
+@I1712449520@,,Residence,1920,"Grant, Dallas, Iowa",@S_2078644030@,Maude Worster,3,1920
+@I1712449520@,,Residence,1 Jan 1925,Grant,@S_2078661293@,Maude Worster,3,1925
+@I1712449520@,,Residence,1930,"Grant, Dallas, Iowa",@S_2078632202@,Maude Worster,3,1930
+@I1712449520@,,Residence,1 Apr 1940,"Dallas Center, Dallas, Iowa, United States",@S_1618655297@,Maude Worster,3,1940
+@I1712449520@,,Death,Nov 1974,"Dallas Center, Dallas, Iowa, United States of America",@S_2078643682@,Maude Worster,3,1974
+@I1712510257@,,Birth,"November 25, 1843","Hannover, Stadt Hannover, Niedersachsen, Germany",@S_2078644030@;@S_2078661936@;@S_2078644382@;@S_2078625900@;@S_1618654996@,Charles F Ellerman,4,1843
+@I1712510257@,,Arrival,1853,"New Orleans, Orleans, Louisiana, USA",@S_2078644030@,Charles F Ellerman,4,1853
+@I1712510257@,,Residence,abt 1870,"Beardstown, Cass, Illinois, USA",,Charles F Ellerman,4,1870
+@I1712510257@,,Arrival,1871,"Polk County, Iowa, USA",,Charles F Ellerman,4,1871
+@I1712510257@,,Arrival,1872,"Dallas County, Iowa, USA",,Charles F Ellerman,4,1872
+@I1712510257@,@F283@,Marriage,28 May 1873,"Dallas, IA",@S_2078747553@;@S_2078747553@;@S_2078644382@;@S_2078644382@,Charles F Ellerman,4,1873
+@I1712510257@,,Residence,1880,"Grant, Dallas, Iowa, United States",@S_2079480001@,Charles F Ellerman,4,1880
+@I1712510257@,,Residence,1900,"Grant Township, Dallas, Iowa",@S_2078644382@,Charles F Ellerman,4,1900
+@I1712510257@,,Residence,1901,"Dallas, Iowa",@S_2079018590@,Charles F Ellerman,4,1901
+@I1712510257@,,Residence,1905,Dallas Center,@S_2078661293@,Charles F Ellerman,4,1905
+@I1712510257@,,Residence,1910,"Dallas Center, Dallas, Iowa",@S_2078625900@,Charles F Ellerman,4,1910
+@I1712510257@,,Residence,1916,"Dallas, Iowa",@S_2079018590@,Charles F Ellerman,4,1916
+@I1712510257@,,Residence,1920,"Adel, Dallas, Iowa",@S_2078644030@,Charles F Ellerman,4,1920
+@I1712510257@,,Death,6 Mar 1923,,@S_1618654996@,Charles F Ellerman,4,1923
+@I1712510257@,,Residence,,"Iowa, USA",@S_2079484397@,Charles F Ellerman,4,
+@I1712510259@,,Birth,25 June 1851,New York,@S_2078661293@;@S_2078661293@;@S_1618655297@;@S_2078644030@;@S_2078632202@;@S_2078661936@;@S_2078649743@;@S_2078644382@;@S_2078747660@;@S_2078625900@;@S_1618654996@,Jane E. Stroud,4,1851
+@I1712510259@,,Residence,1860,"Union, Porter, Indiana, United States",@S_2078747660@,Jane E. Stroud,4,1860
+@I1712510259@,,Residence,1870,"Grant, Dallas, Iowa, United States",@S_2078649743@,Jane E. Stroud,4,1870
+@I1712510259@,@F283@,Marriage,28 May 1873,"Dallas, IA",@S_2078747553@;@S_2078747553@;@S_2078644382@;@S_2078644382@,Jane E. Stroud,4,1873
+@I1712510259@,,Residence,1880,"Grant, Dallas, Iowa, United States",@S_2078661936@,Jane E. Stroud,4,1880
+@I1712510259@,,Residence,1900,"Grant Township, Dallas, Iowa",@S_2078644382@,Jane E. Stroud,4,1900
+@I1712510259@,,Residence,1910,"Dallas Center, Dallas, Iowa",@S_2078625900@,Jane E. Stroud,4,1910
+@I1712510259@,,Residence,1915,Dallas Center,@S_2078661293@,Jane E. Stroud,4,1915
+@I1712510259@,,Residence,1920,"Adel, Dallas, Iowa",@S_2078644030@,Jane E. Stroud,4,1920
+@I1712510259@,,Residence,1 Jan 1925,Dallas Center,@S_2078661293@,Jane E. Stroud,4,1925
+@I1712510259@,,Residence,1930,"Adel, Dallas, Iowa",@S_2078632202@,Jane E. Stroud,4,1930
+@I1712510259@,,Residence,1935,"Dallas Center, Dallas, Iowa",@S_1618655297@,Jane E. Stroud,4,1935
+@I1712510259@,,Residence,1 Apr 1940,"Dallas Center, Dallas, Iowa, United States",@S_1618655297@,Jane E. Stroud,4,1940
+@I1712510259@,,Death,"Jan. 8, 1941","Dallas Center, Dallas, Iowa, USA",@S_1618654996@,Jane E. Stroud,4,1941
+@I1712510259@,,Burial,,"Dallas Center, Dallas County, Iowa, USA",@S_1618654996@,Jane E. Stroud,4,
+@I1713250222@,,Birth,15 MAR 1684,"Wethersfield, Hartford, Connecticut, USA",,Ephraim Hollister,10,1684
+@I1713250222@,@F160@,Marriage,1 Apr 1707,"Glastonbury, Hartford, Connecticut, United States",,Ephraim Hollister,10,1707
+@I1713250222@,,Death,1733,"Glastonbury, Hartford, Connecticut, USA",,Ephraim Hollister,10,1733
+@I1713250233@,,Birth,1696,"Stamford, Fairfield, Connecticut, USA",,Elizabeth Green,10,1696
+@I1713250233@,@F160@,Marriage,1 Apr 1707,"Glastonbury, Hartford, Connecticut, United States",,Elizabeth Green,10,1707
+@I1713250233@,,Death,1733,"Glastonbury, Hartford, Connecticut, USA",,Elizabeth Green,10,1733
+@I1713252811@,,Birth,1642,"Wethersfield, Hartford, Connecticut, United States",,John Hollister,11,1642
+@I1713252811@,@F328@,Marriage,20 Nov 1667,"Wethersfield, Hartford, Connecticut, United States",,John Hollister,11,1667
+@I1713252811@,,Death,24 Nov 1711,"Glastonbury, Hartford, Connecticut, United States",,John Hollister,11,1711
+@I1713252825@,,Birth,8 Aug 1649,"Wethersfield, Hartford, Connecticut, United States",,Sarah Goodrich,11,1649
+@I1713252825@,@F328@,Marriage,20 Nov 1667,"Wethersfield, Hartford, Connecticut, United States",,Sarah Goodrich,11,1667
+@I1713252825@,,Death,24 Nov 1700,"Glastonbury, Hartford, Connecticut, United States",,Sarah Goodrich,11,1700
+@I1713259421@,,Birth,1612,"Bristol, Somerset, England",,John Hollister,12,1612
+@I1713259421@,@F150@,Marriage,1640,"Wethersfield, Hartford, Connecticut, United States",,John Hollister,12,1640
+@I1713259421@,,Death,3 Apr 1665,"Wethersfield, Hartford, Connecticut, United States",,John Hollister,12,1665
+@I1713259434@,,Birth,24 May 1618,"South Trundle, Somerset, England",,Joanna Joan Treat,12,1618
+@I1713259434@,@F150@,Marriage,1640,"Wethersfield, Hartford, Connecticut, United States",,Joanna Joan Treat,12,1640
+@I1713259434@,,Death,Oct 1694,"Wethersfield, Hartford, Connecticut, United States",,Joanna Joan Treat,12,1694
+@I1713265228@,,Birth,1575,"Stone, Hertfordshire, England",,Thomas HALE,13,1575
+@I1713265228@,,Death,19 Oct 1630,"Watton At Stone, Hertfordshire, England",,Thomas HALE,13,1630
+@I1713265235@,,Birth,1580,"Little Munden, Hertfordshire, England",,Joan KIRBY,13,1580
+@I1713265235@,,Death,29 Oct 1640,,,Joan KIRBY,13,1640
+@I1713526860@,,Birth,22 Feb 1837,"West Virginia, USA",@S_2078661936@;@S_2078644382@;@S_2078625900@;@S_1618067156@,Mary Emily Ireland,4,1837
+@I1713526860@,@F241@,Marriage,23 Sep 1857,"Sarpy, Nebraska",@S_2081108937@,Mary Emily Ireland,4,1857
+@I1713526860@,,Residence,1880,"Bellevue, Sarpy, Nebraska, United States",@S_2078661936@,Mary Emily Ireland,4,1880
+@I1713526860@,,Residence,1900,"Springfield Precinct (Incl. Sarpy County Alms House), Sarpy, Nebraska",@S_2078644382@,Mary Emily Ireland,4,1900
+@I1713526860@,,Residence,1910,"Springfield, Sarpy, Nebraska",@S_2078625900@,Mary Emily Ireland,4,1910
+@I1713526860@,,Death,20 Nov 1911,"Sarpy, Nebraska, United States",@S_1618067156@,Mary Emily Ireland,4,1911
+@I1714767314@,,Birth,"October 31, 1842","North Woodbury, Blair, Pennsylvania, United States",@S_2078661293@;@S_2078661293@;@S_2078644030@;@S_2078661936@;@S_2078649743@;@S_2078661961@;@S_2078644382@;@S_2078625900@;@S_2078728354@;@S_2078728354@;@S_1618654996@,George M Burket,4,1842
+@I1714767314@,,Residence,1850,"North Woodbury, Blair, Pennsylvania",@S_2078728354@,George M Burket,4,1850
+@I1714767314@,,Military service,"September 19, 1863","Pennsylvania, United States",,George M Burket,4,1863
+@I1714767314@,,Military service,"July 14, 1865",,,George M Burket,4,1865
+@I1714767314@,@F296@,Marriage,December 26th 1867,"Hollidaysburg, Blair, Pennsylvania, USA",@S_2078644382@;@S_2078644382@,George M Burket,4,1867
+@I1714767314@,,Residence,1870,"Martinsburg, Blair, Pennsylvania, United States",@S_2078649743@,George M Burket,4,1870
+@I1714767314@,,Arrival,abt 1879,"Dallas County, Iowa, USA",,George M Burket,4,1879
+@I1714767314@,,Residence,1880,"Sugar Grove, Dallas, Iowa, United States",@S_2078661936@,George M Burket,4,1880
+@I1714767314@,,Residence,1885,Sugar Grove,@S_2078661293@,George M Burket,4,1885
+@I1714767314@,,Residence,1895,"Adel, Dallas, Iowa",@S_2078661961@,George M Burket,4,1895
+@I1714767314@,,Residence,1900,"Dallas Center Town, Dallas, Iowa",@S_2078644382@,George M Burket,4,1900
+@I1714767314@,,Residence,1901,"Dallas, Iowa",@S_2079018590@,George M Burket,4,1901
+@I1714767314@,,Residence,1910,"Dallas Center, Dallas, Iowa",@S_2078625900@,George M Burket,4,1910
+@I1714767314@,,Residence,1915,Dallas Center,@S_2078661293@,George M Burket,4,1915
+@I1714767314@,,Residence,1920,"Adel, Dallas, Iowa",@S_2078644030@,George M Burket,4,1920
+@I1714767314@,,Death,"January 6, 1924","Dallas Center, Dallas, Iowa, United States",@S_1618654996@,George M Burket,4,1924
+@I1714767314@,,Residence,,"Blair County, Pennsylvania",@S_2080933581@,George M Burket,4,
+@I1714767314@,,Residence,,"Blair County, Pennsylvania, USA",@S_2079616205@,George M Burket,4,
+@I1714769276@,,Birth,"April 20, 1844","Martinsburg, Blair, Pennsylvania, USA",@S_2078661293@;@S_2078661293@;@S_2078644030@;@S_2078661936@;@S_2078649743@;@S_2078661961@;@S_2078644382@;@S_2078625900@;@S_1618654996@,Barbara Ellen Snowberger,4,1844
+@I1714769276@,@F296@,Marriage,December 26th 1867,"Hollidaysburg, Blair, Pennsylvania, USA",@S_2078644382@;@S_2078644382@,Barbara Ellen Snowberger,4,1867
+@I1714769276@,,Residence,1870,"Martinsburg, Blair, Pennsylvania, United States",@S_2078649743@,Barbara Ellen Snowberger,4,1870
+@I1714769276@,,Residence,1880,"Sugar Grove, Dallas, Iowa, United States",@S_2078661936@,Barbara Ellen Snowberger,4,1880
+@I1714769276@,,Residence,1885,Sugar Grove,@S_2078661293@,Barbara Ellen Snowberger,4,1885
+@I1714769276@,,Residence,1895,"Adel, Dallas, Iowa",@S_2078661961@,Barbara Ellen Snowberger,4,1895
+@I1714769276@,,Residence,1900,"Dallas Center Town, Dallas, Iowa",@S_2078644382@,Barbara Ellen Snowberger,4,1900
+@I1714769276@,,Residence,1900,"Dallas Center town, Dallas, Iowa",@S_2078644382@,Barbara Ellen Snowberger,4,1900
+@I1714769276@,,Residence,1910,"Dallas Center, Dallas, Iowa",@S_2078625900@,Barbara Ellen Snowberger,4,1910
+@I1714769276@,,Residence,1915,Dallas Center,@S_2078661293@,Barbara Ellen Snowberger,4,1915
+@I1714769276@,,Residence,1920,"Adel, Dallas, Iowa",@S_2078644030@,Barbara Ellen Snowberger,4,1920
+@I1714769276@,,Death,15 Feb 1920,"Dallas Center, Dallas, Iowa, United States",@S_1618654996@,Barbara Ellen Snowberger,4,1920
+@I1714769276@,,Burial,,"Dallas Center, Dallas County, Iowa, USA",@S_1618654996@,Barbara Ellen Snowberger,4,
+@I1715158486@,,Birth,17 Nov 1838,"Lawrence, Indiana, United States",@S_2078661293@;@S_2078661293@;@S_2078644030@;@S_2078661936@;@S_2078661961@;@S_2078644382@;@S_2078728354@;@S_1618654996@,Austin Flinn,4,1838
+@I1715158486@,,Residence,1850,"Flinn, Lawrence, Indiana",@S_2078728354@,Austin Flinn,4,1850
+@I1715158486@,@F334@,Marriage,22 Nov 1860,"Lawrence, Indiana, United States",,Austin Flinn,4,1860
+@I1715158486@,,Residence,abt 1862,"Tunnelton, Indiana, USA",@S_2079616205@,Austin Flinn,4,1862
+@I1715158486@,,Military service,abt 1865,Indiana,,Austin Flinn,4,1865
+@I1715158486@,,Arrival,abt 1866,"Boone County, Iowa",,Austin Flinn,4,1866
+@I1715158486@,,Residence,1880,"Boone, Dallas, Iowa, United States",@S_2078661936@,Austin Flinn,4,1880
+@I1715158486@,,Residence,1885,Boone,@S_2078661293@,Austin Flinn,4,1885
+@I1715158486@,,Residence,1895,"Adel, Dallas, Iowa",@S_2078661961@,Austin Flinn,4,1895
+@I1715158486@,,Residence,1900,"Adel Town, Dallas, Iowa",@S_2078644382@,Austin Flinn,4,1900
+@I1715158486@,,Residence,1905,"Adel Town, Dallas, Iowa",@S_2078661293@,Austin Flinn,4,1905
+@I1715158486@,,Residence,1915,Adams,@S_2078661293@,Austin Flinn,4,1915
+@I1715158486@,,Residence,1920,"Adams, Dallas, Iowa",@S_2078644030@,Austin Flinn,4,1920
+@I1715158486@,,Death,10 Oct 1920,"Dallas, Dallas, Iowa, United States",@S_2079616122@;@S_1618654996@,Austin Flinn,4,1920
+@I1715158486@,,Residence,,"Tunnelton, Indiana",@S_2080933581@,Austin Flinn,4,
+@I1715158488@,,Birth,3 Feb 1843,"Lawrence, Indiana, USA",@S_2078661293@;@S_2078661936@;@S_2078661961@;@S_2078644382@;@S_2078728354@,Mary A. Smith,4,1843
+@I1715158488@,,Residence,1850,"Perry, Delaware, Indiana",@S_2078728354@,Mary A. Smith,4,1850
+@I1715158488@,@F334@,Marriage,22 Nov 1860,"Lawrence, Indiana, United States",,Mary A. Smith,4,1860
+@I1715158488@,,Residence,1880,"Boone, Dallas, Iowa, United States",@S_2078661936@,Mary A. Smith,4,1880
+@I1715158488@,,Residence,1885,Boone,@S_2078661293@,Mary A. Smith,4,1885
+@I1715158488@,,Residence,1895,"Adel, Dallas, Iowa",@S_2078661961@,Mary A. Smith,4,1895
+@I1715158488@,,Residence,1900,"Adel Town, Dallas, Iowa",@S_2078644382@,Mary A. Smith,4,1900
+@I1715158488@,,Death,17 Mar 1904,"Waukee, Dallas County, Iowa, USA",,Mary A. Smith,4,1904
+@I1715173231@,,Birth,1814,"Lawrence, Indiana, USA",@S_2078747660@;@S_2078728354@,Aaron Flinn,5,1814
+@I1715173231@,@F137@,Marriage,7 Jul 1833,"Lawrence County, Indiana, United States",@S_2078754295@,Aaron Flinn,5,1833
+@I1715173231@,,Residence,1850,"Flinn, Lawrence, Indiana",@S_2078728354@,Aaron Flinn,5,1850
+@I1715173231@,,Residence,1860,"Flinn, Lawrence, Indiana, United States",@S_2078747660@,Aaron Flinn,5,1860
+@I1715173231@,,Death,28 Jun 1895,"Pinhook, Lawrence County, Indiana, USA",,Aaron Flinn,5,1895
+@I1715173270@,,Birth,22 Mar 1815,"Lincoln County, NC",@S_2078747660@;@S_2078728354@;@S_1618053468@,Jane Edwards,5,1815
+@I1715173270@,,Marriage,8 Oct 1832,"Lawrence, Indiana",,Jane Edwards,5,1832
+@I1715173270@,@F137@,Marriage,7 Jul 1833,"Lawrence County, Indiana, United States",@S_2078754295@,Jane Edwards,5,1833
+@I1715173270@,,Residence,1850,"Flinn, Lawrence, Indiana",@S_2078728354@,Jane Edwards,5,1850
+@I1715173270@,,Residence,1860,"Flinn, Lawrence, Indiana, United States",@S_2078747660@,Jane Edwards,5,1860
+@I1715173270@,,Death,2 Mar 1865,"Pinhook, Lawrence County, Indiana, USA",@S_1618053468@,Jane Edwards,5,1865
+@I1715988239@,,Birth,18 June 1846,"Bavaria, Germany",@S_2078661293@;@S_2078644030@;@S_2078625900@;@S_1618654996@,Fredrick Worster,4,1846
+@I1715988239@,,Arrival,1850,"Coshocton County, Ohio, USA",,Fredrick Worster,4,1850
+@I1715988239@,,Arrival,1868,"Washington County, Iowa, USA",,Fredrick Worster,4,1868
+@I1715988239@,,Arrival,1870,"Dallas County, Iowa, USA",,Fredrick Worster,4,1870
+@I1715988239@,@F131@,Marriage,"Spring, 1870","Coshocton County, Ohio, USA",,Fredrick Worster,4,1870
+@I1715988239@,,Residence,1885,Grant,@S_2078661293@,Fredrick Worster,4,1885
+@I1715988239@,,Residence,1910,"Dallas Center, Dallas, Iowa",@S_2078625900@,Fredrick Worster,4,1910
+@I1715988239@,,Residence,1920,"Adel, Dallas, Iowa",@S_2078644030@,Fredrick Worster,4,1920
+@I1715988239@,,Death,"September 25, 1925","Dallas Center, Dallas, Iowa, United States",@S_1618654996@,Fredrick Worster,4,1925
+@I1715989886@,,Birth,"February 3, 1852","Bavaria, Germany",@S_2078661293@;@S_2078661293@;@S_2078644030@;@S_2078644030@;@S_2078625900@,Sadie Drescher,4,1852
+@I1715989886@,,Arrival,1865,,@S_2078625900@,Sadie Drescher,4,1865
+@I1715989886@,,Arrival,1870,"Dallas County, Iowa, USA",,Sadie Drescher,4,1870
+@I1715989886@,@F131@,Marriage,"Spring, 1870","Coshocton County, Ohio, USA",,Sadie Drescher,4,1870
+@I1715989886@,,Residence,1885,Grant,@S_2078661293@,Sadie Drescher,4,1885
+@I1715989886@,,Residence,1910,"Dallas Center, Dallas, Iowa",@S_2078625900@,Sadie Drescher,4,1910
+@I1715989886@,,Residence,1915,Dallas Center,@S_2078661293@,Sadie Drescher,4,1915
+@I1715989886@,,Residence,1920,"Adel, Dallas, Iowa",@S_2078644030@,Sadie Drescher,4,1920
+@I1715989886@,,Death,"April 3, 1920","Dallas Center Town, Dallas, Iowa",,Sadie Drescher,4,1920
+@I1716112328@,,Birth,"October, 1810"," Newington, Oxfordshire, England",@S_2078649743@,William Stroud,5,1810
+@I1716112328@,,Residence,1851,Canada,,William Stroud,5,1851
+@I1716112328@,,Residence,1870,"Grant, Dallas, Iowa, United States",@S_2078649743@,William Stroud,5,1870
+@I1716112328@,,Death,"Aug. 1, 1898","Dallas Center, Dallas, Iowa, United States",,William Stroud,5,1898
+@I1716113303@,,Birth,Aug 1810,England,@S_2078649743@;@S_2078644382@,Mary Gunn,5,1810
+@I1716113303@,,Arrival,1849,,@S_2078644382@,Mary Gunn,5,1849
+@I1716113303@,,Arrival,1851,"New York, USA",,Mary Gunn,5,1851
+@I1716113303@,,Residence,Aug 1851,Canada,,Mary Gunn,5,1851
+@I1716113303@,,Residence,1870,"Grant, Dallas, Iowa, United States",@S_2078649743@,Mary Gunn,5,1870
+@I1716113303@,,Residence,1900,"Willow Township, Greene, Iowa",@S_2078644382@,Mary Gunn,5,1900
+@I1716113303@,,Death,"May 10, 1901","Dallas County, Iowa, USA",,Mary Gunn,5,1901
+@I1716917404@,,Birth,"28 Apr, 1803","Pennsylvania, United States",@S_2078649743@;@S_2078747660@;@S_2078659651@;@S_2078728354@,Adam Burket Jr.,5,1803
+@I1716917404@,@F257@,Marriage,1829,"Pennsylvania, United States",@S_2078659651@;@S_2078659651@,Adam Burket Jr.,5,1829
+@I1716917404@,,Residence,1840,"Bedford, Pennsylvania, United States",@S_2079153475@,Adam Burket Jr.,5,1840
+@I1716917404@,,Residence,1850,"North Woodbury, Blair, Pennsylvania",@S_2078728354@,Adam Burket Jr.,5,1850
+@I1716917404@,,Residence,1860,"North Woodbury, Blair, Pennsylvania, United States",@S_2078747660@,Adam Burket Jr.,5,1860
+@I1716917404@,,Death,"4 Nov, 1864","Henrietta, Blair County, Pennsylvania, USA",,Adam Burket Jr.,5,1864
+@I1716918522@,,Birth,abt 1812,"Pennsylvania, United States",@S_2078661936@;@S_2078747660@;@S_2078747660@;@S_2078659651@;@S_2078728354@;@S_2078728354@,Katherine Catharine Metzger,5,1812
+@I1716918522@,@F257@,Marriage,1829,"Pennsylvania, United States",@S_2078659651@;@S_2078659651@,Katherine Catharine Metzger,5,1829
+@I1716918522@,,Residence,1850,"North Woodbury, Blair, Pennsylvania",@S_2078728354@,Katherine Catharine Metzger,5,1850
+@I1716918522@,,Residence,1860,"North Woodbury, Blair, Pennsylvania, United States",@S_2078747660@,Katherine Catharine Metzger,5,1860
+@I1716918522@,,Residence,1880,"North Woodbury, Blair, Pennsylvania, United States",@S_2078661936@,Katherine Catharine Metzger,5,1880
+@I1716918522@,,Death,6 Aug 1886,,,Katherine Catharine Metzger,5,1886
+@I1718120211@,,Birth,1702 ?,Wales ?,,Benonni Merritt,9,1702
+@I1718120211@,@F146@,Marriage,1716,"Oyster Bay, Queens, New York, United States",,Benonni Merritt,9,1716
+@I1718120211@,,Death,20 Aug 1753,"Rye, Westchester, New York, United States",,Benonni Merritt,9,1753
+@I1718120223@,,Birth,1695 or 1697 ,"Oyster Bay, Queens, New York, United States",,Rosa Weeks,9,1695
+@I1718120223@,@F146@,Marriage,1716,"Oyster Bay, Queens, New York, United States",,Rosa Weeks,9,1716
+@I1718134791@,,Birth,1655,"Hempstead, Nassau, New York, United States",@S_2078655729@,Daniel Weeks,10,1655
+@I1718134791@,,Marriage,October 1690,,@S_2078655729@,Daniel Weeks,10,1690
+@I1718134791@,@F225@,Marriage,Oct 1690,"Long Island City, Queens, New York, United States",,Daniel Weeks,10,1690
+@I1718134791@,,Death,23 Mar 1698,"Oyster Bay, Nassau, New York, United States",@S_2078655729@,Daniel Weeks,10,1698
+@I1718134818@,,Birth,1672,"Long Island City, Queens, New York, United States",,Mary Alling,10,1672
+@I1718134818@,@F225@,Marriage,Oct 1690,"Long Island City, Queens, New York, United States",,Mary Alling,10,1690
+@I1718134818@,,Death,23 Mar 1698,"Long Island City, Queens, New York, United States",,Mary Alling,10,1698
+@I1718142231@,,Birth,1616,"Broadword, Devon, England",,FRANCIS Weekes,11,1616
+@I1718142231@,@F297@,Marriage,1641,"Providence, Providence, Rhode Island, United States",,FRANCIS Weekes,11,1641
+@I1718142231@,,Death,22 Jun 1689,"Gravesend, LI, New York, United States",,FRANCIS Weekes,11,1689
+@I1718142244@,,Birth,1626,"Devon, England",,Elizabeth LUTHER,11,1626
+@I1718142244@,@F297@,Marriage,1641,"Providence, Providence, Rhode Island, United States",,Elizabeth LUTHER,11,1641
+@I1718142244@,,Death,1673,"Oyster Bay, Nassau, New York, United States",,Elizabeth LUTHER,11,1673
+@I1718167365@,,Birth,1590,"Brodwell Kelley, Devon, England",,FRANCIS Weekes,12,1590
+@I1718167365@,,Death,28 Mar 1637,"Middlesex, Virginia, United States",,FRANCIS Weekes,12,1637
+@I1718167377@,,Birth,1595,"Awlington, Devon, England",,WILMOT Coffin,12,1595
+@I1718167377@,,Death,1623,,,WILMOT Coffin,12,1623
+@I1718172318@,,Birth,Abt. 1595,"Swansea, Bristol Co., MA",,Samuel Luther,12,1595
+@I1719103523@,,Birth,abt 1808,"Pennsylvania, United States",@S_2078649743@,? Snowberger,5,1808
+@I1719103523@,,Residence,1870,"Martinsburg, Blair, Pennsylvania, United States",@S_2078649743@,? Snowberger,5,1870
+@I1719559142@,,Birth,1760,"Washington, Franklin, Pennsylvania, United States",,Adam Burget,6,1760
+@I1719559142@,@F157@,Marriage,1785,"Montgomery, Franklin, Pennsylvania, United States",,Adam Burget,6,1785
+@I1719559142@,,Residence,1788,"Bedford, Pennsylvania",@S_1617114571@,Adam Burget,6,1788
+@I1719559142@,,Residence,1790,"Bedford, Pennsylvania, United States",@S_2081132957@,Adam Burget,6,1790
+@I1719559142@,,Death,1825,"Millerstown, Blair, Pennsylvania, United States",,Adam Burget,6,1825
+@I1719559217@,,Birth,1765,"Frederick, Frederick, Maryland, United States",@S_2078655729@;@S_2080784115@,Maria Adams Puterbaugh,6,1765
+@I1719559217@,@F157@,Marriage,1785,"Montgomery, Franklin, Pennsylvania, United States",,Maria Adams Puterbaugh,6,1785
+@I1719559217@,,Death,1848,"Morrisons Cove, Bedford, Pennsylvania, United States",@S_2078655729@,Maria Adams Puterbaugh,6,1848
+@I1719573711@,,Birth,1728,"Franklin, Pennsylvania, United States",,Peter Burget,7,1728
+@I1719573711@,,Death,,"Millerstown, Perry, Pennsylvania, United States",,Peter Burget,7,
+@I1720280933@,,Birth,28 Dec 1809,"Chatham, North Carolina, United States",@S_2078661293@;@S_2078649743@;@S_2078747660@;@S_2078728354@;@S_1618654996@,Candis Brewer,6,1809
+@I1720280933@,@F18@,Marriage,17 Aug 1826,"Christian, Kentucky, United States",,Candis Brewer,6,1826
+@I1720280933@,,Residence,1850,"Cedar District, Cedar, Missouri",@S_2078728354@,Candis Brewer,6,1850
+@I1720280933@,,Residence,1856,Rawles,@S_2078661293@,Candis Brewer,6,1856
+@I1720280933@,,Residence,1860,"Rawles, Mills, Iowa, United States",@S_2078747660@,Candis Brewer,6,1860
+@I1720280933@,,Residence,1870,"Rawles, Mills, Iowa, United States",@S_2078649743@,Candis Brewer,6,1870
+@I1720280933@,,Death,7 Sep 1873,"Rawles, Mills, Iowa, United States",@S_1618654996@,Candis Brewer,6,1873
+@I1720284842@,,Birth,25 Oct 1801,"Christian, Kentucky, United States",@S_2078661293@;@S_2078649743@;@S_2078747660@;@S_2078728354@;@S_1618654996@,Amos Williams,6,1801
+@I1720284842@,@F18@,Marriage,17 Aug 1826,"Christian, Kentucky, United States",,Amos Williams,6,1826
+@I1720284842@,,Residence,1830,"Christian, Kentucky, United States",@S_2080322629@,Amos Williams,6,1830
+@I1720284842@,,Residence,1840,"Polk, Missouri, United States",@S_2079153475@,Amos Williams,6,1840
+@I1720284842@,,Residence,1850,"Cedar District, Cedar, Missouri",@S_2078728354@,Amos Williams,6,1850
+@I1720284842@,,Residence,1856,Rawles,@S_2078661293@,Amos Williams,6,1856
+@I1720284842@,,Residence,1860,"Rawles, Mills, Iowa, United States",@S_2078747660@,Amos Williams,6,1860
+@I1720284842@,,Residence,1870,"Rawles, Mills, Iowa, United States",@S_2078649743@,Amos Williams,6,1870
+@I1720284842@,,Death,6 Mar 1876,"Rawles, Mills, Iowa, United States",@S_1618654996@,Amos Williams,6,1876
+@I1720290943@,,Birth,24 Nov 1774,"Wythe now, Smyth, Virginia, United States",,James Mastin Williams,7,1774
+@I1720290943@,@F96@,Marriage,3 Apr 1800,"Abingdon, Washington, Virginia, United States",@S_2078659651@,James Mastin Williams,7,1800
+@I1720290943@,,Death,3 Aug 1836,"Barren, Kentucky, United States",,James Mastin Williams,7,1836
+@I1720301942@,,Birth,5 Apr 1745,"Gwynedd, Montgomery, Pennsylvania, United States",@S_2078655729@,Jenkins Williams,8,1745
+@I1720301942@,@F284@,Marriage,1764,"Sugar Grove, Wythe, Virginia, United States",@S_2078655729@,Jenkins Williams,8,1764
+@I1720301942@,,Death,9 Nov 1829,"Sugar Grove, Wythe, Virginia, United States",@S_2078655729@,Jenkins Williams,8,1829
+@I1720301996@,,Birth,9 Apr 1749,"Moreland, Montgomery, Pennsylvania, USA",,Uriah Marks,8,1749
+@I1720301996@,@F284@,Marriage,1764,"Sugar Grove, Wythe, Virginia, United States",@S_2078655729@,Uriah Marks,8,1764
+@I1720301996@,,Residence,1830,"Wythe, Virginia, United States",@S_2080322629@,Uriah Marks,8,1830
+@I1720301996@,,Death,28 Jun 1830,"Sugar Grove, Wythe, Virginia, United States",,Uriah Marks,8,1830
+@I1720302033@,,Birth,21 Nov 1776,"Montgomery, Virginia, United States",@S_2078659651@;@S_2078728354@,Nancy West,7,1776
+@I1720302033@,@F96@,Marriage,3 Apr 1800,"Abingdon, Washington, Virginia, United States",@S_2078659651@,Nancy West,7,1800
+@I1720302033@,,Residence,1850,"Division 2, Barren, Kentucky",@S_2078728354@,Nancy West,7,1850
+@I1720302033@,,Death,10 Jul 1854,"Barren, Kentucky, United States",,Nancy West,7,1854
+@I1720406274@,,Birth,24 Sep 1692,"MARION, Chester, Pennsylvania, United States",,Richard Williams,9,1692
+@I1720406274@,,Death,8 May 1797,"Cameron Parish, Loudon, Virginia, United States",,Richard Williams,9,1797
+@I1720406304@,,Birth,1697,"Philadelphia, Delaware, Pennsylvania, United States",,MARGARET JONES EATON,9,1697
+@I1720406304@,,Birth,1697,"Wales, England",,MARGARET JONES EATON,9,1697
+@I1720406304@,,Marriage,1717,PA,,MARGARET JONES EATON,9,1717
+@I1720406304@,,Death,5 Sep 1795,"Cameron Parish, Loudon, Virginia, United States",,MARGARET JONES EATON,9,1795
+@I1720411339@,,Birth,1647,"Marion, Pembrokeshire, Wales",,Robert Williams,10,1647
+@I1720411339@,@F219@,Marriage,19 Apr 1691,"Marion, Chester, Pennsylvania, United States",,Robert Williams,10,1691
+@I1720411339@,,Death,1734,"Goshen, Chester, Pennsylvania, United States",,Robert Williams,10,1734
+@I1720411379@,,Birth,1670,"Goshen, Chester, Pennsylvania, United States",,Gwen Cadwallader,10,1670
+@I1720411379@,@F219@,Marriage,19 Apr 1691,"Marion, Chester, Pennsylvania, United States",,Gwen Cadwallader,10,1691
+@I1720411379@,,Death,1734,"Uwchlan, Chester, Pennsylvania, United States",,Gwen Cadwallader,10,1734
+@I1720425255@,,Birth,1621,"Marion, Pembrokeshire, Wales",,Ellis Williams,11,1621
+@I1720425255@,@F165@,Marriage,1646,"Pembrokeshire, Wales",,Ellis Williams,11,1646
+@I1720425255@,,Death,19 Apr 1691,"Merion, Chester, Pennsylvania, United States",,Ellis Williams,11,1691
+@I1720425273@,,Birth,1625,"Pembrokeshire, Wales",,Ellin Williams,11,1625
+@I1720425273@,@F165@,Marriage,1646,"Pembrokeshire, Wales",,Ellin Williams,11,1646
+@I1720425273@,,Death,1650,,,Ellin Williams,11,1650
+@I1723146280@,,Birth,28 Aug 1584,"Pitminster, Somerset, England",,Richard Treat,13,1584
+@I1723146280@,,Death,14 Feb 1669,"Wethersfield, Hartford, Connecticut, United States",,Richard Treat,13,1669
+@I1723146295@,,Birth,10 May 1594,"Trendle, Somerset, England",,Alice Gaylord,13,1594
+@I1723146295@,,Death,21 Oct 1614,"Wethersfield, Hartford, Connecticut, United States",,Alice Gaylord,13,1614
+@I1723150846@,,Birth,May 1616,"Probably near Bury St Edmonds, Suffolk, England",,William Goodrich,12,1616
+@I1723150846@,@F70@,Marriage,4 Oct 1648,"Hartford, Hartford, Connecticut, United States",,William Goodrich,12,1648
+@I1723150846@,,Death,1676,"Wethersfield, Hartford, Connecticut, United States",,William Goodrich,12,1676
+@I1723150874@,,Birth,27 Dec 1631,England,,Sarah Marvin,12,1631
+@I1723150874@,@F70@,Marriage,4 Oct 1648,"Hartford, Hartford, Connecticut, United States",,Sarah Marvin,12,1648
+@I1723150874@,,Death,16 Jan 1702,"Stratford, Fairfield, Connecticut, United States",,Sarah Marvin,12,1702
+@I1723183491@,,Birth,6 Mar 1769,"Wallingford, New Haven, Connecticut, USA",,Amos Tyler,7,1769
+@I1723183491@,@F289@,Marriage,1786,"New Haven, New Haven, Connecticut, United States",,Amos Tyler,7,1786
+@I1723183491@,,Residence,1790,"Cheshire, New Haven, Connecticut, United States",@S_2081132957@,Amos Tyler,7,1790
+@I1723183491@,,Residence,1800,"Cheshire, New Haven, Connecticut",@S_2078829948@,Amos Tyler,7,1800
+@I1723183491@,,Death,1868,"Eaton, Lorain, Ohio, USA",,Amos Tyler,7,1868
+@I1723183499@,,Birth,8 Dec 1769,"Woodbridge, New Haven, Connecticut, USA",@S_2078655729@;@S_2080784115@,Chloe Hine,7,1769
+@I1723183499@,@F289@,Marriage,1786,"New Haven, New Haven, Connecticut, United States",,Chloe Hine,7,1786
+@I1723183499@,,Death,1801,"Ridgeville, Cuyahoga, Ohio, USA",,Chloe Hine,7,1801
+@I1723194727@,,Birth,17 Jan 1713,"Wallingford, New Haven, Connecticut, United States",@S_2091755359@;@S_1618654201@;@S_2078659651@;@S_2078659651@;@S_1618654184@,Isaac Tyler,8,1713
+@I1723194727@,@F327@,Marriage,1760,"Wallingford, New Haven, Connecticut, United States",@S_2078659651@,Isaac Tyler,8,1760
+@I1723194727@,,Death,12 Apr 1801,"New Haven, New Haven, Connecticut, United States",@S_1618654201@;@S_1618654184@,Isaac Tyler,8,1801
+@I1723194742@,,Birth,6 Aug 1725,"Fairfield, Fairfield, Connecticut, United States",@S_2078659651@,Abigail Chauncey,8,1725
+@I1723194742@,@F327@,Marriage,1760,"Wallingford, New Haven, Connecticut, United States",@S_2078659651@,Abigail Chauncey,8,1760
+@I1723194742@,,Death,1770,"Fairfield, Fairfield, Connecticut, United States",,Abigail Chauncey,8,1770
+@I1723212960@,,Birth,1743,"New Haven, New Haven, Connecticut, United States",,Isaac Hine,8,1743
+@I1723212960@,@F202@,Marriage,6 Nov 1768,"Waterbury, New Haven, Connecticut, United States",@S_2078914072@,Isaac Hine,8,1768
+@I1723212960@,,Residence,1800,"Waterbury, New Haven, Connecticut",@S_2078829948@,Isaac Hine,8,1800
+@I1723212960@,,Death,3 Dec 1807,"Prospect, New Haven, Connecticut, United States",,Isaac Hine,8,1807
+@I1723212960@,,Residence,,Amity,@S_2078914072@,Isaac Hine,8,
+@I1723212963@,,Birth,29 Mar 1750,"Woodbridge, New Haven, Connecticut, United States",,Eunice Wilmot,8,1750
+@I1723212963@,@F202@,Marriage,6 Nov 1768,"Waterbury, New Haven, Connecticut, United States",@S_2078914072@,Eunice Wilmot,8,1768
+@I1723212963@,,Death,29 Dec 1806,"Prospect, New Haven, Connecticut, United States",,Eunice Wilmot,8,1806
+@I1723332707@,,Birth,29 Jun 1693,"Fairfield, Fairfield, Connecticut, United States",,Israel Chauncey,9,1693
+@I1723332707@,@F263@,Marriage,2 Feb 1721,"Fairfield, Fairfield, Connecticut, United States",,Israel Chauncey,9,1721
+@I1723332707@,,Death,Jan 1737,"Stratfield, Fairfield, Connecticut, United States",,Israel Chauncey,9,1737
+@I1723332722@,,Birth,24 Sep 1700,"Fairfield, Fairfield, Connecticut, United States",,Martha Wakeman,9,1700
+@I1723332722@,@F263@,Marriage,2 Feb 1721,"Fairfield, Fairfield, Connecticut, United States",,Martha Wakeman,9,1721
+@I1723332722@,,Death,1737,"Connecticut, United States",,Martha Wakeman,9,1737
+@I1723336216@,,Birth,3 Sep 1668,"Stratford, Fairfield, Connecticut, United States",,Charles Chauncey,10,1668
+@I1723336216@,@F64@,Marriage,29 Jun 1692,"Fairfield, Fairfield, Connecticut, United States",,Charles Chauncey,10,1692
+@I1723336216@,,Death,31 Dec 1714,"Stratford, Fairfield, Connecticut, United States",,Charles Chauncey,10,1714
+@I1723336230@,,Birth,25 Jul 1675,"Fairfield, Fairfield, Connecticut, United States",,Sarah Burr,10,1675
+@I1723336230@,@F64@,Marriage,29 Jun 1692,"Fairfield, Fairfield, Connecticut, United States",,Sarah Burr,10,1692
+@I1723336230@,,Death,15 Jun 1697,"Fairfield, Fairfield, Connecticut, United States",,Sarah Burr,10,1697
+@I1723343634@,,Birth,1633,"Roxbury, Norfolk, Massachusetts, United States",,John Burr,11,1633
+@I1723343634@,@F158@,Marriage,1659,"Roxbury, Suffolk, Massachusetts, United States",,John Burr,11,1659
+@I1723343634@,,Death,1694,"Fairfield, Fairfield, Connecticut, United States",,John Burr,11,1694
+@I1723343650@,,Birth,24 Jul 1631,"Bocking, Essex, England",,Sarah Fitch,11,1631
+@I1723343650@,@F158@,Marriage,1659,"Roxbury, Suffolk, Massachusetts, United States",,Sarah Fitch,11,1659
+@I1723343650@,,Death,Jun 1719,"Fairfield, Fairfield, Connecticut, United States",,Sarah Fitch,11,1719
+@I1723348330@,,Birth,1596,"Roxbury, Suffolk, England",,Jehue Burr,12,1596
+@I1723348330@,,Death,1654,"Fairfield, Fairfield, Connecticut, United States",,Jehue Burr,12,1654
+@I1723348340@,,Birth,1598,England,,Elizabeth Cable,12,1598
+@I1723348340@,,Death,1642,"Fairfield, Fairfield, Connecticut, United States",,Elizabeth Cable,12,1642
+@I1723353507@,,Birth,1590,"Bocking, Essex, England",,Thomas Fitch,12,1590
+@I1723353507@,,Death,Jan 1633,"Bocking, Essex, England",,Thomas Fitch,12,1633
+@I1723353525@,,Birth,29 Nov 1590,"Bocking, Essex, England",,Anna Reeve,12,1590
+@I1723353525@,,Death,20 Jan 1686,"Norwalk, Fairfield, Connecticut, United States",,Anna Reeve,12,1686
+@I1723357084@,,Birth,1659,"Fairfield, Fairfield, Connecticut, United States",@S_2078655729@,John Wakeman,10,1659
+@I1723357084@,@F102@,Marriage,24 Apr 1687,"Fairfield, Fairfield, Connecticut, United States",@S_2078655729@;@S_2078659651@,John Wakeman,10,1687
+@I1723357084@,,Death,15 Feb 1708,"Fairfield, Fairfield, Connecticut, United States",@S_2078655729@,John Wakeman,10,1708
+@I1723357105@,,Birth,24 Apr 1661,"Guilford, New Haven, Connecticut, United States",@S_2078659651@,Martha Hubbell,10,1661
+@I1723357105@,@F102@,Marriage,24 Apr 1687,"Fairfield, Fairfield, Connecticut, United States",@S_2078655729@;@S_2078659651@,Martha Hubbell,10,1687
+@I1723357105@,,Death,5 Jun 1710,"Fairfield, Fairfield, Connecticut, United States",,Martha Hubbell,10,1710
+@I1723385982@,,Birth,26 Oct 1691,"Milford, New Haven, Connecticut, United States",,John Tyler,9,1691
+@I1723385982@,@F215@,Marriage,14 Jan 1694,"Wallingford, New Haven, Connecticut, United States",,John Tyler,9,1694
+@I1723385982@,,Death,22 Nov 1741,"Wallingford, New Haven, Connecticut, United States",,John Tyler,9,1741
+@I1723385996@,,Birth,7 Jan 1674,"Wallingford, New Haven, Connecticut, United States",,Abigail Hall,9,1674
+@I1723385996@,@F215@,Marriage,14 Jan 1694,"Wallingford, New Haven, Connecticut, United States",,Abigail Hall,9,1694
+@I1723385996@,,Death,20 Nov 1741,"Wallingford, New Haven, Connecticut, United States",,Abigail Hall,9,1741
+@I1723401882@,,Birth,1644,"Scituate, Plymouth, Massachusetts, United States",,Israel Chauncey,11,1644
+@I1723401882@,@F5@,Marriage,8 Jan 1667,"Stratford, Fairfield, Connecticut, United States",,Israel Chauncey,11,1667
+@I1723401882@,,Death,14 Mar 1703,"Stratford, Fairfield, Connecticut, United States",,Israel Chauncey,11,1703
+@I1723401904@,,Birth,2 Feb 1648,"Stratford, Fairfield, Connecticut, United States",,Mary Nichols,11,1648
+@I1723401904@,@F5@,Marriage,8 Jan 1667,"Stratford, Fairfield, Connecticut, United States",,Mary Nichols,11,1667
+@I1723401904@,,Death,8 Jan 1669,"Boston, Suffolk, Massachusetts, United States",,Mary Nichols,11,1669
+@I1723405665@,,Birth,5 Nov 1592,"Yardley Bury, Hertfordshire, England",,Charles Chauncey,12,1592
+@I1723405665@,@F330@,Marriage,17 Mar 1630,"Ware, Hertfordshire, England",,Charles Chauncey,12,1630
+@I1723405665@,,Death,19 Feb 1672,"Cambridge, Middlesex, Massachusetts, United States",,Charles Chauncey,12,1672
+@I1723405687@,,Birth,2 Nov 1604,"New Sarum, Wiltshire, England",@S_1618653122@,Catherine Eyre,12,1604
+@I1723405687@,@F330@,Marriage,17 Mar 1630,"Ware, Hertfordshire, England",,Catherine Eyre,12,1630
+@I1723405687@,,Arrival,1638,"Plymouth, Massachusetts",@S_2091941883@,Catherine Eyre,12,1638
+@I1723405687@,,Death,23 Jan 1667,"Cambridge, Middlesex, Massachusetts, United States",@S_1618653122@,Catherine Eyre,12,1667
+@I1723411692@,,Birth,1544,"Yardley Bury, Hertfordshire, England",,George Chauncey,13,1544
+@I1723411692@,,Death,1626,"Barking, Essex, England",,George Chauncey,13,1626
+@I1723411706@,,Birth,1575,"Yardleyburg, Hertfordshire, England",,Anne Welsh,13,1575
+@I1723411706@,,Death,1598,"Yardley, Hertfordshire, England",,Anne Welsh,13,1598
+@I1723431784@,,Birth,Aug 1644,"Milford, New Haven, Connecticut, United States",,William Tyler,10,1644
+@I1723431784@,@F174@,Marriage,1662,"Milford, New Haven, Connecticut, United States",,William Tyler,10,1662
+@I1723431784@,,Death,1693,"Milford, New Haven, Connecticut, United States",,William Tyler,10,1693
+@I1723431791@,,Birth,3 Nov 1644,"Milford, New Haven, Connecticut, United States",,Abigail Terrell,10,1644
+@I1723431791@,@F174@,Marriage,1662,"Milford, New Haven, Connecticut, United States",,Abigail Terrell,10,1662
+@I1723431791@,,Death,27 Feb 1712,"Milford, New Haven, Connecticut, United States",,Abigail Terrell,10,1712
+@I1723437383@,,Birth,1593,"Cranbrook, Kent, England",,Laurence Tyler,11,1593
+@I1723437383@,@F338@,Marriage,1618,"Shropshire, England",,Laurence Tyler,11,1618
+@I1723437383@,,Death,Jan 1663,"Cranbrook, Kent, England",,Laurence Tyler,11,1663
+@I1723437391@,,Birth,1595,"Cranbrook, Kent, England",,Dorothy,11,1595
+@I1723437391@,@F338@,Marriage,1618,"Shropshire, England",,Dorothy,11,1618
+@I1723437391@,,Death,1663,"Cranbrook, Kent, England",,Dorothy,11,1663
+@I1723440843@,,Birth,9 Nov 1567,"Shrewsbury, Shropshire, England",,Laurence Tyler,12,1567
+@I1723440843@,@F47@,Marriage,1593,England,,Laurence Tyler,12,1593
+@I1723440843@,,Death,1637,"Munslow, Shropshire, England",,Laurence Tyler,12,1637
+@I1723440858@,,Birth,7 Nov 1568,"Chesham, Buckinghamshire, England",,Ellen Sale,12,1568
+@I1723440858@,@F47@,Marriage,1593,England,,Ellen Sale,12,1593
+@I1723440858@,,Death,24 Jul 1611,"Chesham, Buckinghamshire, England",,Ellen Sale,12,1611
+@I1723451309@,,Birth,25 Mar 1649,"Wallingford, New Haven, Connecticut, United States",,Thomas Hall,10,1649
+@I1723451309@,@F100@,Marriage,5 Jun 1673,"Wallingford, New Haven, Connecticut, United States",@S_2078655729@,Thomas Hall,10,1673
+@I1723451309@,,Death,17 Sep 1711,"Wallingford, New Haven, Connecticut, United States",,Thomas Hall,10,1711
+@I1723451324@,,Birth,31 Mar 1653,"Wallingford, New Haven, Connecticut, United States",@S_2078655729@,Grace Watson,10,1653
+@I1723451324@,@F100@,Marriage,5 Jun 1673,"Wallingford, New Haven, Connecticut, United States",@S_2078655729@,Grace Watson,10,1673
+@I1723451324@,,Death,1 May 1731,"Wallingford, New Haven, Connecticut, United States",@S_2078655729@,Grace Watson,10,1731
+@I1723455099@,,Birth,Jun 1605,England,,John Hall,11,1605
+@I1723455099@,,Death,3 May 1676,"Wallingford, New Haven, Connecticut, United States",,John Hall,11,1676
+@I1723455126@,,Birth,1620,"Wallingford, New Haven, Connecticut, United States",,Jane Woolen,11,1620
+@I1723455126@,,Death,31 May 1676,"Wallingford, New Haven, Connecticut, United States",,Jane Woolen,11,1676
+@I1723459754@,,Birth,10 Mar 1610,"Plymouth, Litchfield, Connecticut, United States",,Edward Watson,11,1610
+@I1723459754@,@F13@,Marriage,1 Jul 1652,"New Haven, New Haven, Connecticut, United States",,Edward Watson,11,1652
+@I1723459754@,,Death,1660,"New Haven, New Haven, Connecticut, United States",,Edward Watson,11,1660
+@I1723460258@,,Birth,1620,"New Haven, New Haven, Connecticut, United States",,Grace Walker,11,1620
+@I1723460258@,@F13@,Marriage,1 Jul 1652,"New Haven, New Haven, Connecticut, United States",,Grace Walker,11,1652
+@I1723460258@,,Death,20 Dec 1728,"New Haven, New Haven, Connecticut, United States",,Grace Walker,11,1728
+@I1723462610@,,Birth,1570,"Wath Upon Dearne, Yorkshire, England",,Robert Watson,12,1570
+@I1723462610@,,Death,1637,"Windsor, Hartford, Connecticut, United States",,Robert Watson,12,1637
+@I1723462618@,,Birth,1579,"Plymouth, Litchfield, Connecticut, United States",,Elizabeth Watson,12,1579
+@I1723462618@,,Death,Jun 1638,"Plymouth, Litchfield, Connecticut, United States",,Elizabeth Watson,12,1638
+@I1723468041@,,Birth,21 Sep 1715,Germany,,John MARKS,9,1715
+@I1723468041@,@F319@,Marriage,4 May 1748,"Montgomery, Montgomery, Pennsylvania, United States",,John MARKS,9,1748
+@I1723468041@,,Death,3 Mar 1788,"Round Hill, Loudoun, Virginia, United States",,John MARKS,9,1788
+@I1723468041@,,Residence,,"VA, United States",@S_2078728276@,John MARKS,9,
+@I1723468071@,,Birth,28 MAY 1720,"Ambler, Montgomery, Pennsylvania, United States",,Uriah Ury Anne LEDYARD,9,1720
+@I1723468071@,@F319@,Marriage,4 May 1748,"Montgomery, Montgomery, Pennsylvania, United States",,Uriah Ury Anne LEDYARD,9,1748
+@I1723468071@,,Death,13 JUN 1788,"Round Hill, Loudoun, Virginia, United States",,Uriah Ury Anne LEDYARD,9,1788
+@I1723471804@,,Birth,1 Jul 1671,"Andover, Essex, Massachusetts, United States",,Joseph Marks,10,1671
+@I1723471804@,@F101@,Marriage,1689,"Brookfield, Worcester, Massachusetts, United States",,Joseph Marks,10,1689
+@I1723471804@,,Death,5 Jul 1775,"Brookfield, Worcester, Massachusetts, United States",,Joseph Marks,10,1775
+@I1723471819@,,Birth,3 Jul 1673,"Springfield, Worcester, Massachusetts, United States",,Mary Marks,10,1673
+@I1723471819@,@F101@,Marriage,1689,"Brookfield, Worcester, Massachusetts, United States",,Mary Marks,10,1689
+@I1723471819@,,Death,1 May 1750,"Massachusetts, United States",,Mary Marks,10,1750
+@I1723478000@,,Birth,26 Jul 1700,"Moreland, Montgomery, Pennsylvania, United States",,John Ledyard,10,1700
+@I1723478000@,@F132@,Marriage,1715,"Pennsylvania, United States",,John Ledyard,10,1715
+@I1723478000@,,Death,4 Nov 1748,"Moreland, Montgomery, Pennsylvania, United States",,John Ledyard,10,1748
+@I1723478022@,,Birth,22 Aug 1687,"Pennsylvania, United States",,Charity Wheatley,10,1687
+@I1723478022@,@F132@,Marriage,1715,"Pennsylvania, United States",,Charity Wheatley,10,1715
+@I1723478022@,,Death,16 Dec 1751,"Philadelphia, Delaware, Pennsylvania, United States",,Charity Wheatley,10,1751
+@I1724524441@,,Birth,6 Nov 1784,"Surry, North Carolina, United States",,Thomas Flinn,6,1784
+@I1724524441@,@F55@,Marriage,20 Jun 1833,"Lawrence, Indiana, United States",,Thomas Flinn,6,1833
+@I1724524441@,,Death,31 Jan 1869,"Lawrence, Indiana, United States",,Thomas Flinn,6,1869
+@I1727845796@,,Birth,18 Jan 1801,"Shelby, Kentucky, United States",@S_2080784115@;@S_2078661936@;@S_2078649743@;@S_2078747660@;@S_2078728354@;@S_1618067156@,Moses Samuel Martin,5,1801
+@I1727845796@,@F234@,Marriage,19 Aug 1822,"Washington, Indiana, United States",@S_2082581954@;@S_2078754295@,Moses Samuel Martin,5,1822
+@I1727845796@,,Residence,1850,"Union, Des Moines, Iowa",@S_2078728354@,Moses Samuel Martin,5,1850
+@I1727845796@,,Residence,1856,"Douglas County, NE",@S_2081833370@,Moses Samuel Martin,5,1856
+@I1727845796@,,Residence,1860,"Bellevue, Sarpy, Nebraska Territory, United States",@S_2078747660@,Moses Samuel Martin,5,1860
+@I1727845796@,,Residence,1870,"Sarpy, Nebraska, United States",@S_2078649743@,Moses Samuel Martin,5,1870
+@I1727845796@,,Residence,1880,"Bellevue, Sarpy, Nebraska, United States",@S_2078661936@,Moses Samuel Martin,5,1880
+@I1727845796@,,Death,2 Sep 1881,"Bellevue, Sarpy, Nebraska, United States",@S_1618067156@,Moses Samuel Martin,5,1881
+@I1727851690@,,Birth,1806,"Kentucky, United States",@S_2078661936@;@S_2078649743@;@S_1618068775@,Frances Reed,5,1806
+@I1727851690@,@F234@,Marriage,19 Aug 1822,"Washington, Indiana, United States",@S_2082581954@;@S_2078754295@,Frances Reed,5,1822
+@I1727851690@,,Residence,1870,"Sarpy, Nebraska, United States",@S_2078649743@,Frances Reed,5,1870
+@I1727851690@,,Residence,1880,"Bellevue, Sarpy, Nebraska, United States",@S_2078661936@,Frances Reed,5,1880
+@I1727851690@,,Death,Feb 1885,"Bellevue, Sarpy, Nebraska, United States",@S_1618068775@,Frances Reed,5,1885
+@I1727887808@,,Birth,9 May 1771,"Shelby, Jefferson, KY, USA",@S_2091944472@;@S_2078655729@;@S_2080784115@;@S_2078659651@;@S_2078728354@,Joseph T Martin,6,1771
+@I1727887808@,@F287@,Marriage,28 May 1798,"Woodford, Kentucky, United States",@S_2078655729@,Joseph T Martin,6,1798
+@I1727887808@,,Residence,1810,"Shelby, Kentucky, United States",@S_1617695056@,Joseph T Martin,6,1810
+@I1727887808@,,Residence,1820,"Washington, Indiana, United States",@S_2078820532@,Joseph T Martin,6,1820
+@I1727887808@,,Residence,1830,"Washington, Indiana, United States",@S_2080322629@,Joseph T Martin,6,1830
+@I1727887808@,,Residence,1840,"Washington, Indiana, United States",@S_2079153475@,Joseph T Martin,6,1840
+@I1727887808@,,Residence,1850,"Jackson, Washington, Indiana",@S_2078728354@,Joseph T Martin,6,1850
+@I1727887808@,,Death,6 Oct 1851,"Jackson, Washington, Indiana, United States",@S_2078655729@,Joseph T Martin,6,1851
+@I1727887817@,,Birth, 1771 or 1777,"Woodford, Kentucky, United States",,Rachel Schauss,6,1771
+@I1727887817@,@F287@,Marriage,28 May 1798,"Woodford, Kentucky, United States",@S_2078655729@,Rachel Schauss,6,1798
+@I1727887817@,,Death,11 Apr 1832,"Palmyra, Washington, Indiana, United States",,Rachel Schauss,6,1832
+@I1727920502@,,Birth,8 Feb 1741,"Germantown, Orange, Virginia, United States",@S_2091755359@;@S_2091755359@;@S_2091755359@;@S_2078655729@,Peter Martin,7,1741
+@I1727920502@,@F306@,Marriage,Sep 1761,"Germantown, Orange, Virginia, United States",@S_2078655729@;@S_2078655729@,Peter Martin,7,1761
+@I1727920502@,,Residence,1782-1785,"Virginia, USA",@S_1614298757@,Peter Martin,7,1782
+@I1727920502@,,Death,13 Apr 1807,"Clay City, Shelby, Kentucky, United States",@S_2091755359@;@S_2091755359@;@S_2091755359@;@S_2078655729@,Peter Martin,7,1807
+@I1727920502@,,Residence,,United States,@S_2091755359@,Peter Martin,7,
+@I1727920523@,,Birth,1743,"Germantown, Orange, Virginia, United States",@S_2078655729@,Sarah Redding,7,1743
+@I1727920523@,@F306@,Marriage,Sep 1761,"Germantown, Orange, Virginia, United States",@S_2078655729@;@S_2078655729@,Sarah Redding,7,1761
+@I1727920523@,,Residence,1795,"Shelby County, KY",@S_1606506669@,Sarah Redding,7,1795
+@I1727920523@,,Death,13 Jul 1830,"Clayvillage, Shelby Co, KY",@S_2091755359@;@S_2078655729@,Sarah Redding,7,1830
+@I1727924309@,,Birth,1695,"Prince William, Virginia, United States",,Timothy Redding,8,1695
+@I1727924309@,@F253@,Marriage,1742,"Germantown, Virginia, United States",,Timothy Redding,8,1742
+@I1727924309@,,Death,1760,"Germantown, Fauquier, Virginia, United States",,Timothy Redding,8,1760
+@I1727924323@,,Birth,1715,"Siegen, Siegen-Wittgenstein, Nordrhein-Westfalen, Germany",,Mary Spilman,8,1715
+@I1727924323@,@F253@,Marriage,1742,"Germantown, Virginia, United States",,Mary Spilman,8,1742
+@I1727924323@,,Death,1760,"Germanna, Fauquier, Virginia, United States",,Mary Spilman,8,1760
+@I1727924323@,,Residence,,USA,@S_2092706855@,Mary Spilman,8,
+@I1727927060@,,Birth,24 May 1691,"Siegen, Siegen-Wittgenstein, Nordrhein-Westfalen, Germany",,Johann Jost John Joseph Martin?? Merten,8,1691
+@I1727927060@,@F179@,Marriage,1734,"Germantown, Orange, Virginia, United States",,Johann Jost John Joseph Martin?? Merten,8,1734
+@I1727927060@,,Death,1758,"Germantown, Fauquier, Virginia, United States",@S_2081284718@,Johann Jost John Joseph Martin?? Merten,8,1758
+@I1727927079@,,Birth,1712,"Germantown, Orange, Virginia, United States",,Eve Martin,8,1712
+@I1727927079@,@F179@,Marriage,1734,"Germantown, Orange, Virginia, United States",,Eve Martin,8,1734
+@I1727927079@,,Death,1779,"Germantown, Fauquier, Virginia, United States",,Eve Martin,8,1779
+@I1729875815@,,Birth,1794,"North Carolina, United States",@S_2078747660@;@S_2078728354@,Mary Nancy Jones,6,1794
+@I1729875815@,@F55@,Marriage,20 Jun 1833,"Lawrence, Indiana, United States",,Mary Nancy Jones,6,1833
+@I1729875815@,,Residence,1850,"Flinn, Lawrence, Indiana",@S_2078728354@,Mary Nancy Jones,6,1850
+@I1729875815@,,Residence,1860,"Flinn, Lawrence, Indiana, United States",@S_2078747660@,Mary Nancy Jones,6,1860
+@I1729875815@,,Death,Nov 1878,"Lawrence, Indiana, United States",,Mary Nancy Jones,6,1878
+@I1729886754@,,Birth,11 Feb 1748,"Lunenberg County, Virgina, usa",@S_2078659651@;@S_1618053468@,George Flinn,7,1748
+@I1729886754@,@F125@,Marriage,27 Sep 1779,"Surry, North Carolina, United States",@S_2079064070@;@S_2079064070@;@S_2079064070@,George Flinn,7,1779
+@I1729886754@,,Residence,1820,"Jackson, Indiana, United States",@S_2078820532@,George Flinn,7,1820
+@I1729886754@,,Death,6 Jan 1828,"Lawrence, Indiana, United States",@S_1618053468@,George Flinn,7,1828
+@I1729886815@,,Birth,20 Jul 1761,"Maryland, United States",,Eleanor Prather,7,1761
+@I1729906300@,,Birth,1730,"Prince George, Amelia, Virginia, United States",@S_2078655729@;@S_2078655729@;@S_2080784115@,Thomas Flinn,8,1730
+@I1729906300@,@F143@,Marriage,1742,"Halifax, Halifax, Virginia, United States",,Thomas Flinn,8,1742
+@I1729906300@,,Death,1783,"Surry, North Carolina, United States",@S_2078655729@;@S_2078655729@,Thomas Flinn,8,1783
+@I1729906336@,,Birth,1730,"Lunenburg, Lunenburg, Virginia, United States",,Elizabeth Capps,8,1730
+@I1729906336@,@F143@,Marriage,1742,"Halifax, Halifax, Virginia, United States",,Elizabeth Capps,8,1742
+@I1729906336@,,Death,1785,"Surry, North Carolina, United States",,Elizabeth Capps,8,1785
+@I1729906402@,,Birth,20 Jul 1761,"Frederick, Maryland, United States",@S_1618064656@;@S_2078659651@;@S_1618053468@,Eliner Aldrige Prather,7,1761
+@I1729906402@,@F125@,Marriage,27 Sep 1779,"Surry, North Carolina, United States",@S_2079064070@;@S_2079064070@;@S_2079064070@,Eliner Aldrige Prather,7,1779
+@I1729906402@,,Death,,"Lawrence, Indiana, United States",,Eliner Aldrige Prather,7,
+@I1729913482@,,Birth,1727,"Prince George, Maryland, United States",@S_2078659651@,Samuel Prather,8,1727
+@I1729913482@,@F156@,Marriage,30 Nov 1750,"Frederick, Frederick, Maryland, United States",,Samuel Prather,8,1750
+@I1729913482@,,Death,Mar 1785,"Frederick, Frederick, Maryland, United States",,Samuel Prather,8,1785
+@I1729913583@,,Birth,1730,"Prince George's, Maryland, United States",,Susannah Aldridge,8,1730
+@I1729913583@,@F156@,Marriage,30 Nov 1750,"Frederick, Frederick, Maryland, United States",,Susannah Aldridge,8,1750
+@I1729913583@,,Death,1790,"Surry, North Carolina, United States",,Susannah Aldridge,8,1790
+@I1737316155@,,Birth,22 May 1695,"Milford, New Haven, Connecticut, United States",,Stephen Hine,9,1695
+@I1737316155@,@F73@,Marriage,1732,"New Haven, New Haven, Connecticut, United States",,Stephen Hine,9,1732
+@I1737316155@,,Death,May 1773,"Woodbridge, New Haven, Connecticut, United States",,Stephen Hine,9,1773
+@I1737316197@,,Birth,8 May 1706,"New Haven, New Haven, Connecticut, United States",,Thankful Lines,9,1706
+@I1737316197@,@F73@,Marriage,1732,"New Haven, New Haven, Connecticut, United States",,Thankful Lines,9,1732
+@I1737316197@,,Death,30 Sep 1776,"Woodbridge, New Haven, Connecticut, United States",,Thankful Lines,9,1776
+@I1737321978@,@F148@,Marriage,29 Jan 1656,"Milford, New Haven, Connecticut, United States",,Stephen Hine,10,1656
+@I1737321978@,,Birth,25 Oct 1663,"Milford, New Haven, Connecticut, United States",,Stephen Hine,10,1663
+@I1737321978@,,Death,1719,"Milford, New Haven, Connecticut, United States",,Stephen Hine,10,1719
+@I1737321997@,@F148@,Marriage,29 Jan 1656,"Milford, New Haven, Connecticut, United States",,Sarah Bristol,10,1656
+@I1737321997@,,Birth,1 Feb 1668,"New Haven, New Haven, Connecticut, United States",,Sarah Bristol,10,1668
+@I1737321997@,,Death,17 Nov 1719,"Guilford, New Haven, Connecticut, United States",,Sarah Bristol,10,1719
+@I1737329869@,,Birth,1627,"Milford, New Haven, Connecticut, United States",,Thomas Hine,11,1627
+@I1737329869@,@F292@,Marriage,1653,"Milford, New Haven, Connecticut, United States",,Thomas Hine,11,1653
+@I1737329869@,,Death,1698,"Milford, New Haven, Connecticut, United States",,Thomas Hine,11,1698
+@I1737329905@,,Birth,1625,"Milford, New Haven, Connecticut, United States",,Elizabeth Lane,11,1625
+@I1737329905@,@F292@,Marriage,1653,"Milford, New Haven, Connecticut, United States",,Elizabeth Lane,11,1653
+@I1737329905@,,Death,1673,"Milford, New Haven, Connecticut, United States",,Elizabeth Lane,11,1673
+@I1737334345@,,Birth,1580,England,,Thomas Hine,12,1580
+@I1737334345@,,Death,,"Milford, New Haven, Connecticut, United States",,Thomas Hine,12,
+@I1737343906@,,Birth,1608,"Nazing, Essex, England",,Abigail Ward,12,1608
+@I1737343906@,,Death,1638,"Milford, New Haven, Connecticut, United States",,Abigail Ward,12,1638
+@I1737350930@,,Birth,1544,,,Robert HINE,13,1544
+@I1737350930@,,Death,26 Mar 1591,,,Robert HINE,13,1591
+@I1737350947@,,Birth,1550,,,Alice,13,1550
+@I1737350947@,,Death,1600,,,Alice,13,1600
+@I1737358454@,,Birth,1579,England,,William Ward,13,1579
+@I1737365269@,,Birth,25 Dec 1625,"Bristol, Somerset, England",@S_2078659651@,Henry Bristol,11,1625
+@I1737365269@,,Arrival,1647,"New Haven, Connecticut",@S_2091941883@,Henry Bristol,11,1647
+@I1737365269@,@F61@,Marriage,29 Jan 1656,"New Haven, New Haven, Connecticut, United States",,Henry Bristol,11,1656
+@I1737365269@,,Death,29 Jan 1694,"New Haven, New Haven, Connecticut, United States",,Henry Bristol,11,1694
+@I1737365321@,,Birth,1637,"New Haven, New Haven, Connecticut, United States",,Lydia Brown,11,1637
+@I1737365321@,@F61@,Marriage,29 Jan 1656,"New Haven, New Haven, Connecticut, United States",,Lydia Brown,11,1656
+@I1737365321@,,Death,1719,"New Haven, New Haven, Connecticut, United States",,Lydia Brown,11,1719
+@I1737442726@,,Birth,1665,"New Haven, New Haven, Connecticut, United States",,Joseph Lines,10,1665
+@I1737442726@,@F212@,Marriage,31 Mar 1692,"New Haven, New Haven, Connecticut, United States",,Joseph Lines,10,1692
+@I1737442726@,,Death,1736,"New Haven, New Haven, Connecticut, United States",,Joseph Lines,10,1736
+@I1737442798@,,Birth,6 Dec 1670,"New Haven, New Haven, Connecticut, United States",@S_2078655729@,Abigail Johnson,10,1670
+@I1737442798@,@F212@,Marriage,31 Mar 1692,"New Haven, New Haven, Connecticut, United States",,Abigail Johnson,10,1692
+@I1737442798@,,Death,1705,"Branford, New Haven, Connecticut, United States",,Abigail Johnson,10,1705
+@I1737451536@,,Birth,1623,"Badby, Northamptonshire, England",,Ralph Lines,11,1623
+@I1737451536@,,Death,7 Sep 1689,"New Haven, New Haven, Connecticut, United States",,Ralph Lines,11,1689
+@I1737451566@,,Birth,1627,"Badby, Northamptonshire, England",,Alice Budd,11,1627
+@I1737451566@,,Death,1689,"New Haven, New Haven, Connecticut, United States",,Alice Budd,11,1689
+@I1737460602@,,Birth,14 Dec 1713,"New Haven, New Haven, Connecticut, United States",,Valentine Wilmot,9,1713
+@I1737460602@,@F3@,Marriage,1735,"Woodbridge, New Haven, Connecticut, United States",,Valentine Wilmot,9,1735
+@I1737460602@,,Death,1790,"Woodbridge, New Haven, Connecticut, United States",,Valentine Wilmot,9,1790
+@I1737460618@,,Birth,13 Apr 1716,"New Haven, New Haven, Connecticut, United States",,Rachel Johnson,9,1716
+@I1737460618@,@F3@,Marriage,1735,"Woodbridge, New Haven, Connecticut, United States",,Rachel Johnson,9,1735
+@I1737460618@,,Death,1765,"New Haven, New Haven, Connecticut, United States",,Rachel Johnson,9,1765
+@I1737472892@,,Birth,20 Jan 1667,"New Haven, New Haven, Connecticut, United States",,John Wilmot,10,1667
+@I1737472892@,@F19@,Marriage,1690,"New Haven, New Haven, Connecticut, United States",,John Wilmot,10,1690
+@I1737472892@,,Death,7 Feb 1732,"New Haven, New Haven, Connecticut, United States",,John Wilmot,10,1732
+@I1737472931@,,Birth,24 Oct 1671,"New Haven, New Haven, Connecticut, United States",,Sarah Clark,10,1671
+@I1737472931@,@F19@,Marriage,1690,"New Haven, New Haven, Connecticut, United States",,Sarah Clark,10,1690
+@I1737472931@,,Death,17 Jun 1718,"New Haven, New Haven, Connecticut, United States",,Sarah Clark,10,1718
+@I1737493717@,,Birth,1624,"New Haven, New Haven, Connecticut, United States",,William Wilmot,11,1624
+@I1737493717@,@F295@,Marriage,14 Oct 1658,"New Haven, New Haven, Connecticut, United States",,William Wilmot,11,1658
+@I1737493717@,,Residence,1669,"New Haven County, CT",@S_2079251553@,William Wilmot,11,1669
+@I1737493717@,,Death,14 Oct 1687,"New Haven, New Haven, Connecticut, United States",,William Wilmot,11,1687
+@I1737493755@,,Birth,1639,"New Haven, New Haven, Connecticut, United States",,Sarah Thomas,11,1639
+@I1737493755@,@F295@,Marriage,14 Oct 1658,"New Haven, New Haven, Connecticut, United States",,Sarah Thomas,11,1658
+@I1737493755@,,Death,28 Dec 1711,"New Haven, New Haven, Connecticut, United States",,Sarah Thomas,11,1711
+@I1737500716@,,Birth,1589,"New Haven, New Haven, Connecticut, United States",,Benjamin Wilmot,12,1589
+@I1737500716@,@F290@,Marriage,1609,"New Haven, New Haven, Connecticut, United States",,Benjamin Wilmot,12,1609
+@I1737500716@,,Death,18 Aug 1669,"New Haven, New Haven, Connecticut, United States",,Benjamin Wilmot,12,1669
+@I1737500841@,,Birth,1592,"New Haven, New Haven, Connecticut, United States",,Ann Ladd,12,1592
+@I1737500841@,@F290@,Marriage,1609,"New Haven, New Haven, Connecticut, United States",,Ann Ladd,12,1609
+@I1737500841@,,Death,7 Oct 1668,"New Haven, New Haven, Connecticut, United States",,Ann Ladd,12,1668
+@I1737508588@,,Birth,1563,England,,Benjamin Wilmot,13,1563
+@I1737508588@,,Death,8 Apr 1657,"New Haven, New Haven, Connecticut, United States",,Benjamin Wilmot,13,1657
+@I1737542989@,,Birth,1660,,,Wheatley,11,1660
+@I1737542989@,,Death,,"Pennsylvania, United States",,Wheatley,11,
+@I1737752086@,,Birth,27 Aug 1804,"Tyler, Charles, Virginia, United States",@S_2078661293@;@S_2078649743@;@S_2078747660@;@S_2078728354@,Jesse Ireland,5,1804
+@I1737752086@,@F153@,Marriage,1826,"Tyler, West Virginia, United States",@S_1618067370@,Jesse Ireland,5,1826
+@I1737752086@,,Residence,1830,"Tyler, Virginia, United States",@S_2080322629@,Jesse Ireland,5,1830
+@I1737752086@,,Residence,1850,"District 61, Tyler, Virginia",@S_2078728354@,Jesse Ireland,5,1850
+@I1737752086@,,Residence,1856,Des Moines,@S_2078661293@,Jesse Ireland,5,1856
+@I1737752086@,,Residence,1860,"Bellevue, Sarpy, Nebraska Territory, United States",@S_2078747660@,Jesse Ireland,5,1860
+@I1737752086@,,Residence,22 Jun 1860,"Bellevue, Sarpy, Nebraska, United States",@S_2079480001@,Jesse Ireland,5,1860
+@I1737752086@,,Residence,1870,"Sarpy, Nebraska, United States",@S_2079480001@,Jesse Ireland,5,1870
+@I1737752086@,,Death,7 Mar 1877,"Papillion, Sarpy, Nebraska, United States",,Jesse Ireland,5,1877
+@I1737763304@,,Birth,27 Dec 1809,"Tyler, West Virginia, United States",@S_2078661293@;@S_2078649743@;@S_2078747660@;@S_1618067156@,Sarah Wells,5,1809
+@I1737763304@,@F153@,Marriage,1826,"Tyler, West Virginia, United States",@S_1618067370@,Sarah Wells,5,1826
+@I1737763304@,,Residence,1856,Des Moines,@S_2078661293@,Sarah Wells,5,1856
+@I1737763304@,,Residence,1860,"Bellevue, Sarpy, Nebraska Territory, United States",@S_2078747660@,Sarah Wells,5,1860
+@I1737763304@,,Residence,1870,"Sarpy, Nebraska, United States",@S_2078649743@,Sarah Wells,5,1870
+@I1737763304@,,Death,4 Jan 1879,"Papillion, Sarpy, Nebraska, United States",@S_1618067156@,Sarah Wells,5,1879
+@I1741211371@,,Birth,Apr 1772,"Frederick, Virginia, United States",@S_2078659651@,Alexander Ireland Jr.,6,1772
+@I1741211371@,,Residence,1772-1911,"Ritchie, West Virginia, USA",@S_2079328655@,Alexander Ireland Jr.,6,1772
+@I1741211371@,,Residence,1790,"Frederick, Maryland, United States",@S_2081132957@,Alexander Ireland Jr.,6,1790
+@I1741211371@,@F81@,Marriage,8 Sep 1795,"USA, VA, West Virginia, United States",,Alexander Ireland Jr.,6,1795
+@I1741211371@,,Residence,1840,"Tyler, Virginia, United States",@S_2079153475@,Alexander Ireland Jr.,6,1840
+@I1741211371@,,Death,18 Jul 1848,"Deep Valley, Tyler, West Virginia, United States",,Alexander Ireland Jr.,6,1848
+@I1741211405@,,Birth,1771,"Harrison, Charles, Virginia, United States",,Elizabeth Peggy Ragan,6,1771
+@I1741211405@,@F81@,Marriage,8 Sep 1795,"USA, VA, West Virginia, United States",,Elizabeth Peggy Ragan,6,1795
+@I1741211405@,,Death,7 Sep 1851,"West Virginia, United States",,Elizabeth Peggy Ragan,6,1851
+@I1741233344@,,Birth,1745,"Frederick, Frederick, Maryland, United States",,Alexander Ireland Sr.,7,1745
+@I1741233344@,,Death,1816,"Clarksburg, Harrison, West Virginia, United States",,Alexander Ireland Sr.,7,1816
+@I1741245386@,,Birth,1740,"Washington, Virginia, United States",,John Ragan,7,1740
+@I1741245386@,@F2@,Marriage,1770,"Virginia, United States",,John Ragan,7,1770
+@I1741245386@,,Death,1820,"Bath, Kentucky, United States",,John Ragan,7,1820
+@I1741245386@,,Residence,,Maryland,@S_2091754307@,John Ragan,7,
+@I1741245489@,,Birth,1752,"Maryland, United States",,Mary Younger,7,1752
+@I1741245489@,@F2@,Marriage,1770,"Virginia, United States",,Mary Younger,7,1770
+@I1741245489@,,Death,5 Feb 1844,"Jackson, Missouri, United States",,Mary Younger,7,1844
+@I1741253951@,,Birth,1725,"Clare, Ireland",,John I Ragan,8,1725
+@I1741253951@,,Death,1780,,,John I Ragan,8,1780
+@I1741254165@,,Birth,1725,"North Carolina, United States",,Eliza Jane Hood,8,1725
+@I1741254165@,,Death,25 Aug 1796,"Green County, Tennessee, United States",,Eliza Jane Hood,8,1796
+@I1741271175@,,Birth,15 Jul 1776,"Frederick, Maryland, United States",@S_2078747660@;@S_2078728354@,William Wells,6,1776
+@I1741271175@,@F298@,Marriage,1794,"Maryland, United States",,William Wells,6,1794
+@I1741271175@,,Residence,1840,"Tyler, Virginia, United States",@S_2079153475@,William Wells,6,1840
+@I1741271175@,,Residence,1850,"District 61, Tyler, Virginia",@S_2078728354@,William Wells,6,1850
+@I1741271175@,,Residence,1860,"Tyler, Virginia, United States",@S_2078747660@,William Wells,6,1860
+@I1741271175@,,Death,1865,"Tyler, West Virginia, United States",,William Wells,6,1865
+@I1741271192@,,Birth,15 Jul 1776,"Wingate, Dorchester, Maryland, United States",,Rachel Ankrom,6,1776
+@I1741271192@,@F298@,Marriage,1794,"Maryland, United States",,Rachel Ankrom,6,1794
+@I1741271192@,,Death,17 Nov 1861,"Pleasants, West Virginia, United States",,Rachel Ankrom,6,1861
+@I1741283028@,,Birth,22 Mar 1752,"Frederick, Frederick, Maryland, United States",@S_2091755359@;@S_2091754307@;@S_1618065135@,Richard Duckett Wells,7,1752
+@I1741283028@,@F89@,Marriage,20 Jan 1774,"Frederick, Frederick, Maryland, United States",,Richard Duckett Wells,7,1774
+@I1741283028@,,Death,13 Apr 1833,"Ohio Co now Tyler Co, Virginia now, West Virginia, United States",@S_2091755359@;@S_1618065135@,Richard Duckett Wells,7,1833
+@I1741283028@,,Residence,1839,Virginia;Virginia,@S_1618065923@,Richard Duckett Wells,7,1839
+@I1741283028@,,Residence,,Maryland,@S_2091754307@,Richard Duckett Wells,7,
+@I1741283114@,,Birth,28 Apr 1755,"Jefferson, Frederick, Maryland, United States",,Sarah Ann Lakin,7,1755
+@I1741283114@,@F89@,Marriage,20 Jan 1774,"Frederick, Frederick, Maryland, United States",,Sarah Ann Lakin,7,1774
+@I1741283114@,,Death,17 Feb 1843,"Ohio County, VA now, West Virginia, United States",,Sarah Ann Lakin,7,1843
+@I1741290443@,,Birth,1752,"Frederick, Frederick, Maryland, United States",,Jacob Duckett Ankrom,7,1752
+@I1741290443@,@F1@,Marriage,28 Sep 1808,"Ohio, Virginia, United States",,Jacob Duckett Ankrom,7,1808
+@I1741290443@,,Death,11 Oct 1823,"Tyler, Virginia now, West Virginia, United States",,Jacob Duckett Ankrom,7,1823
+@I1741290534@,,Birth,1760,"Alma, Tyler, West Virginia, United States",,Nancy Ivers,7,1760
+@I1741290534@,@F1@,Marriage,28 Sep 1808,"Ohio, Virginia, United States",,Nancy Ivers,7,1808
+@I1741290534@,,Death,1841,,,Nancy Ivers,7,1841
+@I1741303015@,,Birth,2 Jan 1733,"Saint Barnabas Church, Queen Anne Parish, Prince Georges, Maryland",@S_1618064656@;@S_2078655729@,John Duckett Wells,8,1733
+@I1741303015@,@F254@,Marriage,1751,"Frederick, Frederick, Maryland, United States",,John Duckett Wells,8,1751
+@I1741303015@,,Death,1808,"Tyler, West Virginia, United States",,John Duckett Wells,8,1808
+@I1741303125@,,Birth,1733,"Frederick, Frederick, Maryland, United States",,Mary Duckett,8,1733
+@I1741303125@,@F254@,Marriage,1751,"Frederick, Frederick, Maryland, United States",,Mary Duckett,8,1751
+@I1741303125@,,Death,8 May 1838,,,Mary Duckett,8,1838
+@I1741313754@,,Birth,16 Oct 1722,"Prince George's, Maryland, United States",,Abraham Lakin,8,1722
+@I1741313754@,@F77@,Marriage,20 Jan 1744,"Frederick, Frederick, Maryland, United States",,Abraham Lakin,8,1744
+@I1741313754@,,Death,Jan 1796,"Frederick (near Catoctin Creek), Maryland, United States",,Abraham Lakin,8,1796
+@I1741313905@,,Birth,18 May 1724,"Jefferson, Frederick, Maryland, United States",,Sarah Hook,8,1724
+@I1741313905@,@F77@,Marriage,20 Jan 1744,"Frederick, Frederick, Maryland, United States",,Sarah Hook,8,1744
+@I1741313905@,,Death,1795,"Frederick, Frederick, Maryland, United States",,Sarah Hook,8,1795
+@I1741342596@,,Birth,1675,"Westmoreland, Virginia, United States",,RICHARD ANKROM,8,1675
+@I1741342596@,@F39@,Marriage,1702,"Charles, Maryland, United States",,RICHARD ANKROM,8,1702
+@I1741342596@,,Death,1729,"Charles, Maryland, United States",,RICHARD ANKROM,8,1729
+@I1741342768@,,Birth,3 Aug 1685,"Head Wicomico River, Charles, Maryland, United States",,MARY ASHMAN,8,1685
+@I1741342768@,@F39@,Marriage,1702,"Charles, Maryland, United States",,MARY ASHMAN,8,1702
+@I1741342768@,,Death,1746,"Monoquesy, Maryland, United States",,MARY ASHMAN,8,1746
+@I1745393394@,,Birth,,"Norberg, Västmanland, Sweden",,Alexander Alexandersson,4,
+@I1747322001@,,Death,1855,Germany,,John Henry Ellerman,5,1855
+@I1747322001@,,Birth,,"Hannover, Stadt Hannover, Niedersachsen, Germany",,John Henry Ellerman,5,
+@I1747322001@,@F75@,Marriage,,Germany,,John Henry Ellerman,5,
+@I1747327349@,,Birth,25 Sep 1809,"Hannover, Stadt Hannover, Niedersachsen, Germany",@S_2078661293@;@S_2078661936@;@S_2079582890@;@S_1618654996@,Elizabeth M. A. Ellerman,5,1809
+@I1747327349@,,Residence,1880,"Grant, Dallas, Iowa, United States",@S_2078661936@,Elizabeth M. A. Ellerman,5,1880
+@I1747327349@,,Residence,1885,Beaver,@S_2078661293@,Elizabeth M. A. Ellerman,5,1885
+@I1747327349@,,Death,28 Feb 1895,"Grimes, Polk, Iowa, United States",@S_1618654996@,Elizabeth M. A. Ellerman,5,1895
+@I1747327349@,,Departure,,"Bremen, Germany",@S_2079582890@,Elizabeth M. A. Ellerman,5,
+@I1747327349@,@F75@,Marriage,,Germany,,Elizabeth M. A. Ellerman,5,
+@I1751410416@,,Birth,abt 1806,"Bavaria, Germany",,Fredrick Worster Sr.,5,1806
+@I1751410416@,,Arrival,1850,"Coshocton county, Ohio",,Fredrick Worster Sr.,5,1850
+@I1751410416@,,Death,1863,"Coshocton county, Ohio",,Fredrick Worster Sr.,5,1863
+@I1751431947@,,Death,1860,"Coshocton county, Ohio",,Margaret Barnhart,5,1860
+@I1751431947@,,Birth,,"Bavaria, Germany",,Margaret Barnhart,5,
+@I1775494970@,,Birth,1737,"Lorraine, Germany, Rheinland-Pfalz, Germany",@S_2078659651@;@S_1617114472@,George Puterbaugh,7,1737
+@I1775494970@,@F235@,Marriage,1756,"Frederick, Frederick, Maryland, United States",@S_2078659651@;@S_2078659651@,George Puterbaugh,7,1756
+@I1775494970@,,Death,21 Sep 1800,"Montgomery, Franklin, Pennsylvania, United States",@S_2081284718@;@S_1617114472@,George Puterbaugh,7,1800
+@I1775495051@,,Birth,17 Aug 1739,"Lancaster, Lancaster, Pennsylvania, United States",@S_2078659651@;@S_1617114472@,Chritena Christiana Schweickhardt Adams,7,1739
+@I1775495051@,@F235@,Marriage,1756,"Frederick, Frederick, Maryland, United States",@S_2078659651@;@S_2078659651@,Chritena Christiana Schweickhardt Adams,7,1756
+@I1775495051@,,Death,Oct 1814,"Montgomery, Franklin, Pennsylvania, United States",@S_1617114472@,Chritena Christiana Schweickhardt Adams,7,1814
+@I1775510899@,,Birth,1695,"Cannstatt, Stuttgart, Baden-Wuerttemberg, Germany",@S_2078659651@,Johannes Nicholas Adam,8,1695
+@I1775510899@,@F50@,Marriage,23 Nov 1719,"Baden, Baden-Baden, Baden-Wuerttemberg, Germany",,Johannes Nicholas Adam,8,1719
+@I1775510899@,,Death,1754,"Lancaster, Lancaster, Pennsylvania, United States",,Johannes Nicholas Adam,8,1754
+@I1775510973@,,Birth,5 Oct 1701,"Cannstatt, Stuttgart, Baden-Wuerttemberg, Germany",,Juliana Bernardina Schweickhardt,8,1701
+@I1775510973@,@F50@,Marriage,23 Nov 1719,"Baden, Baden-Baden, Baden-Wuerttemberg, Germany",,Juliana Bernardina Schweickhardt,8,1719
+@I1775510973@,,Death,1743,"Montgomery, Franklin, Pennsylvania, United States",,Juliana Bernardina Schweickhardt,8,1743
+@I1775525692@,,Birth,1697,"Eschwege, Werra-Meissner-Kreis, Hessen, Germany",,Johann Thiel Putterbaugh,8,1697
+@I1775525692@,@F216@,Marriage,1722,"Oberrhaden, Germany",,Johann Thiel Putterbaugh,8,1722
+@I1775525692@,,Death,1755,"Eschwege, Werra-Meissner-Kreis, Hessen, Germany",,Johann Thiel Putterbaugh,8,1755
+@I1775525856@,,Birth,1700,"Eschwege, Werra-Meissner-Kreis, Hessen, Germany",,Mary Catherine,8,1700
+@I1775525856@,@F216@,Marriage,1722,"Oberrhaden, Germany",,Mary Catherine,8,1722
+@I1775525856@,,Death,3 May 1758,"Oberrhaden, Germany",,Mary Catherine,8,1758
+@I1775605380@,,Birth,1711,England,,William Ireland,8,1711
+@I1775605380@,,Death,1747,"Maryland, United States",,William Ireland,8,1747
+@I1775605463@,,Birth,10 Feb 1704,"Calvert, Maryland, United States",,Elizabeth Wilson,8,1704
+@I1775605463@,,Death,1721,,,Elizabeth Wilson,8,1721
+@I1775675219@,,Birth,1630,"Massachusetts, United States",,ABRAHAM Alling,11,1630
+@I1775675219@,@F187@,Marriage,1670,"Marblehead, Essex, Massachusetts, United States",,ABRAHAM Alling,11,1670
+@I1775675219@,,Death,1711,"Suffolk, Livingston, New York, United States",,ABRAHAM Alling,11,1711
+@I1775675454@,,Birth,1648,"Massachusetts, United States",,Mary Gatchell,11,1648
+@I1775675454@,@F187@,Marriage,1670,"Marblehead, Essex, Massachusetts, United States",,Mary Gatchell,11,1670
+@I1775675454@,,Death,1697,"Suffolk, Livingston, New York, United States",,Mary Gatchell,11,1697
+@I1775683287@,,Birth,1610,England,,John Alling,12,1610
+@I1775683287@,,Death,,"Marblehead, Essex, Massachusetts, United States",,John Alling,12,
+@I1775724041@,,Birth,1612,"Stepheney, Middlesex, England",,Roger Terrill,11,1612
+@I1775724041@,,Arrival,1632,"Roxbury, Massachusetts",@S_2091941883@,Roger Terrill,11,1632
+@I1775724041@,@F271@,Marriage,1638,"Milford, New Haven, Connecticut, United States",,Roger Terrill,11,1638
+@I1775724041@,,Death,3 Feb 1682,"Milford, New Haven, Connecticut, United States",,Roger Terrill,11,1682
+@I1775724338@,,Birth,1618,England,,Abigail Ufford,11,1618
+@I1775724338@,@F271@,Marriage,1638,"Milford, New Haven, Connecticut, United States",,Abigail Ufford,11,1638
+@I1775724338@,,Death,1658,"Milford, New Haven, Connecticut, United States",,Abigail Ufford,11,1658
+@I1775758685@,,Birth,1603,"New Haven, New Haven, Connecticut, United States",,John Lane,12,1603
+@I1775758685@,,Death,1 Sep 1669,"Milford, New Haven, Connecticut, United States",,John Lane,12,1669
+@I1775758758@,,Birth,1600,,,Kattareen Katherine,12,1600
+@I1775772792@,,Birth,1610,"Yorkshire, England",,Francis Brown,12,1610
+@I1775772792@,,Death,13 Apr 1668,"New Haven, New Haven, Connecticut, United States",,Francis Brown,12,1668
+@I1775773023@,,Birth,1619,"Sussex, England",,Mary Edwards,12,1619
+@I1775773023@,,Death,7 Dec 1693,"New Haven, New Haven, Connecticut, United States",,Mary Edwards,12,1693
+@I1779816801@,,Birth,21 July 1809,"Quincy, Franklin, Pennsylvania, United States",,Frederick Hartle Snowberger,5,1809
+@I1779816801@,,Residence,1870,"Taylor, Blair, Pennsylvania, United States",,Frederick Hartle Snowberger,5,1870
+@I1779816801@,,Death,15 April 1877,"Dry Gap, Taylor Township, Blair County, Pennsylvania",,Frederick Hartle Snowberger,5,1877
+@I1840697399@,,Birth,,"Tennessee, USA",,William Grizzle,6,
+@I1993362088@,,Birth,1590,"Pembrokeshire, Wales",,Ellis Ap WILLIAMS,12,1590
+@I1993362088@,,Death,26 Feb 1645,"Caernarvonshire, Wales",,Ellis Ap WILLIAMS,12,1645
+@I1993362115@,,Birth,1596,"Marion, Pembrokeshire, Wales",,Margaret John,12,1596
+@I1993362115@,,Death,1645,Wales,,Margaret John,12,1645
+@I412269756157@,,Birth,1815,"Darmstadt, Hessen, Germany",,Frederick Dresher  Sr,5,1815
+@I412269756157@,,Death,28 Jun 1896,,,Frederick Dresher  Sr,5,1896
+@I412314608034@,,Birth,1820,Hessen-Homburg,@S_979100472@,Margaret Klein,5,1820
+@I412314608034@,,Death,9 Apr 1877,", Coshocton County, Ohio, United States",@S_979100472@,Margaret Klein,5,1877
+@I412314608034@,,Burial,,"Coshocton, Coshocton County, Ohio, United States of America",@S_979100472@,Margaret Klein,5,
+@I412315009713@,,Birth,abt 1731,"Neithrop, Oxfordshire, England",,Richard Alfred Gunn,7,1731
+@I412315009713@,,Marriage,12 Nov 1776,"Banbury, Oxfordshire, England",,Richard Alfred Gunn,7,1776
+@I412315009713@,,Death,1789,"Neithrop, Banbury, Oxfordshire, Eng",,Richard Alfred Gunn,7,1789
+@I412315009718@,,Birth,1756,"Banbury, Oxfordshire, England",,Sarah Wyatt,7,1756
+@I412315009718@,,Marriage,12 Nov 1776,"Banbury, Oxfordshire, England",,Sarah Wyatt,7,1776
+@I412315009718@,,Marriage,31 Dec 1790,"Banbury, Oxford, England",,Sarah Wyatt,7,1790
+@I412315009718@,,Death,1794,,,Sarah Wyatt,7,1794
+@I412315009761@,,Birth,30 Jun 1694,"Neithrop, Oxfordshire, England",,Mr Richard Gunn,8,1694
+@I412315009761@,,Marriage,26 Apr 1728,"Banbury, Oxfordshire, England",,Mr Richard Gunn,8,1728
+@I412315009761@,,Death,abt 1805,,,Mr Richard Gunn,8,1805
+@I412315009990@,,Birth,October 1705,"Neithrop, Oxfordshire, England",,Susanna Spencer,8,1705
+@I412315009990@,,Marriage,26 Apr 1728,"Banbury, St Mary, Oxfordshire, England",,Susanna Spencer,8,1728
+@I412315010160@,,Birth,10 OCT 1718,Cropredy,,William Wyatt,8,1718
+@I412315010160@,,Marriage,1746,"Banbury St Mary, Oxfordshire, England",,William Wyatt,8,1746
+@I412315010160@,,Death,5 NOV 1776,Banbury,,William Wyatt,8,1776
+@I412315010248@,,Birth,Nov 1720,,,Frances Dawes,8,1720
+@I412315010248@,,Marriage,1746,"Banbury St Mary, Oxfordshire, England",,Frances Dawes,8,1746
+@I412315010248@,,Death,13 SEP 1794,Banbury,,Frances Dawes,8,1794
+@I412315010304@,,Birth,1 Mar 1686,"Kibworth Harcourt, Leicestershire, England",,Lancelot Dawes,9,1686
+@I412315010304@,,Marriage,1710,"Iyndon, Oxfordshire, England",,Lancelot Dawes,9,1710
+@I412315010304@,,Death,22 Nov 1761,"Leicestershire, England",,Lancelot Dawes,9,1761
+@I412315010317@,,Birth,1688,England,,Elizabeth Barker,9,1688
+@I412315010317@,,Marriage,1710,"Iyndon, Oxfordshire, England",,Elizabeth Barker,9,1710
+@I412315010317@,,Death,17 May 1748,,,Elizabeth Barker,9,1748
+@I412315010338@,,Birth,before 1661,"Westmorelan, England",,Thomas Dawes,10,1661
+@I412315010354@,,Birth,1664,"York, England",,Frances  Palliser,10,1664
+@I412315010354@,,Death,1733,,,Frances  Palliser,10,1733
+@I412315010379@,,Birth,1667,"Medford, Northamptonshire, , England",,Thomasin Trist,10,1667
+@I412315010379@,,Death,1773,", , , England",,Thomasin Trist,10,1773
+@I412315010389@,,Birth,abt 1641,"Reaqill, Grange, England",,William Dawes,11,1641
+@I412315010420@,,Death,1670,England,,Margaret Lancaster,11,1670
+@I412315010420@,,Birth,,"Barton End, Gloucestershire, England",,Margaret Lancaster,11,
+@I412315010542@,,Birth,02 Jul 1681,"Cropredy, Oxfordshire, England",,Thomas Wyatt,9,1681
+@I412315010542@,,Marriage,20 May 1709,"Oxfordshire, England",,Thomas Wyatt,9,1709
+@I412315010542@,,Death,Oct 1751,"Cropredy, Oxfordshire, England",,Thomas Wyatt,9,1751
+@I412315010576@,,Birth,22 Aug 1654,"Cropredy, Oxfordshire, England",,THOMAS WYATT (9th mmggf),10,1654
+@I412315010576@,,Death,03 Mar 1707,"Cropredy, Oxfordshire, England",,THOMAS WYATT (9th mmggf),10,1707
+@I412315010581@,,Birth,Abt. 1660,"Oxfordshire, England",,Mary  9x,10,1660
+@I412315010581@,,Marriage,1680,"Cropredy, Oxfordshire, England",,Mary  9x,10,1680
+@I412315010581@,,Death,Jun 1727,"Cropredy, Oxfordshire, England",,Mary  9x,10,1727
+@I5009794377@,,Birth,1550,,,Roger Wilmot,14,1550
+@I5009794377@,,Death,,England,,Roger Wilmot,14,
+@I5009794401@,,Birth,1550,,,Ann Wilmot,14,1550
+@I5009794401@,,Death,20 Mar 1646,"Somerset, England",,Ann Wilmot,14,1646
+@I5014998176@,,Birth,1651,"Essex, Essex, Massachusetts, United States",,Marks,11,1651
+@I5014998176@,,Death,,"Massachusetts, United States",,Marks,11,
+@I5016115124@,,Birth,1739,"Middletown, Middlesex, Connecticut, United States",@S_2078652499@,Stephen Jr. Miller,8,1739
+@I5016115124@,,Death,1822,"Middletown, Middlesex, Connecticut, United States",,Stephen Jr. Miller,8,1822
+@I5016117004@,,Birth,12 September 1739,"Middletown, Middlesex, Connecticut, United States",@S_2078655729@,Thankful Whitmore,8,1739
+@I5016117004@,,Marriage,11 Oct 1761,Middletown,@S_2078914072@;@S_2078655729@,Thankful Whitmore,8,1761
+@I5016117004@,,Death,12 April 1777,"Middletown, Middlesex, Connecticut, United States",@S_2078655729@,Thankful Whitmore,8,1777
+@I5016127303@,,Birth,5 Mar 1699,"Middletown, Middlesex, Connecticut, United States",,Stephen Miller,9,1699
+@I5016127303@,@F164@,Marriage,2 Jul 1730,"Middletown, Middlesex, Connecticut, United States",@S_2078914072@,Stephen Miller,9,1730
+@I5016127303@,,Death,20 Aug 1783,"Middletown, Middlesex, Connecticut, United States",,Stephen Miller,9,1783
+@I5016127318@,,Birth,6 Mar 1710,"Middletown, Middlesex, Connecticut, United States",,Anna Goodrich,9,1710
+@I5016127318@,@F164@,Marriage,2 Jul 1730,"Middletown, Middlesex, Connecticut, United States",@S_2078914072@,Anna Goodrich,9,1730
+@I5016127318@,,Death,10 Jun 1777,"Middletown, Middlesex, Connecticut, United States",,Anna Goodrich,9,1777
+@I5028564959@,,Birth,1695,"Queen Anne Parish, Prince George, Maryland, United States",,Nathan Wells,9,1695
+@I5028564959@,@F49@,Marriage,13 Dec 1716,"Queen Anne, Prince George's, Maryland, United States",,Nathan Wells,9,1716
+@I5028564959@,,Death,1770,"Queen Anne Parish, Prince George, Maryland, United States",,Nathan Wells,9,1770
+@I5028564979@,,Birth,27 Oct 1699,"All Hallows Parish, Anne Arundel, Maryland, United States",,Mary Duckett,9,1699
+@I5028564979@,,Death,Oct 1699,"Prince George's, Maryland, United States",,Mary Duckett,9,1699
+@I5028571188@,,Birth,5 Sep 1653,"Queen Anne Parish, Prince George, Maryland, United States",,Thomas Wells,10,1653
+@I5028571188@,,Death,26 Sep 1718,"Herring Creek Hundred in Queen Annes Parish, Prince George's, Maryland, United States",,Thomas Wells,10,1718
+@I5028571198@,,Birth,1657,"Queen Anne Parish, Prince George, Maryland, United States",,Frances Smith,10,1657
+@I5028571198@,,Death,1733,"Prince George, Maryland, United States",,Frances Smith,10,1733
+@I5028571217@,,Birth,27 Oct 1699,"All Hallows Parish, Anne Arundel, Maryland, United States",,Mary Duckett,9,1699
+@I5028571217@,@F49@,Marriage,13 Dec 1716,"Queen Anne, Prince George's, Maryland, United States",,Mary Duckett,9,1716
+@I5028571217@,,Death,1742,"Prince George, Maryland, United States",,Mary Duckett,9,1742
+@I5028593120@,,Birth,1619,England,,Thomas Wells,11,1619
+@I5028593120@,,Death,1685,"Prince George's, Maryland, United States",,Thomas Wells,11,1685
+@I5028593129@,,Birth,1620,England,,Elizabeth Mellows,11,1620
+@I5028593129@,,Death,1682,"Southwark, Surrey, England",,Elizabeth Mellows,11,1682
+@I5066875189@,,Birth,1690,"Amelia, Lunenburg, Virginia, United States",,Laughlin Flinn,9,1690
+@I5066875189@,@F107@,Marriage,1720,"Prince George, Prince George, Virginia, United States",,Laughlin Flinn,9,1720
+@I5066875189@,,Death,4 Sep 1758,"Amelia, Lunenburg, Virginia, United States",,Laughlin Flinn,9,1758
+@I5066879708@,,Birth,1669,"Down, Down, Ireland",,Laughlin Flinn,10,1669
+@I5066879708@,,Death,1731,"Kent, Maryland, United States",,Laughlin Flinn,10,1731
+@I5066879725@,,Birth,1673,"Ulster, Down, Ireland",,Margaret Laughlin Flinn,10,1673
+@I5066879725@,,Death,1740,"Kent, Maryland, United States",,Margaret Laughlin Flinn,10,1740
+@I5066879758@,,Birth,1709,"Prince George Amelia, Georgia, United States",,Elizabeth Stokes,9,1709
+@I5066879758@,@F107@,Marriage,1720,"Prince George, Prince George, Virginia, United States",,Elizabeth Stokes,9,1720
+@I5066879758@,,Death,1761,"Virginia, United States",,Elizabeth Stokes,9,1761
+@I5085315111@,,Birth,11 February 1710,"Canterbury, Windham, Connecticut, USA",@S_2078655729@,Isaac Woodward,9,1710
+@I5085315111@,@F191@,Marriage,22 Aug 1732,"Franklin, New London, Connecticut, United States",@S_2078655729@,Isaac Woodward,9,1732
+@I5085315111@,,Death,4 Feb 1800,"Canterbury, Windham, Connecticut, United States",@S_2078655729@,Isaac Woodward,9,1800
+@I5085315823@,,Birth,1711,"Norwich, New London, Connecticut, United States",,Elizabeth Armstrong,9,1711
+@I5085315823@,@F191@,Marriage,22 Aug 1732,"Franklin, New London, Connecticut, United States",@S_2078655729@,Elizabeth Armstrong,9,1732
+@I5085315823@,,Death,1753,"Canterbury, Windham, Connecticut, United States",,Elizabeth Armstrong,9,1753
+@I5085438812@,,Birth,26 Sep 1677,"Newton, Middlesex, Massachusetts, United States",,Richard Woodward,10,1677
+@I5085438812@,@F27@,Marriage,2 Apr 1702,"Birmingham, Chester, Pennsylvania, United States",,Richard Woodward,10,1702
+@I5085438812@,,Death,23 Nov 1739,"Canterbury, Windham, Connecticut, United States",,Richard Woodward,10,1739
+@I5085438836@,,Birth,24 Sep 1684,"Newton, Middlesex, Massachusetts, United States",,Mary Nayle,10,1684
+@I5085438836@,@F27@,Marriage,2 Apr 1702,"Birmingham, Chester, Pennsylvania, United States",,Mary Nayle,10,1702
+@I5085438836@,,Death,29 Jun 1725,"Canterbury, Windham, Connecticut, United States",,Mary Nayle,10,1725
+@I5085446592@,,Birth,28 Mar 1649,"Watertown, Middlesex, Massachusetts, United States",,John WOODWARD,11,1649
+@I5085446592@,@F266@,Marriage,1673,"Watertown, Middlesex, Massachusetts, United States",,John WOODWARD,11,1673
+@I5085446592@,,Death,3 Nov 1732,"Newton, Middlesex, Massachusetts, United States",,John WOODWARD,11,1732
+@I5085446609@,,Birth,1651,"Newton, Middlesex, Massachusetts, United States",,Rebecca ROBBINS,11,1651
+@I5085446609@,@F266@,Marriage,1673,"Watertown, Middlesex, Massachusetts, United States",,Rebecca ROBBINS,11,1673
+@I5085446609@,,Death,8 Jan 1696,"Newton, Middlesex, Massachusetts, United States",,Rebecca ROBBINS,11,1696
+@I5085452622@,,Birth,1619,"Ipswich, Suffolk, England",,George Woodward,12,1619
+@I5085452622@,,Death,31 May 1676,"Watertown, Middlesex, Massachusetts, United States",,George Woodward,12,1676
+@I5085452741@,,Birth,1625,"Watertown, Middlesex, Massachusetts, United States",,Mary Gibbson,12,1625
+@I5085452741@,,Death,1658,"Watertown, Middlesex, Massachusetts, United States",,Mary Gibbson,12,1658
+@I5085464599@,,Marriage,3 Nov 1738,Middletown,@S_2078914072@,Daniel Whitmore,9,1738
+@I5085469797@,,Marriage,3 Nov 1738,Middletown,@S_2078914072@,Mehitabel Hubbard,9,1738
+@I5086220077@,,Birth,18 Jan 1771,"Woodbury, Bedford, Pennsylvania, United States",,John Metzgger Jr,6,1771
+@I5086220077@,,Residence,1789,"Woodbury, Bedford, Pennsylvania",@S_1617114571@,John Metzgger Jr,6,1789
+@I5086220077@,@F4@,Marriage,1793,"Martinsburg, Blair, Pennsylvania, United States",,John Metzgger Jr,6,1793
+@I5086220077@,,Residence,1820,"Bedford, Pennsylvania, United States",@S_2078820532@,John Metzgger Jr,6,1820
+@I5086220077@,,Death,18 Jan 1837,"Woodbury, Bedford, Pennsylvania, United States",,John Metzgger Jr,6,1837
+@I5086221090@,,Birth,10 May 1778,"Woodbury, Blair, Pennsylvania, United States",,Christina Hoover,6,1778
+@I5086221090@,@F4@,Marriage,1793,"Martinsburg, Blair, Pennsylvania, United States",,Christina Hoover,6,1793
+@I5086221090@,,Death,18 Oct 1856,"Blair, Blair, Pennsylvania, United States",,Christina Hoover,6,1856
+@I5086340919@,,Birth,13 Apr 1741,"Niederlinxweiler, Sankt Wendel, Saarland, Germany",@S_2080784115@;@S_2080784115@,Johann Valentin Metzger,7,1741
+@I5086340919@,@F17@,Marriage,1757,Germany,,Johann Valentin Metzger,7,1757
+@I5086340919@,,Residence,1800,"Hopewell and Woodberry, Bedford, Pennsylvania",@S_2078829948@,Johann Valentin Metzger,7,1800
+@I5086340919@,,Death,23 May 1806,"Woodbury, Bedford, Pennsylvania, United States",,Johann Valentin Metzger,7,1806
+@I5086340958@,,Birth,1742,Germany,,Cathrina,7,1742
+@I5086340958@,@F17@,Marriage,1757,Germany,,Cathrina,7,1757
+@I5086340958@,,Death,1806,"Pennsylvania, United States",,Cathrina,7,1806
+@I5086352980@,,Birth,26 May 1701,"Mainzweiler, Neunkirchen, Saarland, Germany",,Johann Adam Metzger,8,1701
+@I5086352980@,@F129@,Marriage,14 Feb 1736,"Niederlinxweiler, Rheinland-Pfalz, Germany",,Johann Adam Metzger,8,1736
+@I5086352980@,,Death,May 1745,"Somerset, Somerset, Pennsylvania, United States",,Johann Adam Metzger,8,1745
+@I5086353001@,,Birth,1715,"Niederlinxweiler, Sankt Wendel, Saarland, Germany",,Maria Catherine Scherer,8,1715
+@I5086353001@,@F129@,Marriage,14 Feb 1736,"Niederlinxweiler, Rheinland-Pfalz, Germany",,Maria Catherine Scherer,8,1736
+@I5086353001@,,Death,1748,"Woodbury, Bedford, Pennsylvania, United States",,Maria Catherine Scherer,8,1748
+@I5086363575@,,Birth,10 Aug 1776,"Woodbury, Blair, Pennsylvania, United States",,Martin Hoover,7,1776
+@I5086363575@,,Death,16 Feb 1816,"Jefferson, Montgomery, Pennsylvania, United States",,Martin Hoover,7,1816
+@I5086363598@,,Birth,1758,"Bedford, Bedford, Pennsylvania, United States",,Gertrude,7,1758
+@I5086363598@,,Death,1798,"Bedford, Bedford, Pennsylvania, United States",,Gertrude,7,1798
+@I5086372026@,,Birth,1735,"Manheim, Lancaster, Pennsylvania, United States",@S_2091755359@,Jacob Huber HOOVER,8,1735
+@I5086372026@,@F315@,Marriage,1749,"Pennsylvania, United States",,Jacob Huber HOOVER,8,1749
+@I5086372026@,,Death,2 Mar 1801,"Woodbury, Bedford, Pennsylvania, United States",@S_2091755359@,Jacob Huber HOOVER,8,1801
+@I5086372038@,,Birth,1735,"Manheim, Lancaster, Pennsylvania, United States",@S_2078655729@,Anna Christina Guth Good,8,1735
+@I5086372038@,@F315@,Marriage,1749,"Pennsylvania, United States",,Anna Christina Guth Good,8,1749
+@I5086372038@,,Death,3 Jul 1801,"Woodbury, Bedford, Pennsylvania, United States",@S_2078655729@,Anna Christina Guth Good,8,1801
+@I5086375813@,,Birth,17 May 1704,"Ellerstadt, Bad Durkheim, Baden-Wuerttemberg, Germany",@S_2078659651@,Johannes Huber,9,1704
+@I5086375813@,,Arrival,1728,America,@S_2091941883@,Johannes Huber,9,1728
+@I5086375813@,@F59@,Marriage,1730,,,Johannes Huber,9,1730
+@I5086375813@,,Death,12 Oct 1784,"Manheim, Lancaster, Pennsylvania, United States",@S_2081284718@,Johannes Huber,9,1784
+@I5086375840@,,Birth,1708,"Ellerstadt, Durkheim, Bayern, Germany",,Maria Magdalena,9,1708
+@I5086375840@,@F59@,Marriage,1730,,,Maria Magdalena,9,1730
+@I5086375840@,,Death,1802,"Manheim, Lancaster, Pennsylvania, United States",,Maria Magdalena,9,1802
